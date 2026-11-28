@@ -1423,6 +1423,7 @@
   "01M66XYRNK559YY01V2P37EBD7"
  ],
  "Codrops": [
+  "https://tympanus.net/codrops/?p=127164",
   "https://tympanus.net/codrops/?p=127207",
   "https://tympanus.net/codrops/?p=126670",
   "https://tympanus.net/codrops/?p=126514",
@@ -1431,8 +1432,7 @@
   "https://tympanus.net/codrops/?p=126761",
   "https://tympanus.net/codrops/?p=126435",
   "https://tympanus.net/codrops/?p=126285",
-  "https://tympanus.net/codrops/?p=122686",
-  "https://tympanus.net/codrops/?p=125689"
+  "https://tympanus.net/codrops/?p=122686"
  ],
  "Confluent": [
   "https://www.confluent.io/blog/managed-model-inference/",
@@ -13136,32 +13136,32 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
+  "https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters/",
   "https://realpython.com/ai-news-weekly-2026-11-27/",
   "https://realpython.com/podcasts/rpp/320/",
   "https://realpython.com/quizzes/python-timer/",
   "https://realpython.com/quizzes/python-toml/",
+  "https://realpython.com/no-ai-slop-manifesto/",
   "https://realpython.com/llm-evaluation/",
   "https://realpython.com/pandas-project-gradebook/",
-  "https://realpython.com/no-ai-slop-manifesto/",
   "https://realpython.com/quizzes/no-ai-slop-manifesto/",
   "https://realpython.com/quizzes/llm-evaluation/",
   "https://realpython.com/python-conditional-statements/",
   "https://realpython.com/k-means-clustering-python/",
   "https://realpython.com/courses/build-ai-agent-scratch-python/",
-  "https://realpython.com/quizzes/python-conditional-statements/",
   "https://realpython.com/quizzes/plotting-declarative-charts-with-altair/",
+  "https://realpython.com/quizzes/python-conditional-statements/",
   "https://realpython.com/langchain-tutorial/",
   "https://realpython.com/quizzes/langchain-tutorial/",
-  "https://realpython.com/ai-benchmark-daisyrose-27b/",
   "https://realpython.com/top-python-game-engines/",
-  "https://realpython.com/ai-benchmark-gemini-4-neon/",
+  "https://realpython.com/ai-benchmark-daisyrose-27b/",
+  "https://realpython.com/ai-benchmark-inkling-2-mini/",
   "https://realpython.com/quizzes/python-interview-problem-parsing-csv-files/",
   "https://realpython.com/quizzes/exploring-python-math-module/",
-  "https://realpython.com/quizzes/nuitka/",
   "https://realpython.com/courses/getting-started-with-git/",
   "https://realpython.com/podcasts/rpp/319/",
-  "https://realpython.com/courses/coding-interview-practice-hashing-two-pointers-sliding-windows/",
   "https://realpython.com/courses/coding-interview-practice-prefix-sums-binary-search/",
+  "https://realpython.com/courses/coding-interview-practice-hashing-two-pointers-sliding-windows/",
   "https://realpython.com/podcasts/rpp/318/",
   "https://realpython.com/courses/converting-documents-markdown-markitdown/",
   "https://realpython.com/podcasts/rpp/317/",
@@ -14748,6 +14748,8 @@
   "https://shopify.engineering/activemerchant-version-1-9-released"
  ],
  "SitePoint": [
+  "https://www.sitepoint.com/ai-app-development-in-2026-architecture-tools-and-a-practical-build-guide/",
+  "https://www.sitepoint.com/improving-video-quality-for-the-web-a-practical-workflow-for-developers-and-creators/",
   "https://www.sitepoint.com/beyond-smartphones-how-ai-is-shaping-the-next-generation-of-personal-devices-developer-guide/",
   "https://www.sitepoint.com/how-to-shut-down-a-node-js-api-without-dropping-requests/",
   "https://www.sitepoint.com/nodejs-hosting-serverless-vs-vps-predictable-costs/",
@@ -14845,9 +14847,7 @@
   "https://www.sitepoint.com/how-motion-design-improves-saas-onboarding-and-feature-adoption/",
   "https://www.sitepoint.com/how-developers-can-improve-their-learning-and-productivity-with-ai/",
   "https://www.sitepoint.com/top-4-mcp-servers-for-marketers-features-use-cases-and-limitations/",
-  "https://www.sitepoint.com/how-to-learn-java-with-ai-a-practical-guide-for-beginners/",
-  "https://www.sitepoint.com/how-to-build-an-ai-assisted-workflow-that-does-not-leak/",
-  "https://www.sitepoint.com/retrying-a-send-is-harder-than-sending/"
+  "https://www.sitepoint.com/how-to-learn-java-with-ai-a-practical-guide-for-beginners/"
  ],
  "Skyscanner": [
   "https://medium.com/p/655167a49d2f",
