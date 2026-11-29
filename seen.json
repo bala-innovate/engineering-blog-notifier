@@ -335,6 +335,7 @@
   "https://infrequently.org/2024/01/performance-inequality-gap-2024/"
  ],
  "Amit Merchant": [
+  "https://www.amitmerchant.com/apis-for-systems-that-make-their-own-plans",
   "https://www.amitmerchant.com/taking-request-cancellation-beyond-the-browser",
   "https://www.amitmerchant.com/what-phps-session-handler-teaches-us-about-atomicity",
   "https://www.amitmerchant.com/the-case-for-browser-engine-diversity",
@@ -343,8 +344,7 @@
   "https://www.amitmerchant.com/github-event-streams-for-agents",
   "https://www.amitmerchant.com/what-if-ui-components-were-built-like-modular-phones",
   "https://www.amitmerchant.com/giving-ai-agents-a-better-way-to-debug-css",
-  "https://www.amitmerchant.com/safari-just-made-browsercontrolled-dark-mode-real",
-  "https://www.amitmerchant.com/whats-new-in-php-86"
+  "https://www.amitmerchant.com/safari-just-made-browsercontrolled-dark-mode-real"
  ],
  "Andrew Bancroft": [
   "https://www.andrewcbancroft.com/blog/ai/how-i-learned-to-copy-and-paste/",
@@ -725,6 +725,7 @@
   "tag:blog.arkency.com,2026-08-26:/we-are-all-juniors-again/"
  ],
  "Armin Ronacher": [
+  "https://lucumr.pocoo.org/2026/11/28/bob/",
   "https://lucumr.pocoo.org/2026/11/25/poisoning/",
   "https://lucumr.pocoo.org/2026/11/9/irontown/",
   "https://lucumr.pocoo.org/2026/10/29/qwen3-custom-voices/",
@@ -733,8 +734,7 @@
   "https://lucumr.pocoo.org/2026/9/14/interpreting-pangram/",
   "https://lucumr.pocoo.org/2026/9/12/pdoom/",
   "https://lucumr.pocoo.org/2026/9/7/astra-why/",
-  "https://lucumr.pocoo.org/2026/9/5/latent-powers/",
-  "https://lucumr.pocoo.org/2026/8/24/anger-anxiety-agency/"
+  "https://lucumr.pocoo.org/2026/9/5/latent-powers/"
  ],
  "Artsy": [
   "https://artsy.github.io/blog/2026/10/26/going-all-in-on-ai-agents-for-five-weeks/",
@@ -13136,6 +13136,7 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
+  "https://realpython.com/quizzes/python-wheels/",
   "https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters/",
   "https://realpython.com/ai-news-weekly-2026-11-27/",
   "https://realpython.com/podcasts/rpp/320/",
@@ -13144,20 +13145,19 @@
   "https://realpython.com/no-ai-slop-manifesto/",
   "https://realpython.com/llm-evaluation/",
   "https://realpython.com/pandas-project-gradebook/",
-  "https://realpython.com/quizzes/no-ai-slop-manifesto/",
   "https://realpython.com/quizzes/llm-evaluation/",
+  "https://realpython.com/quizzes/no-ai-slop-manifesto/",
   "https://realpython.com/python-conditional-statements/",
   "https://realpython.com/k-means-clustering-python/",
   "https://realpython.com/courses/build-ai-agent-scratch-python/",
-  "https://realpython.com/quizzes/plotting-declarative-charts-with-altair/",
   "https://realpython.com/quizzes/python-conditional-statements/",
+  "https://realpython.com/quizzes/plotting-declarative-charts-with-altair/",
   "https://realpython.com/langchain-tutorial/",
   "https://realpython.com/quizzes/langchain-tutorial/",
   "https://realpython.com/top-python-game-engines/",
   "https://realpython.com/ai-benchmark-daisyrose-27b/",
   "https://realpython.com/ai-benchmark-inkling-2-mini/",
   "https://realpython.com/quizzes/python-interview-problem-parsing-csv-files/",
-  "https://realpython.com/quizzes/exploring-python-math-module/",
   "https://realpython.com/courses/getting-started-with-git/",
   "https://realpython.com/podcasts/rpp/319/",
   "https://realpython.com/courses/coding-interview-practice-prefix-sums-binary-search/",
@@ -14748,6 +14748,8 @@
   "https://shopify.engineering/activemerchant-version-1-9-released"
  ],
  "SitePoint": [
+  "https://www.sitepoint.com/designing-an-event-driven-fraud-detection-pipeline-for-web-applications/",
+  "https://www.sitepoint.com/why-your-isolation-forest-model-is-too-confident-and-how-to-fix-it/",
   "https://www.sitepoint.com/geospatial-data-visualization-how-to-combine-charts-and-maps-for-better-analytics/",
   "https://www.sitepoint.com/how-to-architect-scalable-data-driven-react-applications-with-typescript/",
   "https://www.sitepoint.com/ai-app-development-in-2026-architecture-tools-and-a-practical-build-guide/",
@@ -14845,9 +14847,7 @@
   "https://www.sitepoint.com/seo-for-ai-crawlers-how-to-serve-ai-agent-friendly-pages/",
   "https://www.sitepoint.com/top-6-ai-image-generators-in-2026-features-strengths-and-limits/",
   "https://www.sitepoint.com/how-to-get-a-youtube-api-key-and-use-the-data-api-2026/",
-  "https://www.sitepoint.com/how-to-use-css-attribute-selectors-to-build-more-flexible-user-interfaces/",
-  "https://www.sitepoint.com/why-your-ai-agent-can-t-read-the-web-and-how-to-build-a-fetch-layer-that-can/",
-  "https://www.sitepoint.com/how-motion-design-improves-saas-onboarding-and-feature-adoption/"
+  "https://www.sitepoint.com/how-to-use-css-attribute-selectors-to-build-more-flexible-user-interfaces/"
  ],
  "Skyscanner": [
   "https://medium.com/p/655167a49d2f",
