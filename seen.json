@@ -1030,6 +1030,7 @@
   "tag:blogger.com,1999:blog-7868115878795534619.post-582132655892826294"
  ],
  "Canva": [
+  "https://www.canva.dev/blog/engineering/local-jev-multimodal-llms-in-production/",
   "https://www.canva.dev/blog/engineering/worker-backpressure-part-1-how-we-taught-our-queue-workers-to-slow-down/",
   "https://www.canva.dev/blog/engineering/session-revocations-at-scale/",
   "https://www.canva.dev/blog/engineering/ai-interview-success/",
@@ -1038,8 +1039,7 @@
   "https://www.canva.dev/blog/engineering/yes-you-can-use-ai-in-our-interviews/",
   "https://www.canva.dev/blog/engineering/behind-the-scenes-of-canvas-designdna-campaign/",
   "https://www.canva.dev/blog/engineering/image-replacement-in-canva-designs-using-reverse-image-search/",
-  "https://www.canva.dev/blog/engineering/snowpipe-streaming/",
-  "https://www.canva.dev/blog/engineering/canva-incident-report-api-gateway-outage/"
+  "https://www.canva.dev/blog/engineering/snowpipe-streaming/"
  ],
  "Capgemini": [
   "https://capgemini.github.io/engineering/fosdem-2026",
@@ -9209,6 +9209,7 @@
   "https://lea.verou.me/blog/2026/nudeps/"
  ],
  "Lerner Consulting Blog": [
+  "https://lernerpython.com/2026/11/29/python-pathlib-one-interface-for-files-and-directories/",
   "https://lernerpython.com/2026/11/28/sorting-a-counter-by-key-ordering-a-text-histogram-with-sorted/",
   "https://lernerpython.com/?p=19421",
   "https://lernerpython.com/2026/11/26/python-holidays-module-finding-the-earliest-thanksgiving/",
@@ -9217,8 +9218,7 @@
   "https://lernerpython.com/?p=18633",
   "https://lernerpython.com/2026/11/24/python-tracebacks-with-rich-colorized-output-and-local-variables/",
   "https://lernerpython.com/2026/11/22/python-loading-spinners-with-rich-using-console-status/",
-  "https://lernerpython.com/2026/11/21/rich-tables-in-python-using-table-add-column-and-add-row/",
-  "https://lernerpython.com/2026/11/19/rich-console-set-default-styles-with-keyword-arguments/"
+  "https://lernerpython.com/2026/11/21/rich-tables-in-python-using-table-add-column-and-add-row/"
  ],
  "Life Plus Linux": [
   "tag:blogger.com,1999:blog-6272733848189485006.post-3094632893629608548",
@@ -9620,7 +9620,6 @@
   "https://www.maptiler.com/news/2014/01/visual-georeferencing-in-maptiler-0-5-2"
  ],
  "Marcelo Rinesi": [
-  "https://blog.rinesi.com/2026/03/interference-pattern/index.html",
   "https://blog.rinesi.com/2026/03/children-insurance/index.html",
   "https://blog.rinesi.com/2026/03/the-net-sum-of-love/index.html",
   "https://blog.rinesi.com/2026/03/investing-sci-fi/index.html",
@@ -9669,7 +9668,8 @@
   "https://blog.rinesi.com/2026/11/a-clockwork-heart/index.html",
   "https://blog.rinesi.com/2026/11/the-soul-market/index.html",
   "https://blog.rinesi.com/2026/11/the-shape-of-the-game-update/index.html",
-  "https://blog.rinesi.com/2026/11/mechanical-life/index.html"
+  "https://blog.rinesi.com/2026/11/mechanical-life/index.html",
+  "https://blog.rinesi.com/2026/11/things-unspoken/index.html"
  ],
  "Marco Pivetta": [
   "https://ocramius.github.io/blog/php-logging-with-psr-3/",
@@ -14749,6 +14749,9 @@
   "https://shopify.engineering/activemerchant-version-1-9-released"
  ],
  "SitePoint": [
+  "https://www.sitepoint.com/dynamics-365-finance-and-operations-when-security-roles-become-a-licensing-problem/",
+  "https://www.sitepoint.com/how-to-get-business-listings-from-google-maps-into-a-spreadsheet-options-rules-and-trade-offs/",
+  "https://www.sitepoint.com/my-monitoring-tool-said-0-events-6-times-in-a-row-it-was-lying-every-time/",
   "https://www.sitepoint.com/designing-an-event-driven-fraud-detection-pipeline-for-web-applications/",
   "https://www.sitepoint.com/why-your-isolation-forest-model-is-too-confident-and-how-to-fix-it/",
   "https://www.sitepoint.com/geospatial-data-visualization-how-to-combine-charts-and-maps-for-better-analytics/",
@@ -14760,6 +14763,7 @@
   "https://www.sitepoint.com/how-to-shut-down-a-node-js-api-without-dropping-requests/",
   "https://www.sitepoint.com/nodejs-hosting-serverless-vs-vps-predictable-costs/",
   "https://www.sitepoint.com/how-to-build-an-accessible-multi-step-form-a-practical-guide-with-a-vanilla-javascript-example/",
+  "https://www.sitepoint.com/7-tools-and-strategies-for-repurposing-content-across-digital-platforms/",
   "https://www.sitepoint.com/how-ai-powered-cameras-are-changing-content-creation-what-developers-should-know/",
   "https://www.sitepoint.com/a-preflight-checklist-for-shipping-3d-models-on-the-web/",
   "https://www.sitepoint.com/from-ai-generated-html-to-a-wordpress-child-theme-a-practical-workflow/",
@@ -14844,11 +14848,7 @@
   "https://www.sitepoint.com/top-6-ai-youtube-transcript-generators-features-accuracy-and-limits/",
   "https://www.sitepoint.com/7-e-commerce-ux-tips-for-selling-car-accessories-and-home-kitchen-products-online/",
   "https://www.sitepoint.com/top-6-ai-video-generators-in-2026-features-strengths-and-limits/",
-  "https://www.sitepoint.com/which-mcm-has-the-best-revshare-a-developer-s-guide-to-evaluating-ad-partners/",
-  "https://www.sitepoint.com/seo-for-ai-crawlers-how-to-serve-ai-agent-friendly-pages/",
-  "https://www.sitepoint.com/top-6-ai-image-generators-in-2026-features-strengths-and-limits/",
-  "https://www.sitepoint.com/how-to-get-a-youtube-api-key-and-use-the-data-api-2026/",
-  "https://www.sitepoint.com/how-to-use-css-attribute-selectors-to-build-more-flexible-user-interfaces/"
+  "https://www.sitepoint.com/which-mcm-has-the-best-revshare-a-developer-s-guide-to-evaluating-ad-partners/"
  ],
  "Skyscanner": [
   "https://medium.com/p/655167a49d2f",
