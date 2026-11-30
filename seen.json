@@ -1625,6 +1625,7 @@
   "https://danluu.com/randomize-hn/"
  ],
  "Daniel Doubrovkine (dB.)": [
+  "https://code.dblock.org/2026/11/29/starting-claude-code-sessions-on-my-mac-from-my-phone",
   "https://code.dblock.org/2026/11/27/naming-claude-code-and-copilot-sessions-after-their-project",
   "https://code.dblock.org/2026/11/26/automatic-javascript-test-sharding-on-github-actions",
   "https://code.dblock.org/2026/11/25/launch-agents-for-my-ai-agents",
@@ -1643,8 +1644,7 @@
   "https://code.dblock.org/2026/10/29/one-tool-for-the-spell-checking-job",
   "https://code.dblock.org/2026/10/23/i-am-just-one-engineer-armed-with-ai",
   "https://code.dblock.org/2026/10/22/introducing-markdownlint-rule-spellcheck",
-  "https://code.dblock.org/2026/10/22/introducing-dylint-spellcheck",
-  "https://code.dblock.org/2026/10/21/introducing-rubocop-spellcheck"
+  "https://code.dblock.org/2026/10/22/introducing-dylint-spellcheck"
  ],
  "Daniel Schmidt": [
   "https://medium.com/p/825e6dedf46d",
@@ -8669,6 +8669,7 @@
   "https://blog.reverberate.org/2018/08/07/bloaty-1.0.html"
  ],
  "Josh Sherman": [
+  "https://joshtronic.com/2026/11/29/lobotomizing-my-agent/",
   "https://joshtronic.com/2026/11/22/eleventy-rebuilt-rust/",
   "https://joshtronic.com/2026/11/15/i-cut-my-test-suite-time-in-half/",
   "https://joshtronic.com/2026/11/08/introducing-cuppa/",
@@ -8679,8 +8680,7 @@
   "https://joshtronic.com/2026/10/04/confessions-domain-hoarder/",
   "https://joshtronic.com/2026/09/27/rediscovering-long-form-email/",
   "https://joshtronic.com/2026/09/20/i-stopped-drinking-the-ai-kool-aid/",
-  "https://joshtronic.com/2026/09/13/new-pic-who-dis/",
-  "https://joshtronic.com/2026/09/06/i-ran-my-agents-from-my-phone-for-two-weeks/"
+  "https://joshtronic.com/2026/09/13/new-pic-who-dis/"
  ],
  "Juan Treminio": [
   "https://jtreminio.com/blog/openapi-tutorial-part-iii-paths-and-basic-request-data/",
@@ -9324,6 +9324,7 @@
   "https://loige.co/my-universal-javascript-web-applications-talk-at-codemotion-rome-2017/",
   "https://loige.co/new-php-library-php-oauth-user-data/",
   "https://loige.co/nodejs-design-patterns-fourth-edition/",
+  "https://loige.co/orchestrating-bedrock-batch-inference-with-lambda-durable-functions/",
   "https://loige.co/provision-ubuntu-ec2-with-cdk/",
   "https://loige.co/random-emoji-in-your-prompt-how-and-why/",
   "https://loige.co/react-on-the-server-for-beginners-build-a-universal-react-and-node-app/",
