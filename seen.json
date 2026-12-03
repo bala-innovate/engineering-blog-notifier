@@ -100,6 +100,7 @@
   "https://8thlight.com/insights/human-centered-design-clarity"
  ],
  "AWS": [
+  "5d56ebb9b037b02c7283390bffa0d3adda984f96",
   "6ddbba8d80cf5717e08c98c0a5c1063fa7122015",
   "e087561219f1e2654bc09dda850bd02364b0229a",
   "c5d073b17a7b1633bbb00f7fcc63b00114dcd21c",
@@ -118,8 +119,7 @@
   "dde1e88f3c93eabd2dbb3913d365d085496d24b2",
   "7d8a98739984e60ca9480501cf2c370433bebfb8",
   "4158873d220345e053e781fb51ca252fff001d13",
-  "26926696f501ea30f54a1a0580ce8eb01bf59235",
-  "b763b52a942275354399615fd56b8f7232f71f2c"
+  "26926696f501ea30f54a1a0580ce8eb01bf59235"
  ],
  "Aaron Patterson": [
   "https://tenderlovemaking.com/2026/10/18/static-analysis-for-the-uninitialized/",
@@ -560,6 +560,7 @@
   "https://www.andrewcbancroft.com/portfolio/"
  ],
  "Android": [
+  "tag:developer.android.com,2026-12-02:/blog/posts/vulkan-high-performance-android-gaming",
   "tag:developer.android.com,2026-11-19:/blog/posts/android-developer-verification-2027",
   "tag:developer.android.com,2026-11-18:/blog/posts/google-play-adaptive-quality-standards",
   "tag:developer.android.com,2026-11-18:/blog/posts/elevating-game-quality-foldables-large-screens-google-play",
@@ -578,8 +579,7 @@
   "tag:developer.android.com,2026-10-21:/blog/posts/reliable-way-to-add-and-edit-contacts-android",
   "tag:developer.android.com,2026-10-19:/blog/posts/grab-r8-profile-guided-optimization-anr-startup-time",
   "tag:developer.android.com,2026-10-13:/blog/posts/bringing-gemini-4-argon-to-android-agentic-engineering-antigravity-cli",
-  "tag:developer.android.com,2026-10-13:/blog/posts/google-play-discovery-engagement-growth",
-  "tag:developer.android.com,2026-10-12:/blog/posts/googlebook-linux-terminal-preview-vm"
+  "tag:developer.android.com,2026-10-13:/blog/posts/google-play-discovery-engagement-growth"
  ],
  "Antirez": [
   "http://antirez.com/news/172",
@@ -718,11 +718,11 @@
   "https://ariya.io/2019/05/basics-of-memory-access-in-webassembly/"
  ],
  "Arkency": [
+  "tag:blog.arkency.com,2026-12-03:/im-not-convinced-by-rust-in-2026/",
   "tag:blog.arkency.com,2026-12-01:/closer-to-the-business-further-from-the-rails-way/",
   "tag:blog.arkency.com,2026-11-25:/durable-event-delivery-for-your-asynchronous-subscribers/",
   "tag:blog.arkency.com,2026-11-25:/the-things-we-do-to-get-latest-rails-security-patches-bootstrap-3-5-migration-story/",
-  "tag:blog.arkency.com,2026-09-27:/6-levels-of-knowledge-management-maturity-in-organizations/",
-  "tag:blog.arkency.com,2026-09-18:/teraz-live-collective-ambient-experience-made-with-rails-and-tone-dot-js/"
+  "tag:blog.arkency.com,2026-09-27:/6-levels-of-knowledge-management-maturity-in-organizations/"
  ],
  "Armin Ronacher": [
   "https://lucumr.pocoo.org/2026/11/28/bob/",
@@ -749,6 +749,7 @@
   "https://artsy.github.io/blog/2022/04/13/stepping-out-of-the-knowledge-zone/"
  ],
  "Atomic Object": [
+  "https://spin.atomicobject.com/?p=3676237",
   "https://spin.atomicobject.com/?p=3676168",
   "https://spin.atomicobject.com/?p=3676365",
   "https://spin.atomicobject.com/?p=3676328",
@@ -757,20 +758,19 @@
   "https://spin.atomicobject.com/?p=3676250",
   "https://spin.atomicobject.com/?p=3676258",
   "https://spin.atomicobject.com/?p=3676222",
-  "https://spin.atomicobject.com/?p=3676268",
-  "https://spin.atomicobject.com/?p=3676301"
+  "https://spin.atomicobject.com/?p=3676268"
  ],
  "Auth0": [
+  "https://auth0.com/blog/selecting-right-auth0-plan-for-production-security/",
   "https://auth0.com/blog/new-add-ons-self-service-enterprise/",
   "https://auth0.com/blog/registering-mcp-clients-with-cimd-in-auth0/",
   "https://auth0.com/blog/auth0-security-agent-early-access/",
-  "https://auth0.com/blog/auth-for-personal-agents-beta-release/",
   "https://auth0.com/blog/legacy-factors-fail-in-ciam-passkeys-are-the-answer/",
+  "https://auth0.com/blog/auth-for-personal-agents-beta-release/",
   "https://auth0.com/blog/authentication-and-authorization-what-s-new-in-net-11/",
   "https://auth0.com/blog/secure-and-convenient-is-the-real-killer-app/",
   "https://auth0.com/blog/trust-puts-customer-identity-in-the-spotlight/",
-  "https://auth0.com/blog/who-will-consumers-trust-to-act-shop-pay-on-their-behalf/",
-  "https://auth0.com/blog/ai-ambitions-are-blocked-by-identity-debt/"
+  "https://auth0.com/blog/who-will-consumers-trust-to-act-shop-pay-on-their-behalf/"
  ],
  "Avenue Code": [
   "https://blog.avenuecode.com/using-generative-ai-to-streamline-internal-it-support-a-comprehensive-demonstration",
@@ -1401,6 +1401,7 @@
   "https://engineering.clever.com/?p=154"
  ],
  "Cloudflare": [
+  "01M8T07HRDAQ8TNX7HV9JM3BBB",
   "01M8QHTG2X8919VMG9FHJMCABJ",
   "01M87EHEACB4SNPV680X1CZPQ1",
   "01M7XNSFEMYQNMHGRYWVF2TQ82",
@@ -1419,10 +1420,10 @@
   "01M6PDR60R01B25PZF6REB72W3",
   "01M6HXVSQY6XGPSH12AFMB81B9",
   "01M6HZ245M2MBZAF7ZQXKC85X6",
-  "01M6GJ3RNQ17SDPWXJVW49JAFW",
-  "01M5J4YTFMTRT7PG1Y8HAPNPYG"
+  "01M6GJ3RNQ17SDPWXJVW49JAFW"
  ],
  "Codrops": [
+  "https://tympanus.net/codrops/?p=126808",
   "https://tympanus.net/codrops/?p=128025",
   "https://tympanus.net/codrops/?p=126280",
   "https://tympanus.net/codrops/?p=127164",
@@ -1431,10 +1432,10 @@
   "https://tympanus.net/codrops/?p=126514",
   "https://tympanus.net/codrops/?p=126376",
   "https://tympanus.net/codrops/?p=126274",
-  "https://tympanus.net/codrops/?p=126761",
-  "https://tympanus.net/codrops/?p=126435"
+  "https://tympanus.net/codrops/?p=126761"
  ],
  "Confluent": [
+  "https://www.confluent.io/blog/streamhouse-built-for-real-time-engineered-for-trust/",
   "https://www.confluent.io/blog/managed-model-inference/",
   "https://www.confluent.io/blog/is-your-observability-pipeline-becoming-the-bottleneck/",
   "https://www.confluent.io/blog/2026-q4-confluent-bundle-launch/",
@@ -1443,8 +1444,7 @@
   "https://www.confluent.io/blog/graphiant-named-confluent-2027-data-streaming-startup-of-the-year-for-the-americas/",
   "https://www.confluent.io/blog/introducing-apache-kafka-4-4-0/",
   "https://www.confluent.io/blog/new-forrester-study-why-modernizing-data-streaming-is-about-more-than-cost-savings/",
-  "https://www.confluent.io/blog/confluent-strengthens-trust-for-singapores-markets-with-ospar-attestation/",
-  "https://www.confluent.io/blog/third-party-risk-assessments-or-how-confluent-helps-you-move-faster-with-confidence/"
+  "https://www.confluent.io/blog/confluent-strengthens-trust-for-singapores-markets-with-ospar-attestation/"
  ],
  "Criteo": [
   "https://medium.com/p/d477d39a286f",
@@ -1659,16 +1659,16 @@
   "https://medium.com/p/bf3aa4a715e5"
  ],
  "Databricks": [
+  "https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines",
+  "https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster",
+  "https://www.databricks.com/blog/scaling-oncology-data-extraction-databricks",
   "https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi",
   "https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills",
   "https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert",
   "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch",
   "https://www.databricks.com/blog/databricks-wins-five-2026-aws-partner-year-awards",
   "https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security",
-  "https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact",
-  "https://www.databricks.com/blog/diagnosing-serverless-job-performance-practitioners-guide-query-performance-insights",
-  "https://www.databricks.com/blog/rethinking-read-replicas-lakebase-architecture",
-  "https://www.databricks.com/blog/agentic-cdp-data-modeling-data-foundation"
+  "https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact"
  ],
  "Dave Cheney": [
   "https://dave.cheney.net/?p=4428",
@@ -2131,14 +2131,14 @@
   "https://www.erlang-solutions.com/?p=12178"
  ],
  "Evan Hahn": [
+  "https://evanhahn.com/java-and-javascript-are-similar-actually/",
   "https://evanhahn.com/notes-from-november-2026/",
   "https://evanhahn.com/static-site-generators-are-weird/",
   "https://evanhahn.com/mastodon-bot-with-ios-shortcuts/",
   "https://evanhahn.com/notes-from-october-2026/",
   "https://evanhahn.com/list-of-vim-forks/",
   "https://evanhahn.com/notes-from-september-2026/",
-  "https://evanhahn.com/posts/2026-09-13-programmers-dislike-reduce/",
-  "https://evanhahn.com/notes-from-august-2026/"
+  "https://evanhahn.com/posts/2026-09-13-programmers-dislike-reduce/"
  ],
  "Evan Jones": [
   "https://www.evanjones.ca/setenv-is-not-thread-safe.html",
@@ -2184,6 +2184,7 @@
   "evanmiller.org/news/go20150421"
  ],
  "Evil Martians": [
+  "https://evilmartians.com/chronicles/7-signs-your-team-is-losing-control-of-your-ai-built-app",
   "https://evilmartians.com/chronicles/what-laravel-cloud-offers-the-rails-community-and-notes-from-a-real-migration",
   "https://evilmartians.com/chronicles/forward-deployed-engineers-hire-contract-or-firm",
   "https://evilmartians.com/chronicles/type-errors-cost-our-coding-agents-under-one-percent-of-their-time",
@@ -2202,8 +2203,7 @@
   "https://evilmartians.com/chronicles/rails-hyperdrive-supercharged-agentic-development-for-rails",
   "https://evilmartians.com/chronicles/give-up-a-little-speed-get-your-team-back",
   "https://evilmartians.com/chronicles/golden-switch-or-migrating-from-gatsby-to-astro-in-under-9-days",
-  "https://evilmartians.com/chronicles/why-gusto-hired-evil-martians-for-sidekiq-infrastructure",
-  "https://evilmartians.com/chronicles/ten-anti-ai-slop-moves-for-frontend-projects-going-faster-than-humans-can-review"
+  "https://evilmartians.com/chronicles/why-gusto-hired-evil-martians-for-sidekiq-infrastructure"
  ],
  "Expedia": [
   "https://medium.com/p/30496035dac0",
@@ -2264,6 +2264,7 @@
   "https://medium.com/p/22ecfb342fb0"
  ],
  "Filippo Valsorda": [
+  "057f3746-7cd2-4c1a-9506-a9e7be43cf33",
   "bae3afac-15d1-47eb-ac6c-8551068b168b",
   "c4205310-974e-4ee3-8631-69262f76174d",
   "4ca8795c-d926-43c2-ad5d-7cf913edf18e",
@@ -2272,8 +2273,7 @@
   "0f203933-57c1-4b1b-a314-945d565dfe57",
   "ef208827-6e2d-4fee-b876-bbbdc92c71d1",
   "78167567-16ac-421c-87ea-c8632d59cb62",
-  "821d2995-cb55-4b5e-a984-1d04f17180d7",
-  "b53ef7fa-3cfc-4ade-8e44-879d21fb1242"
+  "821d2995-cb55-4b5e-a984-1d04f17180d7"
  ],
  "Findmypast": [
   "https://tech.findmypast.com/technology-behind-names/",
@@ -2388,6 +2388,7 @@
   "http://code.flickr.net/?p=3370"
  ],
  "Freek Van der Herten": [
+  "https://freek.dev/3250",
   "https://freek.dev/3244",
   "https://freek.dev/3239",
   "https://freek.dev/3238",
@@ -2406,8 +2407,7 @@
   "https://freek.dev/3226",
   "https://freek.dev/3225",
   "https://freek.dev/3224",
-  "https://freek.dev/3223",
-  "https://freek.dev/3221"
+  "https://freek.dev/3223"
  ],
  "Freeletics": [
   "/2021/11/16/droidcon-berlin-2021",
@@ -2461,6 +2461,7 @@
   "https://github.blog/?p=98354"
  ],
  "GitHub Old": [
+  "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
   "https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
   "https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
   "https://github.blog/art-of-play-in-the-age-of-ai",
@@ -2469,8 +2470,7 @@
   "https://github.blog/the-best-things-in-open-source-are-built-together",
   "https://github.blog/maintainers-dont-need-more-ai-bug-reports-they-need-fixes",
   "https://github.blog/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
-  "https://github.blog/github-availability-report-october-2026",
-  "https://github.blog/build-once-run-on-any-agent-a-practical-guide-to-agent-skills"
+  "https://github.blog/github-availability-report-october-2026"
  ],
  "Gleb Bahmutov": [
   "https://glebbahmutov.com/blog/use-merged-pull-requests/",
@@ -6195,6 +6195,7 @@
   "https://medium.com/p/e08972ae873e"
  ],
  "Hostinger": [
+  "https://www.hostinger.com/blog/?p=11467",
   "https://www.hostinger.com/blog/?p=11434",
   "https://www.hostinger.com/blog/?p=11378",
   "https://www.hostinger.com/blog/?p=11356",
@@ -6202,8 +6203,7 @@
   "https://www.hostinger.com/blog/?p=11341",
   "https://www.hostinger.com/blog/?p=11317",
   "https://www.hostinger.com/blog/?p=11194",
-  "https://www.hostinger.com/blog/?p=9103",
-  "https://www.hostinger.com/blog/?p=11280"
+  "https://www.hostinger.com/blog/?p=9103"
  ],
  "Housing.com": [
   "https://medium.com/p/b5dbd492fe88",
@@ -8868,6 +8868,10 @@
   "5664c2f3e4b0957c43aa14f4:5666531469a91a17ec801e9c:65b1f007149f361907318203"
  ],
  "Kotlin": [
+  "https://blog.jetbrains.com/?post_type=kotlin&p=763980",
+  "https://blog.jetbrains.com/?post_type=kotlin&p=763942",
+  "https://blog.jetbrains.com/?post_type=kotlin&p=763024",
+  "https://blog.jetbrains.com/?post_type=kotlin&p=760787",
   "https://blog.jetbrains.com/?post_type=kotlin&p=763422",
   "https://blog.jetbrains.com/?post_type=kotlin&p=762861",
   "https://blog.jetbrains.com/?post_type=kotlin&p=761896",
@@ -8875,11 +8879,7 @@
   "https://blog.jetbrains.com/?post_type=kotlin&p=761144",
   "https://blog.jetbrains.com/?post_type=kotlin&p=759663",
   "https://blog.jetbrains.com/?post_type=kotlin&p=757982",
-  "https://blog.jetbrains.com/?post_type=kotlin&p=753700",
-  "https://blog.jetbrains.com/?post_type=kotlin&p=750101",
-  "https://blog.jetbrains.com/?post_type=kotlin&p=746576",
-  "https://blog.jetbrains.com/?post_type=kotlin&p=745924",
-  "https://blog.jetbrains.com/?post_type=kotlin&p=746126"
+  "https://blog.jetbrains.com/?post_type=kotlin&p=753700"
  ],
  "Kyle Kingsbury": [
   "https://aphyr.com/posts/432-rip-kovacs",
@@ -8913,11 +8913,11 @@
   "http://lambda-the-ultimate.org/ltu-blockchain-plt-thinktank"
  ],
  "Laravel": [
+  "https://laravel-news.com/laravel-13-45-0",
+  "https://laravel-news.com/laravel-cli",
+  "https://laravel-news.com/phactorial-php-math-latex-svg",
   "https://laravel-news.com/laravel-reimagined",
-  "https://laravel-news.com/laravel-rust",
-  "https://laravel-news.com/laravel-converse-agent-kit",
-  "https://laravel-news.com/laravel-ai-test-tool-approvals",
-  "https://laravel-news.com/laravel-cloud-bill-savings"
+  "https://laravel-news.com/laravel-rust"
  ],
  "Larry Land": [
   "https://lg.io/2016/10/12/cloudy-gamer-playing-overwatch-on-azures-new-monster-gpu-instances.html",
@@ -9212,6 +9212,7 @@
   "https://lea.verou.me/blog/2026/nudeps/"
  ],
  "Lerner Consulting Blog": [
+  "https://lernerpython.com/2026/12/02/python-glob-finding-files-that-match-a-pattern-with-pathlib/",
   "https://lernerpython.com/2026/12/01/python-list-files-in-a-directory-use-pathlibs-iterdir/",
   "https://lernerpython.com/2026/11/29/python-pathlib-one-interface-for-files-and-directories/",
   "https://lernerpython.com/2026/11/28/sorting-a-counter-by-key-ordering-a-text-histogram-with-sorted/",
@@ -9220,8 +9221,7 @@
   "https://lernerpython.com/2026/11/25/python-holidays-package-find-the-date-of-thanksgiving/",
   "https://lernerpython.com/?p=19401",
   "https://lernerpython.com/?p=18633",
-  "https://lernerpython.com/2026/11/24/python-tracebacks-with-rich-colorized-output-and-local-variables/",
-  "https://lernerpython.com/2026/11/22/python-loading-spinners-with-rich-using-console-status/"
+  "https://lernerpython.com/2026/11/24/python-tracebacks-with-rich-colorized-output-and-local-variables/"
  ],
  "Life Plus Linux": [
   "tag:blogger.com,1999:blog-6272733848189485006.post-3094632893629608548",
@@ -11052,6 +11052,7 @@
   "https://nikola-breznjak.com/blog/?p=4823"
  ],
  "Nordic APIs": [
+  "https://nordicapis.com/?p=24525",
   "https://nordicapis.com/?p=24475",
   "https://nordicapis.com/?p=24388",
   "https://nordicapis.com/?p=24455",
@@ -11060,8 +11061,7 @@
   "https://nordicapis.com/?p=24431",
   "https://nordicapis.com/?p=24420",
   "https://nordicapis.com/?p=24412",
-  "https://nordicapis.com/?p=24400",
-  "https://nordicapis.com/?p=24396"
+  "https://nordicapis.com/?p=24400"
  ],
  "Novoda": [
   "https://novoda.com/?p=10414",
@@ -11078,6 +11078,7 @@
   "https://novoda.com/?p=10009"
  ],
  "Nvidia": [
+  "https://blogs.nvidia.com/?p=100397",
   "https://blogs.nvidia.com/?p=100367",
   "https://blogs.nvidia.com/?p=100342",
   "https://blogs.nvidia.com/?p=100327",
@@ -11094,10 +11095,10 @@
   "https://blogs.nvidia.com/?p=100239",
   "https://blogs.nvidia.com/?p=100151",
   "https://blogs.nvidia.com/?p=100141",
-  "https://blogs.nvidia.com/?p=100047",
-  "https://blogs.nvidia.com/?p=98677"
+  "https://blogs.nvidia.com/?p=100047"
  ],
  "OCTO Technology": [
+  "https://blog.octo.com/sopo-2026--conference-de-chloe-lemarie",
   "https://blog.octo.com/la-school-of-product-2026--de-loutil-a-lusage-faire-adopter-lia-agentique-a-des-product-managers",
   "https://blog.octo.com/school-of-product-2026--iaffectivite--quand-lia-reconfigure-nos-emotions",
   "https://blog.octo.com/octo-sopo-lia-au-travail--sommes-nous-encore-aux-commandes",
@@ -11106,8 +11107,7 @@
   "https://blog.octo.com/school-of-product-2026-lia-au-service-de-lintelligence-collective",
   "https://blog.octo.com/la-school-of-product-2026--lia--lhumain-peut-il-encore-decider-sans-elle",
   "https://blog.octo.com/school-of-product-2026-rester-un-artisan-du-produit-dans-un-monde-ai-first",
-  "https://blog.octo.com/school-of-product-2026-comment-letat-revolutionne-le-quotidien-des-agents-publics",
-  "https://blog.octo.com/qualite-interne-et-rythme-de-livraison--pourquoi-le-code-se-degrade-et-comment-l'eviter"
+  "https://blog.octo.com/school-of-product-2026-comment-letat-revolutionne-le-quotidien-des-agents-publics"
  ],
  "OLX": [
   "https://medium.com/p/ee1519586520",
@@ -13111,6 +13111,8 @@
   "https://www.kodeco.com/ios/paths/object-oriented-programming"
  ],
  "Raymond Chen": [
+  "https://devblogs.microsoft.com/oldnewthing/?p=112913",
+  "https://devblogs.microsoft.com/oldnewthing/?p=112909",
   "https://devblogs.microsoft.com/oldnewthing/?p=112904",
   "https://devblogs.microsoft.com/oldnewthing/?p=112901",
   "https://devblogs.microsoft.com/oldnewthing/?p=112899",
@@ -13118,9 +13120,7 @@
   "https://devblogs.microsoft.com/oldnewthing/?p=112889",
   "https://devblogs.microsoft.com/oldnewthing/?p=112887",
   "https://devblogs.microsoft.com/oldnewthing/?p=112883",
-  "https://devblogs.microsoft.com/oldnewthing/?p=112879",
-  "https://devblogs.microsoft.com/oldnewthing/?p=112870",
-  "https://devblogs.microsoft.com/oldnewthing/?p=112866"
+  "https://devblogs.microsoft.com/oldnewthing/?p=112879"
  ],
  "Raymond Hettinger": [
   "http://rhettinger.wordpress.com/?p=134",
@@ -13140,6 +13140,10 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
+  "https://realpython.com/ai-benchmark-amazon-ergo/",
+  "https://realpython.com/ai-benchmark-glm-5-4/",
+  "https://realpython.com/quizzes/agentic-loop/",
+  "https://realpython.com/python-microservices-grpc/",
   "https://realpython.com/ai-benchmark-step-5/",
   "https://realpython.com/courses/plotting-declarative-charts-with-altair/",
   "https://realpython.com/quizzes/using-python-for-data-analysis/",
@@ -13152,17 +13156,13 @@
   "https://realpython.com/quizzes/python-timer/",
   "https://realpython.com/quizzes/python-toml/",
   "https://realpython.com/pandas-project-gradebook/",
-  "https://realpython.com/llm-evaluation/",
   "https://realpython.com/no-ai-slop-manifesto/",
-  "https://realpython.com/quizzes/llm-evaluation/",
+  "https://realpython.com/llm-evaluation/",
   "https://realpython.com/quizzes/no-ai-slop-manifesto/",
+  "https://realpython.com/quizzes/llm-evaluation/",
   "https://realpython.com/k-means-clustering-python/",
-  "https://realpython.com/python-conditional-statements/",
   "https://realpython.com/courses/build-ai-agent-scratch-python/",
   "https://realpython.com/quizzes/plotting-declarative-charts-with-altair/",
-  "https://realpython.com/quizzes/python-conditional-statements/",
-  "https://realpython.com/langchain-tutorial/",
-  "https://realpython.com/top-python-game-engines/",
   "https://realpython.com/courses/getting-started-with-git/",
   "https://realpython.com/podcasts/rpp/319/",
   "https://realpython.com/courses/coding-interview-practice-hashing-two-pointers-sliding-windows/",
@@ -14310,6 +14310,8 @@
   "https://www.serverless.com/blog/typography"
  ],
  "Shopify": [
+  "https://shopify.engineering/bfcm-skate-game",
+  "https://shopify.engineering/treewalker",
   "https://shopify.engineering/webmcp",
   "https://shopify.engineering/secure-agentic-apps",
   "https://shopify.engineering/cyber-chaos-monkey",
@@ -14754,10 +14756,15 @@
   "https://shopify.engineering/activemerchant-version-1-9-released"
  ],
  "SitePoint": [
+  "https://www.sitepoint.com/defense-in-depth-designing-the-security-layers-behind-a-withdraw-button/",
+  "https://www.sitepoint.com/moving-a-web-app-to-a-vps-a-developer-s-pre-migration-checklist/",
+  "https://www.sitepoint.com/how-to-pass-an-api-key-to-a-remote-mcp-server-in-cursor-claude-code-and-mcp-inspector/",
   "https://www.sitepoint.com/building-signalroot-ai-what-200-incident-tests-taught-me-about-trusting-ai-in-cloud-operations/",
+  "https://www.sitepoint.com/how-long-does-it-take-to-build-an-app-timelines-by-app-type-and-stage/",
   "https://www.sitepoint.com/building-a-javascript-media-analytics-dashboard-with-html5-audio-and-video-events/",
   "https://www.sitepoint.com/same-prompt-different-web-ai-search-citations-by-market/",
   "https://www.sitepoint.com/adtech-trends/",
+  "https://www.sitepoint.com/how-to-trace-every-request-through-your-node-js-logs-with-asynclocalstorage/",
   "https://www.sitepoint.com/social-features-in-web-development-building-testing-and-measuring-what-users-actually-use/",
   "https://www.sitepoint.com/how-to-implement-schema-for-answer-engine-optimization/",
   "https://www.sitepoint.com/ai-visibility-scores-explained-what-ecommerce-developers-can-measure-and-fix/",
@@ -14786,6 +14793,7 @@
   "https://www.sitepoint.com/how-ai-is-changing-e-commerce-product-photography-a-practical-image-processing-guide/",
   "https://www.sitepoint.com/from-ai-generated-html-to-a-wordpress-child-theme-a-practical-workflow/",
   "https://www.sitepoint.com/your-site-loads-but-google-can-t-crawl-it-catching-robots-txt-mistakes-after-a-migration/",
+  "https://www.sitepoint.com/how-to-clean-up-stock-photos-for-web-projects/",
   "https://www.sitepoint.com/what-an-ai-marketing-agent-actually-does-and-how-to-build-a-guarded-one/",
   "https://www.sitepoint.com/selling-digital-products-from-your-own-site-what-developers-and-designers-need-to-get-right/",
   "https://www.sitepoint.com/how-sd-card-photo-and-video-recovery-works-a-practical-guide-with-a-jpeg-carving-example/",
@@ -14795,6 +14803,7 @@
   "https://www.sitepoint.com/why-the-agent-isn-t-the-hard-part-where-developers-go-wrong-with-agentic-workflows/",
   "https://www.sitepoint.com/how-to-build-conference-talk-slides-with-ai-without-looking-generic/",
   "https://www.sitepoint.com/your-pose-model-gives-you-coordinates-not-meaning/",
+  "https://www.sitepoint.com/designing-apps-for-ai-glasses-6-checks-developers-should-make-before-shipping/",
   "https://www.sitepoint.com/how-to-add-ai-facial-expression-editing-to-your-video-pipeline-2026/",
   "https://www.sitepoint.com/working-with-eps-files-today-a-practical-guide-for-designers-and-developers/",
   "https://www.sitepoint.com/story-first-tools-second-a-practical-workflow-for-ai-generated-short-dramas/",
@@ -14846,14 +14855,7 @@
   "https://www.sitepoint.com/5-best-ai-anime-video-generators-in-2026-and-are-ai-anime-videos-worth-making/",
   "https://www.sitepoint.com/how-to-use-ip-geolocation-to-stop-bots-and-fraud-without-hurting-ux/",
   "https://www.sitepoint.com/how-to-improve-email-deliverability-rates/",
-  "https://www.sitepoint.com/shared-vs-dedicated-vcpus-how-to-tell-whether-your-vps-is-slowing-your-app-down/",
-  "https://www.sitepoint.com/how-to-use-developer-time-tracking-data-to-improve-sprint-planning-and-estimates/",
-  "https://www.sitepoint.com/what-breaks-when-a-self-hosted-llm-gateway-hits-1-000-concurrent-streams/",
-  "https://www.sitepoint.com/how-to-build-an-accessible-gold-value-calculator-in-vanilla-javascript/",
-  "https://www.sitepoint.com/what-actually-happens-when-a-kafka-region-fails/",
-  "https://www.sitepoint.com/why-transactional-emails-fail-after-deployment-a-practical-debugging-guide-for-developers/",
-  "https://www.sitepoint.com/building-reliable-product-emails-into-your-application/",
-  "https://www.sitepoint.com/how-text-to-image-ai-generators-work-and-5-tools-that-deliver-good-results/"
+  "https://www.sitepoint.com/shared-vs-dedicated-vcpus-how-to-tell-whether-your-vps-is-slowing-your-app-down/"
  ],
  "Skyscanner": [
   "https://medium.com/p/655167a49d2f",
@@ -15171,6 +15173,7 @@
   "2126"
  ],
  "Stack Overflow": [
+  "ef31c69e-9a87-440b-b1d0-e1b7d815be77",
   "06007c3d-661a-475e-aa66-db0d983e4bb0",
   "4ce7b3ed-47fe-4471-b3fa-1a1039c05ec2",
   "5a0f4b9d-2ec5-4f70-884c-d01cac213bb0",
@@ -15209,8 +15212,7 @@
   "f9482176-a574-4c5e-858c-e38018f2891d",
   "6f51dd12-6bbb-44da-b831-d5d4eafe9de0",
   "c077fd51-c06a-4456-882b-25580ea3f1b2",
-  "2ebc4597-984e-45d4-9b81-cb2a0046cdb8",
-  "f22d7111-f9e2-4469-89e9-cbe110bb74be"
+  "2ebc4597-984e-45d4-9b81-cb2a0046cdb8"
  ],
  "Stanko Tadi\u0107": [
   "https://muffinman.io/blog/show-page-titles-firefox-on-pinned-tabs/",
@@ -15515,6 +15517,7 @@
   "https://medium.com/p/9e47a6c8743b"
  ],
  "Stripe": [
+  "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
   "https://stripe.com/blog/custom-software-specialized-workflows-and-other-new-growth-paths-from-saas-platform-summit",
   "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
   "https://stripe.com/blog/analyze-your-stripe-data-directly-with-your-agent",
@@ -15523,8 +15526,7 @@
   "https://stripe.com/blog/trends-from-money20-20-2026-the-rise-of-hidden-financial-services",
   "https://stripe.com/blog/saas-platform-trends-in-AI-era",
   "https://stripe.com/blog/new-ways-for-fintechs-to-move-money-and-expand-globally",
-  "https://stripe.com/blog/real-time-stripe-data-postgres",
-  "https://stripe.com/blog/economics-of-ai-monetization"
+  "https://stripe.com/blog/real-time-stripe-data-postgres"
  ],
  "SurveyMonkey": [
   "https://www.surveymonkey.com/curiosity/ask-the-market-gamers-and-ai/",
@@ -15704,6 +15706,7 @@
   "https://www.thecodedself.com/A-Caution-On-Superfluous-Code/"
  ],
  "The Daily WTF": [
+  "https://thedailywtf.com/articles/java-dot-cpp",
   "https://thedailywtf.com/articles/what-the-font",
   "https://thedailywtf.com/articles/switched-on-readability",
   "https://thedailywtf.com/articles/mental-health",
@@ -15717,8 +15720,7 @@
   "https://thedailywtf.com/articles/building-a-line",
   "https://thedailywtf.com/articles/unenumerbrated",
   "https://thedailywtf.com/articles/the-artist-formerly-known-as",
-  "https://thedailywtf.com/articles/next-month",
-  "https://thedailywtf.com/articles/in-the-hole"
+  "https://thedailywtf.com/articles/next-month"
  ],
  "Thomas Young": [
   "https://upcoder.com/22/the-alignment-trap-ai-safety-as-path-to-power",
@@ -16034,6 +16036,13 @@
   "https://engineering.tumblr.com/post/733445594295762944"
  ],
  "Twilio": [
+  "https://www.twilio.com/en-us/blog/products/launches/introducing-voice-configurations",
+  "https://www.twilio.com/en-us/blog/insights/retention-marketing",
+  "https://www.twilio.com/en-us/blog/insights/cloud-comms/what-is-business-messaging",
+  "https://www.twilio.com/en-us/blog/developers/tutorials/building-blocks/getting-started-voice-ai",
+  "https://www.twilio.com/en-us/blog/insights/cloud-comms/push-notifications-vs-sms",
+  "https://www.twilio.com/en-us/blog/how-to-code-video-games",
+  "https://www.twilio.com/en-us/blog/12-sms-templates-examples-to-get-you-started",
   "https://www.twilio.com/en-us/blog/events/signal-london-2026",
   "https://www.twilio.com/en-us/blog/developers/tutorials/integrations/blueprint-voice-ai-agent-guardrails-twilio-aws",
   "https://www.twilio.com/en-us/blog/developers/best-practices/voice-ai-agent-reference-architecture",
@@ -16056,14 +16065,7 @@
   "https://www.twilio.com/en-us/blog/developers/best-practices/verify-passkeys-totp-push",
   "https://www.twilio.com/en-us/blog/developers/tutorials/integrations/memory-architecture-ai-agents-conversations-amazon-bedrock",
   "https://www.twilio.com/en-us/blog/insights/where-to-deploy-conversational-ai-first",
-  "https://www.twilio.com/en-us/blog/products/enhancements-to-twilio-segment-journeys",
-  "https://www.twilio.com/en-us/blog/insights/6-tips-for-responding-to-your-email-recipients",
-  "https://www.twilio.com/en-us/blog/insights/the-best-time-to-send-your-email-campaign",
-  "https://www.twilio.com/en-us/blog/insights/evaluate-ai-agents-production",
-  "https://www.twilio.com/en-us/blog/events/Builders-in-the-Spotlight--How-EMEA-Champions-Brought-SIGNAL-Paris-to-Life",
-  "https://www.twilio.com/en-us/blog/products/new-capabilities-conversation-relay-intelligence-twilio-agent-connect",
-  "https://www.twilio.com/en-us/blog/products/launches/conversation-intelligence-operators-ai-agent-supervision",
-  "https://www.twilio.com/en-us/blog/insights/why-you-should-not-use-noreplydomain-com-in-your-emails"
+  "https://www.twilio.com/en-us/blog/products/enhancements-to-twilio-segment-journeys"
  ],
  "Una Kravets": [
   "https://una.im/modern-css-theming/",
