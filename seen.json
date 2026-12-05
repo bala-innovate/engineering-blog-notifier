@@ -749,6 +749,7 @@
   "https://artsy.github.io/blog/2022/04/13/stepping-out-of-the-knowledge-zone/"
  ],
  "Atomic Object": [
+  "https://spin.atomicobject.com/?p=3676445",
   "https://spin.atomicobject.com/?p=3676479",
   "https://spin.atomicobject.com/?p=3676474",
   "https://spin.atomicobject.com/?p=3676237",
@@ -757,8 +758,7 @@
   "https://spin.atomicobject.com/?p=3676328",
   "https://spin.atomicobject.com/?p=3676368",
   "https://spin.atomicobject.com/?p=3676339",
-  "https://spin.atomicobject.com/?p=3676250",
-  "https://spin.atomicobject.com/?p=3676258"
+  "https://spin.atomicobject.com/?p=3676250"
  ],
  "Auth0": [
   "https://auth0.com/blog/selecting-right-auth0-plan-for-production-security/",
@@ -13130,18 +13130,19 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
+  "https://realpython.com/quizzes/emacs-the-best-python-editor/",
+  "https://realpython.com/python-interface/",
+  "https://realpython.com/openpyxl-excel-spreadsheets-python/",
+  "https://realpython.com/python-json/",
+  "https://realpython.com/modern-web-automation-with-python-and-selenium/",
+  "https://realpython.com/get-started-with-fastapi/",
+  "https://realpython.com/python-web-scraping-practical-introduction/",
   "https://realpython.com/ai-news-weekly-2026-12-04/",
+  "https://realpython.com/python-scope-legb-rule/",
+  "https://realpython.com/linked-lists-python/",
+  "https://realpython.com/list-comprehension-python/",
   "https://realpython.com/podcasts/rpp/321/",
   "https://realpython.com/quizzes/python-typer-cli/",
-  "https://realpython.com/manage-users-in-django-admin/",
-  "https://realpython.com/python-min-and-max/",
-  "https://realpython.com/iterate-through-dictionary-python/",
-  "https://realpython.com/natural-language-processing-spacy-python/",
-  "https://realpython.com/python-async-features/",
-  "https://realpython.com/python-constants/",
-  "https://realpython.com/introducing-realjs/",
-  "https://realpython.com/python-sleep/",
-  "https://realpython.com/python-iterators-iterables/",
   "https://realpython.com/quizzes/python-itertools/",
   "https://realpython.com/quizzes/agentic-loop/",
   "https://realpython.com/courses/plotting-declarative-charts-with-altair/",
@@ -13152,12 +13153,11 @@
   "https://realpython.com/podcasts/rpp/320/",
   "https://realpython.com/quizzes/python-timer/",
   "https://realpython.com/quizzes/python-toml/",
-  "https://realpython.com/quizzes/no-ai-slop-manifesto/",
   "https://realpython.com/courses/build-ai-agent-scratch-python/",
   "https://realpython.com/courses/getting-started-with-git/",
   "https://realpython.com/podcasts/rpp/319/",
-  "https://realpython.com/courses/coding-interview-practice-hashing-two-pointers-sliding-windows/",
   "https://realpython.com/courses/coding-interview-practice-prefix-sums-binary-search/",
+  "https://realpython.com/courses/coding-interview-practice-hashing-two-pointers-sliding-windows/",
   "https://realpython.com/podcasts/rpp/318/",
   "https://realpython.com/courses/converting-documents-markdown-markitdown/",
   "https://realpython.com/podcasts/rpp/317/",
@@ -14748,6 +14748,7 @@
   "https://shopify.engineering/activemerchant-version-1-9-released"
  ],
  "SitePoint": [
+  "https://www.sitepoint.com/shared-hosting-explained-what-you-share-what-you-control-and-how-to-spot-its-limits/",
   "https://www.sitepoint.com/choosing-the-right-browser-storage-for-javascript-applications-localstorage-sessionstorage-and-indexeddb/",
   "https://www.sitepoint.com/building-an-mcp-server-for-seo-data-query-googlebot-logs-from-claude-or-another-ai-client/",
   "https://www.sitepoint.com/7-checks-developers-should-make-before-shipping-conditional-logic-in-web-forms/",
@@ -14846,8 +14847,7 @@
   "https://www.sitepoint.com/best-accounts-receivable-ar-software-platforms/",
   "https://www.sitepoint.com/when-should-you-remove-nat-from-an-on-prem-kubernetes-network/",
   "https://www.sitepoint.com/design-workflow-ai-era-vitalii-khomenko/",
-  "https://www.sitepoint.com/running-wireguard-for-a-development-team-the-hidden-cost-of-vpn-maintenance/",
-  "https://www.sitepoint.com/data-driven-pages-that-never-go-stale-a-practical-guide/"
+  "https://www.sitepoint.com/running-wireguard-for-a-development-team-the-hidden-cost-of-vpn-maintenance/"
  ],
  "Skyscanner": [
   "https://medium.com/p/655167a49d2f",
