@@ -13101,6 +13101,7 @@
   "https://www.kodeco.com/ios/paths/object-oriented-programming"
  ],
  "Raymond Chen": [
+  "https://devblogs.microsoft.com/oldnewthing/?p=112926",
   "https://devblogs.microsoft.com/oldnewthing/?p=112918",
   "https://devblogs.microsoft.com/oldnewthing/?p=112913",
   "https://devblogs.microsoft.com/oldnewthing/?p=112909",
@@ -13109,8 +13110,7 @@
   "https://devblogs.microsoft.com/oldnewthing/?p=112899",
   "https://devblogs.microsoft.com/oldnewthing/?p=112895",
   "https://devblogs.microsoft.com/oldnewthing/?p=112889",
-  "https://devblogs.microsoft.com/oldnewthing/?p=112887",
-  "https://devblogs.microsoft.com/oldnewthing/?p=112883"
+  "https://devblogs.microsoft.com/oldnewthing/?p=112887"
  ],
  "Raymond Hettinger": [
   "http://rhettinger.wordpress.com/?p=134",
@@ -15722,8 +15722,7 @@
   "https://upcoder.com/18/static-libs-do-not-modular-make"
  ],
  "Thoughtbot": [
-  "https://thoughtbot.com/blog/when-the-n-1-fix-becomes-the-problem",
-  "https://thoughtbot.com/blog/nwrug-s-manchester-uk-december-2026-meeting-festive-social"
+  "https://thoughtbot.com/blog/when-the-n-1-fix-becomes-the-problem"
  ],
  "Thumbtack": [
   "https://medium.com/p/7a381b47c640",
