@@ -846,6 +846,7 @@
   "http://bandcamptech.wordpress.com/?p=12"
  ],
  "Bartlomiej Filipek": [
+  "https://www.cppstories.com/2024/common-filesystem-cpp20/",
   "https://www.cppstories.com/2026/cpp26_contracts/",
   "https://www.cppstories.com/2018/05/using-optional/",
   "https://www.cppstories.com/2026/hardening-experiments/",
@@ -869,8 +870,7 @@
   "https://www.cppstories.com/2024/cpp23_more_examples/",
   "https://www.cppstories.com/2024/cpp23_lib/",
   "https://www.cppstories.com/2024/cpp23_lang/",
-  "https://www.cppstories.com/2024/zones_around_world_chrono/",
-  "https://www.cppstories.com/2024/chrono_dates_zones/"
+  "https://www.cppstories.com/2024/zones_around_world_chrono/"
  ],
  "Bazaarvoice": [
   "https://blog.developer.bazaarvoice.com/?p=2012",
@@ -1671,6 +1671,7 @@
   "https://www.databricks.com/blog/data-driven-approach-ai-governance"
  ],
  "Dave Cheney": [
+  "https://dave.cheney.net/2026/12/06/please-excuse-our-mess",
   "https://dave.cheney.net/?p=4428",
   "https://dave.cheney.net/?p=4412",
   "https://dave.cheney.net/?p=4373",
@@ -1689,8 +1690,7 @@
   "https://dave.cheney.net/?p=3894",
   "https://dave.cheney.net/?p=3882",
   "https://dave.cheney.net/?p=3876",
-  "https://dave.cheney.net/?p=3873",
-  "https://dave.cheney.net/?p=3848"
+  "https://dave.cheney.net/?p=3873"
  ],
  "David Walsh": [
   "https://davidwalsh.name/?p=27898",
