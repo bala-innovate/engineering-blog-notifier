@@ -1671,6 +1671,7 @@
   "https://www.databricks.com/blog/data-driven-approach-ai-governance"
  ],
  "Dave Cheney": [
+  "https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline",
   "https://dave.cheney.net/2026/12/06/please-excuse-our-mess",
   "https://dave.cheney.net/?p=4428",
   "https://dave.cheney.net/?p=4412",
@@ -1689,8 +1690,7 @@
   "https://dave.cheney.net/?p=3897",
   "https://dave.cheney.net/?p=3894",
   "https://dave.cheney.net/?p=3882",
-  "https://dave.cheney.net/?p=3876",
-  "https://dave.cheney.net/?p=3873"
+  "https://dave.cheney.net/?p=3876"
  ],
  "David Walsh": [
   "https://davidwalsh.name/?p=27898",
@@ -8097,6 +8097,7 @@
   "https://www.jeremykun.com/2011/06/12/googles-pagerank-introduction/"
  ],
  "Jerry Gamblin": [
+  "https://jerrygamblin.com/?p=3662",
   "https://jerrygamblin.com/?p=3635",
   "https://jerrygamblin.com/?p=3619",
   "https://jerrygamblin.com/?p=3563",
@@ -8105,8 +8106,7 @@
   "https://jerrygamblin.com/?p=3521",
   "https://jerrygamblin.com/?p=3512",
   "https://jerrygamblin.com/?p=3505",
-  "https://jerrygamblin.com/?p=3498",
-  "https://jerrygamblin.com/?p=3486"
+  "https://jerrygamblin.com/?p=3498"
  ],
  "Jesal Gadhia": [
   "https://jes.al/2025/01/how-break-cycle-of-firefighting",
@@ -8672,6 +8672,7 @@
   "https://blog.reverberate.org/2018/08/07/bloaty-1.0.html"
  ],
  "Josh Sherman": [
+  "https://joshtronic.com/2026/12/06/aged-like-milk/",
   "https://joshtronic.com/2026/11/29/lobotomizing-my-agent/",
   "https://joshtronic.com/2026/11/22/eleventy-rebuilt-rust/",
   "https://joshtronic.com/2026/11/15/i-cut-my-test-suite-time-in-half/",
@@ -8682,8 +8683,7 @@
   "https://joshtronic.com/2026/10/11/pros-cons-self-hosted-git/",
   "https://joshtronic.com/2026/10/04/confessions-domain-hoarder/",
   "https://joshtronic.com/2026/09/27/rediscovering-long-form-email/",
-  "https://joshtronic.com/2026/09/20/i-stopped-drinking-the-ai-kool-aid/",
-  "https://joshtronic.com/2026/09/13/new-pic-who-dis/"
+  "https://joshtronic.com/2026/09/20/i-stopped-drinking-the-ai-kool-aid/"
  ],
  "Juan Treminio": [
   "https://jtreminio.com/blog/openapi-tutorial-part-iii-paths-and-basic-request-data/",
@@ -9675,6 +9675,7 @@
   "https://blog.rinesi.com/2026/12/frontier-planet/index.html"
  ],
  "Marco Pivetta": [
+  "https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/",
   "https://ocramius.github.io/blog/php-logging-with-psr-3/",
   "https://ocramius.github.io/blog/reviving-the-blog/",
   "https://ocramius.github.io/blog/roave-better-reflection-v2.0/",
@@ -9683,8 +9684,7 @@
   "https://ocramius.github.io/blog/on-aggregates-and-external-context-interactions/",
   "https://ocramius.github.io/blog/proxy-manager-2-0-0-release/",
   "https://ocramius.github.io/blog/doctrine-orm-optimization-hydration/",
-  "https://ocramius.github.io/blog/when-to-declare-classes-final/",
-  "https://ocramius.github.io/blog/proxy-manager-1-0-0-release/"
+  "https://ocramius.github.io/blog/when-to-declare-classes-final/"
  ],
  "Marek Majkowski": [
   "https://idea.popcount.org/2023-04-01-orange-ftth-and-ipv6---part-two",
