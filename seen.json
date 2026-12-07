@@ -1625,6 +1625,7 @@
   "https://danluu.com/randomize-hn/"
  ],
  "Daniel Doubrovkine (dB.)": [
+  "https://code.dblock.org/2026/12/06/run-the-tests-most-likely-to-fail",
   "https://code.dblock.org/2026/12/04/work-stealing-on-github-actions-without-a-database",
   "https://code.dblock.org/2026/12/01/working-around-terminal-limitations-with-karabiner",
   "https://code.dblock.org/2026/11/29/starting-claude-code-sessions-on-my-mac-from-my-phone",
@@ -1643,8 +1644,7 @@
   "https://code.dblock.org/2026/11/04/distributing-a-rust-app-everywhere",
   "https://code.dblock.org/2026/10/31/introducing-svet-a-git-repository-linter",
   "https://code.dblock.org/2026/10/30/the-matter-of-taste",
-  "https://code.dblock.org/2026/10/29/one-tool-for-the-spell-checking-job",
-  "https://code.dblock.org/2026/10/23/i-am-just-one-engineer-armed-with-ai"
+  "https://code.dblock.org/2026/10/29/one-tool-for-the-spell-checking-job"
  ],
  "Daniel Schmidt": [
   "https://medium.com/p/825e6dedf46d",
@@ -1948,6 +1948,7 @@
   "https://domenicoluciani.com/2023/05/01/bookmarks.html"
  ],
  "Dragan Djuric": [
+  "http://dragan.rocks/articles/26/Clojurists-Together-Project-Proposal-AI-Detector-in-Clojure",
   "http://dragan.rocks/articles/25/Gemma-3-AI-model-in-Clojure",
   "http://dragan.rocks/articles/25/Clojure-AI-ML-high-performance-Uncomplicate",
   "http://dragan.rocks/articles/25/Four-Ways-to-ONNX-on-GPU-in-Clojure-and-CUDA",
@@ -1956,8 +1957,7 @@
   "http://dragan.rocks/articles/24/Apple-Silicon-Support-for-Clojure-Neanderthal-Fast-Matrix-Library",
   "http://dragan.rocks/articles/22/Recurrent-networks-hello-world-sequence-prediction-in-Clojure-with-new-Deep-Diamond",
   "http://dragan.rocks/articles/22/Clojure-Sound-5-Double-Click-with-Foot-Control",
-  "http://dragan.rocks/articles/22/Clojure-Sound-4-Ctrl-Left-Pedal",
-  "http://dragan.rocks/articles/22/Clojure-Sound-3-Hello-MIDI-Controller"
+  "http://dragan.rocks/articles/22/Clojure-Sound-4-Ctrl-Left-Pedal"
  ],
  "Drew DeVault": [
   "https://drewdevault.com/blog/A-weird-little-terminal/",
@@ -6195,6 +6195,7 @@
   "https://medium.com/p/e08972ae873e"
  ],
  "Hostinger": [
+  "https://www.hostinger.com/blog/?p=11587",
   "https://www.hostinger.com/blog/?p=11584",
   "https://www.hostinger.com/blog/?p=11557",
   "https://www.hostinger.com/blog/?p=11573",
@@ -6202,8 +6203,7 @@
   "https://www.hostinger.com/blog/?p=11467",
   "https://www.hostinger.com/blog/?p=11434",
   "https://www.hostinger.com/blog/?p=11378",
-  "https://www.hostinger.com/blog/?p=11356",
-  "https://www.hostinger.com/blog/?p=11351"
+  "https://www.hostinger.com/blog/?p=11356"
  ],
  "Housing.com": [
   "https://medium.com/p/b5dbd492fe88",
@@ -7763,6 +7763,7 @@
  ],
  "Jeremy Kun": [
   "https://www.jeremykun.com/2011/06/20/featured-posts/",
+  "https://www.jeremykun.com/shortform/2026-12-06-2216/",
   "https://www.jeremykun.com/shortform/2026-11-30-1600/",
   "https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/",
   "https://www.jeremykun.com/shortform/2026-11-23-2007/",
@@ -9212,6 +9213,7 @@
   "https://lea.verou.me/blog/2026/nudeps/"
  ],
  "Lerner Consulting Blog": [
+  "https://lernerpython.com/2026/12/06/python-pathlib-path-walk-listing-all-subdirectories-and-files/",
   "https://lernerpython.com/2026/12/02/python-glob-finding-files-that-match-a-pattern-with-pathlib/",
   "https://lernerpython.com/2026/12/01/python-list-files-in-a-directory-use-pathlibs-iterdir/",
   "https://lernerpython.com/2026/11/29/python-pathlib-one-interface-for-files-and-directories/",
@@ -9220,8 +9222,7 @@
   "https://lernerpython.com/2026/11/26/python-holidays-module-finding-the-earliest-thanksgiving/",
   "https://lernerpython.com/2026/11/25/python-holidays-package-find-the-date-of-thanksgiving/",
   "https://lernerpython.com/?p=19401",
-  "https://lernerpython.com/?p=18633",
-  "https://lernerpython.com/2026/11/24/python-tracebacks-with-rich-colorized-output-and-local-variables/"
+  "https://lernerpython.com/?p=18633"
  ],
  "Life Plus Linux": [
   "tag:blogger.com,1999:blog-6272733848189485006.post-3094632893629608548",
@@ -9623,7 +9624,6 @@
   "https://www.maptiler.com/news/2014/01/visual-georeferencing-in-maptiler-0-5-2"
  ],
  "Marcelo Rinesi": [
-  "https://blog.rinesi.com/2026/03/the-net-sum-of-love/index.html",
   "https://blog.rinesi.com/2026/03/investing-sci-fi/index.html",
   "https://blog.rinesi.com/2026/03/emergent-artifact-12/index.html",
   "https://blog.rinesi.com/2026/03/choir/index.html",
@@ -9672,7 +9672,8 @@
   "https://blog.rinesi.com/2026/11/the-shape-of-the-game-update/index.html",
   "https://blog.rinesi.com/2026/11/mechanical-life/index.html",
   "https://blog.rinesi.com/2026/11/things-unspoken/index.html",
-  "https://blog.rinesi.com/2026/12/frontier-planet/index.html"
+  "https://blog.rinesi.com/2026/12/frontier-planet/index.html",
+  "https://blog.rinesi.com/2026/12/unsilent-walls/index.html"
  ],
  "Marco Pivetta": [
   "https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/",
@@ -14748,9 +14749,12 @@
   "https://shopify.engineering/activemerchant-version-1-9-released"
  ],
  "SitePoint": [
+  "https://www.sitepoint.com/ai-payment-analytics-trust/",
+  "https://www.sitepoint.com/top-5-ai-face-swap-video-tools-in-2026-what-to-compare-before-you-choose/",
   "https://www.sitepoint.com/from-figma-to-production-engineering-wcag-compliant-design-system-components-at-scale/",
   "https://www.sitepoint.com/contact-center-metrics-from-raw-call-logs-service-level-abandonment-and-erlang-c-in-sql-and-python/",
   "https://www.sitepoint.com/shared-hosting-explained-what-you-share-what-you-control-and-how-to-spot-its-limits/",
+  "https://www.sitepoint.com/should-you-split-that-task-a-practical-guide-to-sub-agents-in-ai-coding-tools/",
   "https://www.sitepoint.com/choosing-the-right-browser-storage-for-javascript-applications-localstorage-sessionstorage-and-indexeddb/",
   "https://www.sitepoint.com/building-an-mcp-server-for-seo-data-query-googlebot-logs-from-claude-or-another-ai-client/",
   "https://www.sitepoint.com/your-back-button-is-breaking-accessibility-restoring-focus-when-users-return-to-a-product-grid/",
@@ -14844,10 +14848,7 @@
   "https://www.sitepoint.com/find-orphan-pages-and-buried-content-build-an-internal-link-graph-for-your-site/",
   "https://www.sitepoint.com/how-much-latency-does-a-self-hosted-llm-gateway-add-langfuse-vs-litellm-vs-acruxcore/",
   "https://www.sitepoint.com/top-6-ai-detector-tools-in-2026-features-accuracy-claims-and-when-to-trust-them/",
-  "https://www.sitepoint.com/best-ai-app-builders/",
-  "https://www.sitepoint.com/preventing-api-contract-drift-in-typescript-applications/",
-  "https://www.sitepoint.com/automating-contract-signing-in-node-js-webhooks-verification-and-storing-signed-pdfs/",
-  "https://www.sitepoint.com/how-to-migrate-an-elementor-site-to-the-wordpress-block-editor/"
+  "https://www.sitepoint.com/best-ai-app-builders/"
  ],
  "Skyscanner": [
   "https://medium.com/p/655167a49d2f",
@@ -15828,6 +15829,7 @@
   "https://medium.com/p/757e0e6d32e4"
  ],
  "Trivago": [
+  "https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/",
   "https://tech.trivago.com/post/2026-11-30-web-performance-journey-part-1-doing-less-on-the-page/",
   "https://tech.trivago.com/post/2026-11-12-recycle-your-tests-many-shades-of-green/",
   "https://tech.trivago.com/post/2026-10-20-spin-up-test-tear-down-how-trivago-runs-600-preview-environments-on-kubernetes/",
