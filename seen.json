@@ -1,5 +1,6 @@
 {
  ".NET": [
+  "https://devblogs.microsoft.com/dotnet/?p=61404",
   "https://devblogs.microsoft.com/dotnet/?p=61381",
   "https://devblogs.microsoft.com/dotnet/?p=61359",
   "https://devblogs.microsoft.com/dotnet/?p=61302",
@@ -8,8 +9,7 @@
   "https://devblogs.microsoft.com/dotnet/?p=61260",
   "https://devblogs.microsoft.com/dotnet/?p=61205",
   "https://devblogs.microsoft.com/dotnet/?p=61211",
-  "https://devblogs.microsoft.com/dotnet/?p=61189",
-  "https://devblogs.microsoft.com/dotnet/?p=61184"
+  "https://devblogs.microsoft.com/dotnet/?p=61189"
  ],
  "0xADADA": [
   "https://0xadada.pub/2024/06/23/the-disappearance-of-lived-time-film/",
@@ -303,6 +303,7 @@
   "https://alanastorm.com/?p=12538"
  ],
  "Alex Russell": [
+  "https://infrequently.org/2026/12/contemporary-web-architecture-guidance/",
   "https://infrequently.org/2026/11/app-stores-pwas-and-corruption/",
   "https://infrequently.org/2026/09/microlighter/",
   "https://infrequently.org/2026/08/notes-on-performance-remediation-strategies/",
@@ -331,8 +332,7 @@
   "https://infrequently.org/2024/08/the-landscape/",
   "https://infrequently.org/2024/07/misfire/",
   "https://infrequently.org/2024/03/why-browsers-get-built/",
-  "https://infrequently.org/2024/02/home-screen-advantage/",
-  "https://infrequently.org/2024/01/performance-inequality-gap-2024/"
+  "https://infrequently.org/2024/02/home-screen-advantage/"
  ],
  "Amit Merchant": [
   "https://www.amitmerchant.com/ai-can-write-rust-why-do-we-need-laravel-rust",
@@ -1659,16 +1659,16 @@
   "https://medium.com/p/bf3aa4a715e5"
  ],
  "Databricks": [
+  "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing",
+  "https://www.databricks.com/blog/databricks-expands-middle-east-presence-new-office-uae",
+  "https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel",
   "https://www.databricks.com/blog/your-next-growth-channel-bring-your-app-databricks-marketplace",
   "https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization",
   "https://www.databricks.com/blog/how-verana-health-accelerated-clinical-research-and-patient-treatments-databricks-genie",
   "https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data",
   "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
   "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp",
-  "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
-  "https://www.databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration",
-  "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
-  "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code"
+  "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks"
  ],
  "Dave Cheney": [
   "https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline",
@@ -2131,6 +2131,7 @@
   "https://www.erlang-solutions.com/?p=12178"
  ],
  "Evan Hahn": [
+  "https://evanhahn.com/helmet-9/",
   "https://evanhahn.com/java-and-javascript-are-similar-actually/",
   "https://evanhahn.com/notes-from-november-2026/",
   "https://evanhahn.com/static-site-generators-are-weird/",
@@ -5673,6 +5674,7 @@
   "https://www.gosquared.com/blog/?p=10129"
  ],
  "Grab": [
+  "https://engineering.grab.com/part-1-grading-an-analytics-agent",
   "https://engineering.grab.com/art-of-sending-less",
   "https://engineering.grab.com/part-2-ads-simulation-blogpost",
   "https://engineering.grab.com/part-1-ads-simulation-blogpost",
@@ -5681,8 +5683,7 @@
   "https://engineering.grab.com/shared-merchant-data-service",
   "https://engineering.grab.com/app-stability-at-scale-with-a-layered-defense",
   "https://engineering.grab.com/grabmart-data-for-faster-disease-outbreak-detection",
-  "https://engineering.grab.com/price-sensitivity-profiling-using-llm",
-  "https://engineering.grab.com/powering-ai-led-research-through-simulation"
+  "https://engineering.grab.com/price-sensitivity-profiling-using-llm"
  ],
  "Graham King": [
   "https://darkcoding.net/software/personal-ai-evals-aug-2025/",
@@ -9628,7 +9629,6 @@
   "https://www.maptiler.com/news/2014/01/visual-georeferencing-in-maptiler-0-5-2"
  ],
  "Marcelo Rinesi": [
-  "https://blog.rinesi.com/2026/03/investing-sci-fi/index.html",
   "https://blog.rinesi.com/2026/03/emergent-artifact-12/index.html",
   "https://blog.rinesi.com/2026/03/choir/index.html",
   "https://blog.rinesi.com/2026/03/already-disruptive/index.html",
@@ -9677,7 +9677,8 @@
   "https://blog.rinesi.com/2026/11/mechanical-life/index.html",
   "https://blog.rinesi.com/2026/11/things-unspoken/index.html",
   "https://blog.rinesi.com/2026/12/frontier-planet/index.html",
-  "https://blog.rinesi.com/2026/12/unsilent-walls/index.html"
+  "https://blog.rinesi.com/2026/12/unsilent-walls/index.html",
+  "https://blog.rinesi.com/2026/12/the-terrain-of-the-game/index.html"
  ],
  "Marco Pivetta": [
   "https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/",
@@ -13116,6 +13117,7 @@
   "https://www.kodeco.com/ios/paths/object-oriented-programming"
  ],
  "Raymond Chen": [
+  "https://devblogs.microsoft.com/oldnewthing/?p=112938",
   "https://devblogs.microsoft.com/oldnewthing/?p=112931",
   "https://devblogs.microsoft.com/oldnewthing/?p=112926",
   "https://devblogs.microsoft.com/oldnewthing/?p=112918",
@@ -13124,8 +13126,7 @@
   "https://devblogs.microsoft.com/oldnewthing/?p=112904",
   "https://devblogs.microsoft.com/oldnewthing/?p=112901",
   "https://devblogs.microsoft.com/oldnewthing/?p=112899",
-  "https://devblogs.microsoft.com/oldnewthing/?p=112895",
-  "https://devblogs.microsoft.com/oldnewthing/?p=112889"
+  "https://devblogs.microsoft.com/oldnewthing/?p=112895"
  ],
  "Raymond Hettinger": [
   "http://rhettinger.wordpress.com/?p=134",
