@@ -560,8 +560,8 @@
   "https://www.andrewcbancroft.com/portfolio/"
  ],
  "Android": [
-  "tag:developer.android.com,2026-12-09:/blog/posts/opinionated-build-guidance-for-large-projects",
   "tag:developer.android.com,2026-12-09:/blog/posts/migrate-views-ui-to-jetpack-compose",
+  "tag:developer.android.com,2026-12-09:/blog/posts/opinionated-build-guidance-for-large-projects",
   "tag:developer.android.com,2026-12-08:/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api",
   "tag:developer.android.com,2026-12-07:/blog/posts/porter-cut-anrs-memory-use-profiling-manager",
   "tag:developer.android.com,2026-12-04:/blog/posts/the-first-beta-of-android-18",
@@ -1401,6 +1401,7 @@
   "https://engineering.clever.com/?p=154"
  ],
  "Cloudflare": [
+  "01M9E1GQ89DDRC93M5F61XSVZG",
   "01M992J6W8J9NDKMKK6VP06R2N",
   "01M8VY9KRYF49Y5TK1GZGQQ4RY",
   "01M9BAS3A39BVKQEGXYXT8J8KX",
@@ -1419,8 +1420,7 @@
   "01M7B8MAKWAA44XACM7ZT7P4NN",
   "01M7B3YSRJB0B2GD4ZN00Q227F",
   "01M7950HA1NFDM7V5HW3AMZ0SB",
-  "01M742VWRK37TPYYPMXERSCWKN",
-  "01M6SMASVYY5EVPJPHFF7WNPFG"
+  "01M742VWRK37TPYYPMXERSCWKN"
  ],
  "Codrops": [
   "https://tympanus.net/codrops/?p=129482",
@@ -1659,6 +1659,8 @@
   "https://medium.com/p/bf3aa4a715e5"
  ],
  "Databricks": [
+  "https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage",
+  "https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse",
   "https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router",
   "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing",
   "https://www.databricks.com/blog/databricks-expands-middle-east-presence-new-office-uae",
@@ -1666,9 +1668,7 @@
   "https://www.databricks.com/blog/your-next-growth-channel-bring-your-app-databricks-marketplace",
   "https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization",
   "https://www.databricks.com/blog/how-verana-health-accelerated-clinical-research-and-patient-treatments-databricks-genie",
-  "https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data",
-  "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
-  "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp"
+  "https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data"
  ],
  "Dave Cheney": [
   "https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline",
@@ -1994,6 +1994,7 @@
   "https://drewdevault.com/blog/No-Billionares-at-FOSDEM-please/"
  ],
  "Dropbox": [
+  "https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi",
   "https://dropbox.tech/machine-learning/how-two-engineer-side-projects-became-the-agent-taking-action-inside-dropbox",
   "https://dropbox.tech/machine-learning/how-aiassisted-development-helped-us-build-the-new-dropbox-experience",
   "https://dropbox.tech/machine-learning/evolving-calendar-assistant-reclaim-to-be-ai-native",
@@ -2002,8 +2003,7 @@
   "https://dropbox.tech/security/how-our-inhouse-auditor-tests-cookie-behavior-across-hundreds-of-web-surfaces",
   "https://dropbox.tech/infrastructure/improving-infrastructure-efficiency-for-growing-demand-in-the-age-of-ai",
   "https://dropbox.tech/infrastructure/how-our-universal-content-processing-platform-riviera-evolved-for-ai-and-beyond",
-  "https://dropbox.tech/machine-learning/how-we-turned-ai-evaluations-into-better-responses-in-dash-chat",
-  "https://dropbox.tech/security/dropbox-mcp-dash-design-code-security"
+  "https://dropbox.tech/machine-learning/how-we-turned-ai-evaluations-into-better-responses-in-dash-chat"
  ],
  "Ebay": [
   "https://www.ebayinc.com/stories/news/ebay-and-bread-financial-unveil-new-ebay-world-elite-mastercard-credit-card-designed-to-bring-more-rewards-to-enthusiasts/",
@@ -2462,6 +2462,7 @@
   "https://github.blog/?p=98354"
  ],
  "GitHub Old": [
+  "https://github.blog/github-availability-report-november-2026",
   "https://github.blog/podcast-from-algoraves-to-quantum-computing",
   "https://github.blog/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
   "https://github.blog/secure-your-repository-in-two-minutes-gh-secure",
@@ -2470,8 +2471,7 @@
   "https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
   "https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
   "https://github.blog/art-of-play-in-the-age-of-ai",
-  "https://github.blog/how-to-choose-the-next-safe-step-in-application-modernization",
-  "https://github.blog/these-are-the-gifts-developers-will-actually-want"
+  "https://github.blog/how-to-choose-the-next-safe-step-in-application-modernization"
  ],
  "Gleb Bahmutov": [
   "https://glebbahmutov.com/blog/use-merged-pull-requests/",
@@ -7593,6 +7593,7 @@
   "https://idiosyncratic-ruby.com/1-test-highlights.html"
  ],
  "Jane Street": [
+  "https://blog.janestreet.com/ml-compilers-at-js/",
   "https://blog.janestreet.com/writing-a-dsl-for-high-performance-parallel-programming-in-oxcaml/",
   "https://blog.janestreet.com/software-engineering-interviews-are-changing-a-little/",
   "https://blog.janestreet.com/flex-model-an-event-driven-feature-engineering-system/",
@@ -7691,8 +7692,7 @@
   "https://blog.janestreet.com/real-world-machine-learning-part-1/",
   "https://blog.janestreet.com/how-to-design-a-tree-diffing-algorithm/",
   "https://blog.janestreet.com/ironing-out-your-development-style/",
-  "https://blog.janestreet.com/hiring-an-fpga-engineer/",
-  "https://blog.janestreet.com/what-the-interns-have-wrought-2017/"
+  "https://blog.janestreet.com/hiring-an-fpga-engineer/"
  ],
  "Jay Fields": [
   "tag:blogger.com,1999:blog-12467669.post-8327653683391142627",
@@ -14767,6 +14767,7 @@
   "https://shopify.engineering/activemerchant-version-1-9-released"
  ],
  "SitePoint": [
+  "https://www.sitepoint.com/minicpm-ocr-parser-and-verifier/",
   "https://www.sitepoint.com/react-setstate-same-value-re-render-bailout/",
   "https://www.sitepoint.com/ai-payment-analytics-trust/",
   "https://www.sitepoint.com/top-5-ai-face-swap-video-tools-in-2026-what-to-compare-before-you-choose/",
@@ -14865,8 +14866,7 @@
   "https://www.sitepoint.com/ssl-certificate-lifespan-200-days-renewal/",
   "https://www.sitepoint.com/best-ecommerce-platforms-for-developers-six-options-and-the-layers-each-leaves-you/",
   "https://www.sitepoint.com/running-an-ai-agent-on-a-local-llm-what-i-measured-on-one-gpu/",
-  "https://www.sitepoint.com/find-orphan-pages-and-buried-content-build-an-internal-link-graph-for-your-site/",
-  "https://www.sitepoint.com/how-much-latency-does-a-self-hosted-llm-gateway-add-langfuse-vs-litellm-vs-acruxcore/"
+  "https://www.sitepoint.com/find-orphan-pages-and-buried-content-build-an-internal-link-graph-for-your-site/"
  ],
  "Skyscanner": [
   "https://medium.com/p/655167a49d2f",
@@ -14881,14 +14881,14 @@
   "https://medium.com/p/630426f131d7"
  ],
  "Slack": [
+  "https://slack.engineering/?p=17945",
   "https://slack.engineering/?p=17832",
   "https://slack.engineering/?p=17854",
   "https://slack.engineering/?p=17812",
   "https://slack.engineering/?p=17774",
   "https://slack.engineering/?p=17752",
   "https://slack.engineering/?p=17732",
-  "https://slack.engineering/?p=17695",
-  "https://slack.engineering/?p=17645"
+  "https://slack.engineering/?p=17695"
  ],
  "Small Improvements": [
   "https://tech.small-improvements.com/?p=8811",
