@@ -335,6 +335,7 @@
   "https://infrequently.org/2024/02/home-screen-advantage/"
  ],
  "Amit Merchant": [
+  "https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead",
   "https://www.amitmerchant.com/ai-can-write-rust-why-do-we-need-laravel-rust",
   "https://www.amitmerchant.com/javascript-runtime-is-a-long-term-bet",
   "https://www.amitmerchant.com/apis-for-systems-that-make-their-own-plans",
@@ -343,8 +344,7 @@
   "https://www.amitmerchant.com/the-case-for-browser-engine-diversity",
   "https://www.amitmerchant.com/javascript-gets-a-new-set-of-html-insertion-apis",
   "https://www.amitmerchant.com/gemini-decisions-api",
-  "https://www.amitmerchant.com/github-event-streams-for-agents",
-  "https://www.amitmerchant.com/what-if-ui-components-were-built-like-modular-phones"
+  "https://www.amitmerchant.com/github-event-streams-for-agents"
  ],
  "Andrew Bancroft": [
   "https://www.andrewcbancroft.com/blog/ai/how-i-learned-to-copy-and-paste/",
@@ -560,6 +560,7 @@
   "https://www.andrewcbancroft.com/portfolio/"
  ],
  "Android": [
+  "tag:developer.android.com,2026-12-10:/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today",
   "tag:developer.android.com,2026-12-09:/blog/posts/migrate-views-ui-to-jetpack-compose",
   "tag:developer.android.com,2026-12-09:/blog/posts/opinionated-build-guidance-for-large-projects",
   "tag:developer.android.com,2026-12-08:/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api",
@@ -578,8 +579,7 @@
   "tag:developer.android.com,2026-11-06:/blog/posts/build-android-xr-devices-tools",
   "tag:developer.android.com,2026-11-05:/blog/posts/android-intelligence-system-in-app-agents-ads",
   "tag:developer.android.com,2026-11-04:/blog/posts/build-for-every-screen-jetpack-compose-updates",
-  "tag:developer.android.com,2026-11-02:/blog/posts/building-apps-developer-sessions",
-  "tag:developer.android.com,2026-10-28:/blog/posts/build-it-your-way-a-next-era-of-android-development"
+  "tag:developer.android.com,2026-11-02:/blog/posts/building-apps-developer-sessions"
  ],
  "Antirez": [
   "http://antirez.com/news/172",
@@ -749,6 +749,7 @@
   "https://artsy.github.io/blog/2022/04/13/stepping-out-of-the-knowledge-zone/"
  ],
  "Atomic Object": [
+  "https://spin.atomicobject.com/?p=3676454",
   "https://spin.atomicobject.com/?p=3676401",
   "https://spin.atomicobject.com/?p=3674858",
   "https://spin.atomicobject.com/?p=3676358",
@@ -757,10 +758,10 @@
   "https://spin.atomicobject.com/?p=3676479",
   "https://spin.atomicobject.com/?p=3676474",
   "https://spin.atomicobject.com/?p=3676237",
-  "https://spin.atomicobject.com/?p=3676168",
-  "https://spin.atomicobject.com/?p=3676365"
+  "https://spin.atomicobject.com/?p=3676168"
  ],
  "Auth0": [
+  "https://auth0.com/blog/become-enterprise-ready-without-rebuilding-your-identity-stack/",
   "https://auth0.com/blog/selecting-right-auth0-plan-for-production-security/",
   "https://auth0.com/blog/new-add-ons-self-service-enterprise/",
   "https://auth0.com/blog/registering-mcp-clients-with-cimd-in-auth0/",
@@ -769,8 +770,7 @@
   "https://auth0.com/blog/auth-for-personal-agents-beta-release/",
   "https://auth0.com/blog/authentication-and-authorization-what-s-new-in-net-11/",
   "https://auth0.com/blog/secure-and-convenient-is-the-real-killer-app/",
-  "https://auth0.com/blog/trust-puts-customer-identity-in-the-spotlight/",
-  "https://auth0.com/blog/who-will-consumers-trust-to-act-shop-pay-on-their-behalf/"
+  "https://auth0.com/blog/trust-puts-customer-identity-in-the-spotlight/"
  ],
  "Avenue Code": [
   "https://blog.avenuecode.com/using-generative-ai-to-streamline-internal-it-support-a-comprehensive-demonstration",
@@ -1401,6 +1401,9 @@
   "https://engineering.clever.com/?p=154"
  ],
  "Cloudflare": [
+  "01M9G236PV6Z0GYDH07XCK7K84",
+  "01M9BK9W2RGC17Z6C4JKS91HRZ",
+  "01M9E8ZHG901ABAC66BX8J1QTE",
   "01M9E1GQ89DDRC93M5F61XSVZG",
   "01M992J6W8J9NDKMKK6VP06R2N",
   "01M8VY9KRYF49Y5TK1GZGQQ4RY",
@@ -1417,12 +1420,10 @@
   "01M7R89D5X67THE8N5T2YSWARZ",
   "01M7QERD06VJ8ESJENBCYJESX5",
   "01M7NJA4ESQ31MDVBT2RBP1ZHX",
-  "01M7B8MAKWAA44XACM7ZT7P4NN",
-  "01M7B3YSRJB0B2GD4ZN00Q227F",
-  "01M7950HA1NFDM7V5HW3AMZ0SB",
-  "01M742VWRK37TPYYPMXERSCWKN"
+  "01M7B8MAKWAA44XACM7ZT7P4NN"
  ],
  "Codrops": [
+  "https://tympanus.net/codrops/?p=127785",
   "https://tympanus.net/codrops/?p=129482",
   "https://tympanus.net/codrops/?p=126758",
   "https://tympanus.net/codrops/?p=126105",
@@ -1431,8 +1432,7 @@
   "https://tympanus.net/codrops/?p=126808",
   "https://tympanus.net/codrops/?p=128025",
   "https://tympanus.net/codrops/?p=126280",
-  "https://tympanus.net/codrops/?p=127164",
-  "https://tympanus.net/codrops/?p=127207"
+  "https://tympanus.net/codrops/?p=127164"
  ],
  "Confluent": [
   "https://www.confluent.io/blog/streamhouse-built-for-real-time-engineered-for-trust/",
@@ -1659,16 +1659,16 @@
   "https://medium.com/p/bf3aa4a715e5"
  ],
  "Databricks": [
+  "https://www.databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one",
+  "https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies",
+  "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
+  "https://www.databricks.com/blog/genie-for-financial-services",
+  "https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog",
   "https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage",
   "https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse",
   "https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router",
   "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing",
-  "https://www.databricks.com/blog/databricks-expands-middle-east-presence-new-office-uae",
-  "https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel",
-  "https://www.databricks.com/blog/your-next-growth-channel-bring-your-app-databricks-marketplace",
-  "https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization",
-  "https://www.databricks.com/blog/how-verana-health-accelerated-clinical-research-and-patient-treatments-databricks-genie",
-  "https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data"
+  "https://www.databricks.com/blog/databricks-expands-middle-east-presence-new-office-uae"
  ],
  "Dave Cheney": [
   "https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline",
@@ -2219,6 +2219,7 @@
   "https://medium.com/p/434677770fe9"
  ],
  "Facebook": [
+  "https://engineering.fb.com/?p=25225",
   "https://engineering.fb.com/?p=25239",
   "https://engineering.fb.com/?p=25214",
   "https://engineering.fb.com/?p=25146",
@@ -2226,10 +2227,10 @@
   "https://engineering.fb.com/?p=25140",
   "https://engineering.fb.com/?p=25068",
   "https://engineering.fb.com/?p=25067",
-  "https://engineering.fb.com/?p=25047",
-  "https://engineering.fb.com/?p=25010"
+  "https://engineering.fb.com/?p=25047"
  ],
  "Facebook AI Research": [
+  "https://engineering.fb.com/?p=25225",
   "https://engineering.fb.com/?p=25239",
   "https://engineering.fb.com/?p=25214",
   "https://engineering.fb.com/?p=25146",
@@ -2237,8 +2238,7 @@
   "https://engineering.fb.com/?p=25140",
   "https://engineering.fb.com/?p=25068",
   "https://engineering.fb.com/?p=25067",
-  "https://engineering.fb.com/?p=25047",
-  "https://engineering.fb.com/?p=25010"
+  "https://engineering.fb.com/?p=25047"
  ],
  "Federico Cargnelutti": [
   "http://blog.fedecarg.com/?p=2190",
@@ -2450,18 +2450,7 @@
   "https://tech.gc.com/demystifying-ios-layout"
  ],
  "GitHub": [
-  "https://github.blog/?p=100309",
-  "https://github.blog/?p=100002",
-  "https://github.blog/?p=99628",
-  "https://github.blog/?p=99529",
-  "https://github.blog/?p=99364",
-  "https://github.blog/?p=99275",
-  "https://github.blog/?p=99030",
-  "https://github.blog/?p=99002",
-  "https://github.blog/?p=98586",
-  "https://github.blog/?p=98354"
- ],
- "GitHub Old": [
+  "https://github.blog/update-on-the-may-2026-github-security-incident",
   "https://github.blog/github-availability-report-november-2026",
   "https://github.blog/podcast-from-algoraves-to-quantum-computing",
   "https://github.blog/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
@@ -2470,8 +2459,19 @@
   "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
   "https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
   "https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
-  "https://github.blog/art-of-play-in-the-age-of-ai",
-  "https://github.blog/how-to-choose-the-next-safe-step-in-application-modernization"
+  "https://github.blog/art-of-play-in-the-age-of-ai"
+ ],
+ "GitHub Old": [
+  "https://github.blog/update-on-the-may-2026-github-security-incident",
+  "https://github.blog/github-availability-report-november-2026",
+  "https://github.blog/podcast-from-algoraves-to-quantum-computing",
+  "https://github.blog/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+  "https://github.blog/secure-your-repository-in-two-minutes-gh-secure",
+  "https://github.blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+  "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+  "https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+  "https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+  "https://github.blog/art-of-play-in-the-age-of-ai"
  ],
  "Gleb Bahmutov": [
   "https://glebbahmutov.com/blog/use-merged-pull-requests/",
@@ -2506,6 +2506,7 @@
   "https://glebbahmutov.com/blog/source-of-truth/"
  ],
  "GoCardless": [
+  "https://gocardless.com/blog/one-approval-different-amounts",
   "https://gocardless.com/blog/rewind-2026-enterprise",
   "https://gocardless.com/blog/rewind-2026-smb",
   "https://gocardless.com/blog/gocardless-hellobill-agentic-payments-uk-bills",
@@ -6100,6 +6101,8 @@
   "https://hashrocket.com/blog/posts/nativewind-speeding-up-styling-in-react-native"
  ],
  "Hayden James": [
+  "https://haydenjames.io/?p=14152",
+  "http://haydenjames.io/?p=5584",
   "https://linuxblog.io/?p=20619",
   "https://linuxblog.io/?p=22120",
   "https://haydenjames.io/?p=7840",
@@ -6117,9 +6120,7 @@
   "https://linuxblog.io/?p=22643",
   "https://haydenjames.io/?p=6358",
   "https://linuxblog.io/?p=22621",
-  "https://linuxblog.io/?p=22584",
-  "https://linuxblog.io/?p=22593",
-  "https://linuxblog.io/?p=22425"
+  "https://linuxblog.io/?p=22584"
  ],
  "Helpshift": [
   "https://medium.com/p/08086a1da70b",
@@ -8873,6 +8874,7 @@
   "5664c2f3e4b0957c43aa14f4:5666531469a91a17ec801e9c:65b1f007149f361907318203"
  ],
  "Kotlin": [
+  "https://blog.jetbrains.com/?post_type=kotlin&p=765012",
   "https://blog.jetbrains.com/?post_type=kotlin&p=766685",
   "https://blog.jetbrains.com/?post_type=kotlin&p=764927",
   "https://blog.jetbrains.com/?post_type=kotlin&p=763980",
@@ -8883,8 +8885,7 @@
   "https://blog.jetbrains.com/?post_type=kotlin&p=762861",
   "https://blog.jetbrains.com/?post_type=kotlin&p=761896",
   "https://blog.jetbrains.com/?post_type=kotlin&p=761744",
-  "https://blog.jetbrains.com/?post_type=kotlin&p=761144",
-  "https://blog.jetbrains.com/?post_type=kotlin&p=759663"
+  "https://blog.jetbrains.com/?post_type=kotlin&p=761144"
  ],
  "Kyle Kingsbury": [
   "https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys",
@@ -8918,11 +8919,11 @@
   "http://lambda-the-ultimate.org/ltu-blockchain-plt-thinktank"
  ],
  "Laravel": [
+  "https://laravel-news.com/laravel-dimensions-rule-svg",
   "https://laravel-news.com/laravel-13-46-0",
   "https://laravel-news.com/progress-laravel-job-tracking",
   "https://laravel-news.com/fuse-for-laravel-rust-and-laravel-go-circuit-breakers-for-queue-jobs",
-  "https://laravel-news.com/php-stdnum",
-  "https://laravel-news.com/laravel-cloud-rails-django-go-node"
+  "https://laravel-news.com/php-stdnum"
  ],
  "Larry Land": [
   "https://lg.io/2016/10/12/cloudy-gamer-playing-overwatch-on-azures-new-monster-gpu-instances.html",
@@ -9217,6 +9218,7 @@
   "https://lea.verou.me/blog/2026/nudeps/"
  ],
  "Lerner Consulting Blog": [
+  "https://lernerpython.com/2026/12/09/python-time-zones-making-a-datetime-aware-with-zoneinfo/",
   "https://lernerpython.com/2026/12/08/python-time-zones-creating-an-aware-datetime-with-timezone-utc/",
   "https://lernerpython.com/2026/12/07/python-datetime-datetime-getting-the-current-date-and-time/",
   "https://lernerpython.com/2026/12/06/python-pathlib-path-walk-listing-all-subdirectories-and-files/",
@@ -9225,8 +9227,7 @@
   "https://lernerpython.com/2026/11/29/python-pathlib-one-interface-for-files-and-directories/",
   "https://lernerpython.com/2026/11/28/sorting-a-counter-by-key-ordering-a-text-histogram-with-sorted/",
   "https://lernerpython.com/?p=19421",
-  "https://lernerpython.com/2026/11/26/python-holidays-module-finding-the-earliest-thanksgiving/",
-  "https://lernerpython.com/2026/11/25/python-holidays-package-find-the-date-of-thanksgiving/"
+  "https://lernerpython.com/2026/11/26/python-holidays-module-finding-the-earliest-thanksgiving/"
  ],
  "Life Plus Linux": [
   "tag:blogger.com,1999:blog-6272733848189485006.post-3094632893629608548",
@@ -11058,6 +11059,7 @@
   "https://nikola-breznjak.com/blog/?p=4823"
  ],
  "Nordic APIs": [
+  "https://nordicapis.com/?p=24558",
   "https://nordicapis.com/?p=24662",
   "https://nordicapis.com/?p=24540",
   "https://nordicapis.com/?p=24525",
@@ -11066,8 +11068,7 @@
   "https://nordicapis.com/?p=24455",
   "https://nordicapis.com/?p=24450",
   "https://nordicapis.com/?p=24444",
-  "https://nordicapis.com/?p=24431",
-  "https://nordicapis.com/?p=24420"
+  "https://nordicapis.com/?p=24431"
  ],
  "Novoda": [
   "https://novoda.com/?p=10414",
@@ -11084,6 +11085,7 @@
   "https://novoda.com/?p=10009"
  ],
  "Nvidia": [
+  "https://blogs.nvidia.com/?p=98677",
   "https://blogs.nvidia.com/?p=100538",
   "https://blogs.nvidia.com/?p=100509",
   "https://blogs.nvidia.com/?p=100514",
@@ -11100,8 +11102,7 @@
   "https://blogs.nvidia.com/?p=100210",
   "https://blogs.nvidia.com/?p=100262",
   "https://blogs.nvidia.com/?p=100191",
-  "https://blogs.nvidia.com/?p=100194",
-  "https://blogs.nvidia.com/?p=100219"
+  "https://blogs.nvidia.com/?p=100194"
  ],
  "OCTO Technology": [
   "https://blog.octo.com/comptoir-octo--construire-une-organisation-tech-qui-apprend-a-progresser-en-permanence",
@@ -13118,6 +13119,7 @@
   "https://www.kodeco.com/ios/paths/object-oriented-programming"
  ],
  "Raymond Chen": [
+  "https://devblogs.microsoft.com/oldnewthing/?p=112940",
   "https://devblogs.microsoft.com/oldnewthing/?p=112938",
   "https://devblogs.microsoft.com/oldnewthing/?p=112931",
   "https://devblogs.microsoft.com/oldnewthing/?p=112926",
@@ -13126,8 +13128,7 @@
   "https://devblogs.microsoft.com/oldnewthing/?p=112909",
   "https://devblogs.microsoft.com/oldnewthing/?p=112904",
   "https://devblogs.microsoft.com/oldnewthing/?p=112901",
-  "https://devblogs.microsoft.com/oldnewthing/?p=112899",
-  "https://devblogs.microsoft.com/oldnewthing/?p=112895"
+  "https://devblogs.microsoft.com/oldnewthing/?p=112899"
  ],
  "Raymond Hettinger": [
   "http://rhettinger.wordpress.com/?p=134",
@@ -13147,28 +13148,28 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
-  "https://realpython.com/ai-benchmark-nano-banana-3/",
+  "https://realpython.com/nicegui/",
+  "https://realpython.com/quizzes/python-encodings-guide/",
+  "https://realpython.com/quizzes/python-enumerate/",
+  "https://realpython.com/quizzes/nicegui/",
+  "https://realpython.com/python-super/",
+  "https://realpython.com/pandas-dataframe/",
+  "https://realpython.com/python-numbers/",
   "https://realpython.com/sdd-openspec/",
+  "https://realpython.com/working-with-files-in-python/",
+  "https://realpython.com/python-pyqt-qthread/",
+  "https://realpython.com/jupyter-notebook-introduction/",
+  "https://realpython.com/python-refactoring/",
+  "https://realpython.com/python-debug-idle/",
   "https://realpython.com/quizzes/python-thonny/",
-  "https://realpython.com/quizzes/sdd-openspec/",
   "https://realpython.com/quizzes/jupyter-notebook-introduction/",
-  "https://realpython.com/must-watch-pycon-talks/",
-  "https://realpython.com/pandas-settingwithcopywarning/",
-  "https://realpython.com/django-view-authorization/",
-  "https://realpython.com/location-based-app-with-geodjango-tutorial/",
-  "https://realpython.com/train-test-split-python-data/",
-  "https://realpython.com/read-write-files-python/",
-  "https://realpython.com/what-does-isinstance-do-in-python/",
-  "https://realpython.com/python-data-visualization-bokeh/",
+  "https://realpython.com/quizzes/sdd-openspec/",
   "https://realpython.com/courses/using-python-for-data-analysis/",
   "https://realpython.com/quizzes/build-ai-agent-scratch-python/",
   "https://realpython.com/quizzes/train-test-split-python-data/",
-  "https://realpython.com/quizzes/python-type-checking/",
   "https://realpython.com/quizzes/meta-muse-python/",
-  "https://realpython.com/quizzes/python-histograms/",
-  "https://realpython.com/quizzes/emacs-the-best-python-editor/",
+  "https://realpython.com/quizzes/python-type-checking/",
   "https://realpython.com/podcasts/rpp/321/",
-  "https://realpython.com/quizzes/python-typer-cli/",
   "https://realpython.com/courses/plotting-declarative-charts-with-altair/",
   "https://realpython.com/podcasts/rpp/320/",
   "https://realpython.com/courses/build-ai-agent-scratch-python/",
@@ -15184,6 +15185,7 @@
   "2126"
  ],
  "Stack Overflow": [
+  "a6b2d580-a741-48ff-9fd6-0b031879d57e",
   "acef05cf-dbca-43b4-bd6d-aedcd8f063e2",
   "ae58957c-b5d4-4614-bfad-20d88662833f",
   "07d4e201-1f96-4b57-a3a5-fdcf9c723ece",
@@ -15222,8 +15224,7 @@
   "cd7d9284-492f-4ff8-9cdf-3febdef17906",
   "6f410a39-0c37-419f-b9dd-b787092801db",
   "5595af09-4e52-4479-8331-b81c8eba28cd",
-  "01b89c63-ea19-458a-9f1e-ea171c54e441",
-  "f13e8883-6d06-432d-9f93-10ae8b0fd048"
+  "01b89c63-ea19-458a-9f1e-ea171c54e441"
  ],
  "Stanko Tadi\u0107": [
   "https://muffinman.io/blog/show-page-titles-firefox-on-pinned-tabs/",
@@ -15528,6 +15529,8 @@
   "https://medium.com/p/9e47a6c8743b"
  ],
  "Stripe": [
+  "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
+  "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
   "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
   "https://stripe.com/blog/pqc",
   "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
@@ -15535,9 +15538,7 @@
   "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
   "https://stripe.com/blog/analyze-your-stripe-data-directly-with-your-agent",
   "https://stripe.com/blog/stripe-on-stripe-what-we-learned-moving-1b-in-vendor-payments-to-global-payouts",
-  "https://stripe.com/blog/how-the-fastest-growing-enterprises-on-stripe-scale-globally",
-  "https://stripe.com/blog/trends-from-money20-20-2026-the-rise-of-hidden-financial-services",
-  "https://stripe.com/blog/saas-platform-trends-in-AI-era"
+  "https://stripe.com/blog/how-the-fastest-growing-enterprises-on-stripe-scale-globally"
  ],
  "SurveyMonkey": [
   "https://www.surveymonkey.com/curiosity/how-to-get-more-honest-employee-feedback/",
@@ -15717,6 +15718,7 @@
   "https://www.thecodedself.com/A-Caution-On-Superfluous-Code/"
  ],
  "The Daily WTF": [
+  "https://thedailywtf.com/articles/constant-static",
   "https://thedailywtf.com/articles/if-we-make-it-through-december",
   "https://thedailywtf.com/articles/monitoring-the-colorful-situation",
   "https://thedailywtf.com/articles/two-turns-around-the-block",
@@ -15730,8 +15732,7 @@
   "https://thedailywtf.com/articles/referenceerror-hell-is-not-defined",
   "https://thedailywtf.com/articles/how-not-to-get-honey-trapped",
   "https://thedailywtf.com/articles/the-perils-of-web-development",
-  "https://thedailywtf.com/articles/there-s-a-chill-in-the-air",
-  "https://thedailywtf.com/articles/a-living-fossil"
+  "https://thedailywtf.com/articles/there-s-a-chill-in-the-air"
  ],
  "Thomas Young": [
   "https://upcoder.com/22/the-alignment-trap-ai-safety-as-path-to-power",
@@ -15768,7 +15769,7 @@
   "http://jelv.is/blog/Generating-Mazes-with-Inductive-Graphs"
  ],
  "Timescale": [
-  "https://www.tigerdata.com/blog/tiger-lake-ga"
+  "https://www.tigerdata.com/blog/fluid-storage-architecture-part1"
  ],
  "Tinder": [
   "https://medium.com/p/48dcf01a6066",
@@ -16048,7 +16049,13 @@
   "https://engineering.tumblr.com/post/733445594295762944"
  ],
  "Twilio": [
+  "https://www.twilio.com/en-us/blog/insights/trends/cyber-week-2026-trusted-engagement-record-scale",
+  "https://www.twilio.com/en-us/blog/developers/tutorials/integrations/openclaw-agent-twilio-phone-number",
+  "https://www.twilio.com/en-us/blog/insights/ai/nlp-steps",
+  "https://www.twilio.com/en-us/blog/products/launches/max-pricing-is-coming-to-whatsapp--what-it-means-for-your-budget",
+  "https://www.twilio.com/en-us/blog/insights/apple-mail-privacy-protection",
   "https://www.twilio.com/en-us/blog/developers/tutorials/integrations/send-microsoft-entra-id-codes-verify-byot",
+  "https://www.twilio.com/en-us/blog/insights/what-is-a-data-layer",
   "https://www.twilio.com/en-us/blog/products/launches/introducing-voice-configurations",
   "https://www.twilio.com/en-us/blog/insights/cloud-comms/what-is-business-messaging",
   "https://www.twilio.com/en-us/blog/insights/retention-marketing",
@@ -16071,13 +16078,7 @@
   "https://www.twilio.com/en-us/blog/how-to-schedule-a-text-message",
   "https://www.twilio.com/en-us/blog/what-is-sms-verification",
   "https://www.twilio.com/en-us/blog/products/launches/make-your-brand-instantly-recognizable-across-channels",
-  "https://www.twilio.com/en-us/blog/developers/tutorials/product/how-to-import-data-from-your-crm-external-source-into-conversation-memory",
-  "https://www.twilio.com/en-us/blog/insights/what-is-an-smtp-server",
-  "https://www.twilio.com/en-us/blog/products/cx-automation-suite-european-residency",
-  "https://www.twilio.com/en-us/blog/insights/write-email-newsletter",
-  "https://www.twilio.com/en-us/blog/developers/best-practices/verify-passkeys-totp-push",
-  "https://www.twilio.com/en-us/blog/developers/tutorials/integrations/memory-architecture-ai-agents-conversations-amazon-bedrock",
-  "https://www.twilio.com/en-us/blog/insights/where-to-deploy-conversational-ai-first"
+  "https://www.twilio.com/en-us/blog/developers/tutorials/product/how-to-import-data-from-your-crm-external-source-into-conversation-memory"
  ],
  "Una Kravets": [
   "https://una.im/modern-css-theming/",
