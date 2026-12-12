@@ -1659,6 +1659,7 @@
   "https://medium.com/p/bf3aa4a715e5"
  ],
  "Databricks": [
+  "https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks",
   "https://www.databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain",
   "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data",
   "https://www.databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one",
@@ -1667,8 +1668,7 @@
   "https://www.databricks.com/blog/genie-for-financial-services",
   "https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog",
   "https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage",
-  "https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse",
-  "https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router"
+  "https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse"
  ],
  "Dave Cheney": [
   "https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline",
@@ -2196,7 +2196,6 @@
   "https://evilmartians.com/chronicles/building-uscreens-remote-multi-tenant-mcp-server-inside-a-rails-app",
   "https://evilmartians.com/chronicles/sf-ruby-conference-regular-ticket-deadline",
   "https://evilmartians.com/chronicles/how-to-make-your-website-visible-to-llms",
-  "https://evilmartians.com/chronicles/why-buildkite-hired-evil-martians-for-an-agentic-first-design-system",
   "https://evilmartians.com/chronicles/the-agents-on-rails-files-enter-lemans-a-ruby-harness-for-fair-agent-races",
   "https://evilmartians.com/chronicles/how-to-make-postmessage-type-safe-in-under-350-bytes",
   "https://evilmartians.com/chronicles/the-agents-on-rails-files-designing-black-box-evals-for-coding-agents",
@@ -2204,7 +2203,8 @@
   "https://evilmartians.com/chronicles/dont-get-burned-make-your-stripe-mrr-boring-and-correct",
   "https://evilmartians.com/chronicles/dont-bet-on-select-order-shuffle-your-rows-see-what-folds",
   "https://evilmartians.com/chronicles/ai-makes-design-system-guardrails-mandatory-this-framework-delivers-them",
-  "https://evilmartians.com/chronicles/rails-hyperdrive-supercharged-agentic-development-for-rails"
+  "https://evilmartians.com/chronicles/rails-hyperdrive-supercharged-agentic-development-for-rails",
+  "https://evilmartians.com/chronicles/give-up-a-little-speed-get-your-team-back"
  ],
  "Expedia": [
   "https://medium.com/p/6dae2ee92067",
@@ -10888,6 +10888,7 @@
   "https://blog.nelhage.com/2007/02/3/"
  ],
  "Netflix": [
+  "https://medium.com/p/28ba6b9b08f1",
   "https://medium.com/p/b5f3e838b56d",
   "https://medium.com/p/a13b8b1ae8da",
   "https://medium.com/p/e244944cdc38",
@@ -10896,8 +10897,7 @@
   "https://medium.com/p/2e6b42810f49",
   "https://medium.com/p/9474f2fd4f90",
   "https://medium.com/p/6d8b1909d163",
-  "https://medium.com/p/421392cf5adf",
-  "https://medium.com/p/cf176b5860eb"
+  "https://medium.com/p/421392cf5adf"
  ],
  "New York Times": [
   "https://medium.com/p/6bb2ed3f5338",
@@ -13119,6 +13119,7 @@
   "https://www.kodeco.com/ios/paths/object-oriented-programming"
  ],
  "Raymond Chen": [
+  "https://devblogs.microsoft.com/oldnewthing/?p=112942",
   "https://devblogs.microsoft.com/oldnewthing/?p=112940",
   "https://devblogs.microsoft.com/oldnewthing/?p=112938",
   "https://devblogs.microsoft.com/oldnewthing/?p=112931",
@@ -13127,8 +13128,7 @@
   "https://devblogs.microsoft.com/oldnewthing/?p=112913",
   "https://devblogs.microsoft.com/oldnewthing/?p=112909",
   "https://devblogs.microsoft.com/oldnewthing/?p=112904",
-  "https://devblogs.microsoft.com/oldnewthing/?p=112901",
-  "https://devblogs.microsoft.com/oldnewthing/?p=112899"
+  "https://devblogs.microsoft.com/oldnewthing/?p=112901"
  ],
  "Raymond Hettinger": [
   "http://rhettinger.wordpress.com/?p=134",
@@ -15185,6 +15185,7 @@
   "2126"
  ],
  "Stack Overflow": [
+  "16b9286c-6687-439a-af3b-9965ce0cf569",
   "108e60f6-2663-4f5a-af3a-fce7b5cc6693",
   "a6b2d580-a741-48ff-9fd6-0b031879d57e",
   "acef05cf-dbca-43b4-bd6d-aedcd8f063e2",
@@ -15223,8 +15224,7 @@
   "e08e7a97-f678-4f32-8577-a5e15e31bcfb",
   "7e5742ce-e3b9-4fb8-a551-bc6ba0abbb1e",
   "cd7d9284-492f-4ff8-9cdf-3febdef17906",
-  "6f410a39-0c37-419f-b9dd-b787092801db",
-  "5595af09-4e52-4479-8331-b81c8eba28cd"
+  "6f410a39-0c37-419f-b9dd-b787092801db"
  ],
  "Stanko Tadi\u0107": [
   "https://muffinman.io/blog/show-page-titles-firefox-on-pinned-tabs/",
