@@ -749,6 +749,7 @@
   "https://artsy.github.io/blog/2022/04/13/stepping-out-of-the-knowledge-zone/"
  ],
  "Atomic Object": [
+  "https://spin.atomicobject.com/?p=3676538",
   "https://spin.atomicobject.com/?p=3676461",
   "https://spin.atomicobject.com/?p=3676466",
   "https://spin.atomicobject.com/?p=3676454",
@@ -757,8 +758,7 @@
   "https://spin.atomicobject.com/?p=3676358",
   "https://spin.atomicobject.com/?p=3676527",
   "https://spin.atomicobject.com/?p=3676445",
-  "https://spin.atomicobject.com/?p=3676479",
-  "https://spin.atomicobject.com/?p=3676474"
+  "https://spin.atomicobject.com/?p=3676479"
  ],
  "Auth0": [
   "https://auth0.com/blog/claude-code-style-auto-mode-for-ai-agents/",
@@ -1625,6 +1625,7 @@
   "https://danluu.com/randomize-hn/"
  ],
  "Daniel Doubrovkine (dB.)": [
+  "https://code.dblock.org/2026/12/12/eating-the-backlog-of-a-15-year-old-jenkins-plugin",
   "https://code.dblock.org/2026/12/06/run-the-tests-most-likely-to-fail",
   "https://code.dblock.org/2026/12/04/work-stealing-on-github-actions-without-a-database",
   "https://code.dblock.org/2026/12/01/working-around-terminal-limitations-with-karabiner",
@@ -1643,8 +1644,7 @@
   "https://code.dblock.org/2026/11/06/linting-both-prose-and-embedded-code-with-rubocop",
   "https://code.dblock.org/2026/11/04/distributing-a-rust-app-everywhere",
   "https://code.dblock.org/2026/10/31/introducing-svet-a-git-repository-linter",
-  "https://code.dblock.org/2026/10/30/the-matter-of-taste",
-  "https://code.dblock.org/2026/10/29/one-tool-for-the-spell-checking-job"
+  "https://code.dblock.org/2026/10/30/the-matter-of-taste"
  ],
  "Daniel Schmidt": [
   "https://medium.com/p/825e6dedf46d",
@@ -1659,6 +1659,7 @@
   "https://medium.com/p/bf3aa4a715e5"
  ],
  "Databricks": [
+  "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
   "https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks",
   "https://www.databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain",
   "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data",
@@ -1667,8 +1668,7 @@
   "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
   "https://www.databricks.com/blog/genie-for-financial-services",
   "https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog",
-  "https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage",
-  "https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse"
+  "https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage"
  ],
  "Dave Cheney": [
   "https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline",
@@ -6101,6 +6101,7 @@
   "https://hashrocket.com/blog/posts/nativewind-speeding-up-styling-in-react-native"
  ],
  "Hayden James": [
+  "https://haydenjames.io/?p=11407",
   "https://linuxblog.io/?p=22056",
   "https://linuxblog.io/?p=21364",
   "https://haydenjames.io/?p=14152",
@@ -6119,8 +6120,7 @@
   "https://linuxblog.io/?p=20926",
   "https://linuxblog.io/?p=19535",
   "https://linuxblog.io/?p=22653",
-  "https://linuxblog.io/?p=22643",
-  "https://haydenjames.io/?p=6358"
+  "https://linuxblog.io/?p=22643"
  ],
  "Helpshift": [
   "https://medium.com/p/08086a1da70b",
@@ -11618,6 +11618,7 @@
   "https://os.phil-opp.com/multiboot-kernel/"
  ],
  "Pinterest": [
+  "https://medium.com/p/fa90771b8dd4",
   "https://medium.com/p/1d588b772f1e",
   "https://medium.com/p/d2d35f4390ae",
   "https://medium.com/p/56e45ee8f471",
@@ -11626,8 +11627,7 @@
   "https://medium.com/p/4a96cd12cc11",
   "https://medium.com/p/b7e9be9d29f8",
   "https://medium.com/p/8fcb387d899c",
-  "https://medium.com/p/9652b9417626",
-  "https://medium.com/p/2c8fefe68756"
+  "https://medium.com/p/9652b9417626"
  ],
  "Piotr Pasich": [
   "http://piotrpasich.com/?p=2884",
@@ -13148,28 +13148,28 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
+  "https://realpython.com/quizzes/flask-connexion-rest-api/",
   "https://realpython.com/playing-and-recording-sound-python/",
   "https://realpython.com/np-linspace-numpy/",
   "https://realpython.com/python-time-module/",
   "https://realpython.com/pycon-guide/",
-  "https://realpython.com/python-encodings-guide/",
   "https://realpython.com/build-recommendation-engine-collaborative-filtering/",
+  "https://realpython.com/python-encodings-guide/",
   "https://realpython.com/python-menus-toolbars/",
   "https://realpython.com/pointers-in-python/",
   "https://realpython.com/python-mysql/",
   "https://realpython.com/matlab-vs-python/",
   "https://realpython.com/quizzes/aws-chalice-serverless-python/",
   "https://realpython.com/podcasts/rpp/322/",
-  "https://realpython.com/quizzes/pycharm-guide/",
   "https://realpython.com/quizzes/linear-regression-in-python/",
-  "https://realpython.com/quizzes/python-enumerate/",
-  "https://realpython.com/quizzes/nicegui/",
+  "https://realpython.com/quizzes/pycharm-guide/",
   "https://realpython.com/quizzes/python-encodings-guide/",
+  "https://realpython.com/quizzes/nicegui/",
+  "https://realpython.com/quizzes/python-enumerate/",
   "https://realpython.com/quizzes/jupyter-notebook-introduction/",
   "https://realpython.com/quizzes/sdd-openspec/",
   "https://realpython.com/quizzes/python-thonny/",
   "https://realpython.com/courses/using-python-for-data-analysis/",
-  "https://realpython.com/quizzes/build-ai-agent-scratch-python/",
   "https://realpython.com/podcasts/rpp/321/",
   "https://realpython.com/courses/plotting-declarative-charts-with-altair/",
   "https://realpython.com/podcasts/rpp/320/",
