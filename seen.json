@@ -725,6 +725,7 @@
   "tag:blog.arkency.com,2026-11-25:/the-things-we-do-to-get-latest-rails-security-patches-bootstrap-3-5-migration-story/"
  ],
  "Armin Ronacher": [
+  "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
   "https://lucumr.pocoo.org/2026/11/28/bob/",
   "https://lucumr.pocoo.org/2026/11/25/poisoning/",
   "https://lucumr.pocoo.org/2026/11/9/irontown/",
@@ -733,8 +734,7 @@
   "https://lucumr.pocoo.org/2026/9/29/deser/",
   "https://lucumr.pocoo.org/2026/9/14/interpreting-pangram/",
   "https://lucumr.pocoo.org/2026/9/12/pdoom/",
-  "https://lucumr.pocoo.org/2026/9/7/astra-why/",
-  "https://lucumr.pocoo.org/2026/9/5/latent-powers/"
+  "https://lucumr.pocoo.org/2026/9/7/astra-why/"
  ],
  "Artsy": [
   "https://artsy.github.io/blog/2026/10/26/going-all-in-on-ai-agents-for-five-weeks/",
@@ -749,6 +749,7 @@
   "https://artsy.github.io/blog/2022/04/13/stepping-out-of-the-knowledge-zone/"
  ],
  "Atomic Object": [
+  "https://spin.atomicobject.com/?p=3676461",
   "https://spin.atomicobject.com/?p=3676466",
   "https://spin.atomicobject.com/?p=3676454",
   "https://spin.atomicobject.com/?p=3676401",
@@ -757,8 +758,7 @@
   "https://spin.atomicobject.com/?p=3676527",
   "https://spin.atomicobject.com/?p=3676445",
   "https://spin.atomicobject.com/?p=3676479",
-  "https://spin.atomicobject.com/?p=3676474",
-  "https://spin.atomicobject.com/?p=3676237"
+  "https://spin.atomicobject.com/?p=3676474"
  ],
  "Auth0": [
   "https://auth0.com/blog/claude-code-style-auto-mode-for-ai-agents/",
@@ -6101,6 +6101,7 @@
   "https://hashrocket.com/blog/posts/nativewind-speeding-up-styling-in-react-native"
  ],
  "Hayden James": [
+  "https://linuxblog.io/?p=22056",
   "https://linuxblog.io/?p=21364",
   "https://haydenjames.io/?p=14152",
   "http://haydenjames.io/?p=5584",
@@ -6119,8 +6120,7 @@
   "https://linuxblog.io/?p=19535",
   "https://linuxblog.io/?p=22653",
   "https://linuxblog.io/?p=22643",
-  "https://haydenjames.io/?p=6358",
-  "https://linuxblog.io/?p=22621"
+  "https://haydenjames.io/?p=6358"
  ],
  "Helpshift": [
   "https://medium.com/p/08086a1da70b",
@@ -13148,28 +13148,28 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
-  "https://realpython.com/ai-news-weekly-2026-12-11/",
+  "https://realpython.com/playing-and-recording-sound-python/",
+  "https://realpython.com/np-linspace-numpy/",
+  "https://realpython.com/python-time-module/",
+  "https://realpython.com/pycon-guide/",
+  "https://realpython.com/python-encodings-guide/",
+  "https://realpython.com/build-recommendation-engine-collaborative-filtering/",
+  "https://realpython.com/python-menus-toolbars/",
+  "https://realpython.com/pointers-in-python/",
+  "https://realpython.com/python-mysql/",
+  "https://realpython.com/matlab-vs-python/",
+  "https://realpython.com/quizzes/aws-chalice-serverless-python/",
   "https://realpython.com/podcasts/rpp/322/",
   "https://realpython.com/quizzes/pycharm-guide/",
   "https://realpython.com/quizzes/linear-regression-in-python/",
-  "https://realpython.com/cpython-source-code-guide/",
-  "https://realpython.com/community-slack-guide/",
-  "https://realpython.com/how-to-make-a-discord-bot-python/",
-  "https://realpython.com/pypy-faster-python/",
-  "https://realpython.com/python-coding-interview-tips/",
-  "https://realpython.com/django-hosting-on-heroku/",
-  "https://realpython.com/nicegui/",
-  "https://realpython.com/python-enumerate/",
-  "https://realpython.com/micropython/",
+  "https://realpython.com/quizzes/python-enumerate/",
   "https://realpython.com/quizzes/nicegui/",
   "https://realpython.com/quizzes/python-encodings-guide/",
-  "https://realpython.com/quizzes/python-enumerate/",
+  "https://realpython.com/quizzes/jupyter-notebook-introduction/",
   "https://realpython.com/quizzes/sdd-openspec/",
   "https://realpython.com/quizzes/python-thonny/",
-  "https://realpython.com/quizzes/jupyter-notebook-introduction/",
   "https://realpython.com/courses/using-python-for-data-analysis/",
   "https://realpython.com/quizzes/build-ai-agent-scratch-python/",
-  "https://realpython.com/quizzes/train-test-split-python-data/",
   "https://realpython.com/podcasts/rpp/321/",
   "https://realpython.com/courses/plotting-declarative-charts-with-altair/",
   "https://realpython.com/podcasts/rpp/320/",
@@ -15553,6 +15553,7 @@
   "https://www.surveymonkey.com/curiosity/diy-research-how-to-get-expert-level-human-insights/"
  ],
  "Swizec Teller": [
+  "https://swizec.com/blog/vibe-coding-is-the-new-spreadsheet",
   "https://swizec.com/blog/if-you-liked-it-you-shoulda-put-a-linter-on-it",
   "https://swizec.com/blog/hillclimbing-your-prompts",
   "https://swizec.com/blog/software-has-no-value",
@@ -15601,8 +15602,7 @@
   "https://swizec.com/blog/how-you-migrate-is-everything",
   "https://swizec.com/blog/the-future-of-software-engineering-is-sre",
   "https://swizec.com/blog/a-tough-job-market-is-the-best-time-to-start-something",
-  "https://swizec.com/blog/place-good-startup-bets",
-  "https://swizec.com/blog/small-projects-clear-scope"
+  "https://swizec.com/blog/place-good-startup-bets"
  ],
  "T.J. Maher": [
   "tag:blogger.com,1999:blog-3868566217808655382.post-315234326844963803",
@@ -16049,6 +16049,7 @@
   "https://engineering.tumblr.com/post/733445594295762944"
  ],
  "Twilio": [
+  "https://www.twilio.com/en-us/blog/developers/ai-agents-that-call-businesses",
   "https://www.twilio.com/en-us/blog/developers/tutorials/integrations/openclaw-agent-twilio-phone-number",
   "https://www.twilio.com/en-us/blog/insights/trends/cyber-week-2026-trusted-engagement-record-scale",
   "https://www.twilio.com/en-us/blog/insights/ai/nlp-steps",
@@ -16077,8 +16078,7 @@
   "https://www.twilio.com/en-us/blog/developers/new-shape-twilio-docs",
   "https://www.twilio.com/en-us/blog/how-to-schedule-a-text-message",
   "https://www.twilio.com/en-us/blog/what-is-sms-verification",
-  "https://www.twilio.com/en-us/blog/products/launches/make-your-brand-instantly-recognizable-across-channels",
-  "https://www.twilio.com/en-us/blog/developers/tutorials/product/how-to-import-data-from-your-crm-external-source-into-conversation-memory"
+  "https://www.twilio.com/en-us/blog/products/launches/make-your-brand-instantly-recognizable-across-channels"
  ],
  "Una Kravets": [
   "https://una.im/modern-css-theming/",
