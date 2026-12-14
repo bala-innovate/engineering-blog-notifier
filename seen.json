@@ -725,6 +725,7 @@
   "tag:blog.arkency.com,2026-11-25:/the-things-we-do-to-get-latest-rails-security-patches-bootstrap-3-5-migration-story/"
  ],
  "Armin Ronacher": [
+  "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
   "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
   "https://lucumr.pocoo.org/2026/11/28/bob/",
   "https://lucumr.pocoo.org/2026/11/25/poisoning/",
@@ -733,8 +734,7 @@
   "https://lucumr.pocoo.org/2026/10/6/codemode/",
   "https://lucumr.pocoo.org/2026/9/29/deser/",
   "https://lucumr.pocoo.org/2026/9/14/interpreting-pangram/",
-  "https://lucumr.pocoo.org/2026/9/12/pdoom/",
-  "https://lucumr.pocoo.org/2026/9/7/astra-why/"
+  "https://lucumr.pocoo.org/2026/9/12/pdoom/"
  ],
  "Artsy": [
   "https://artsy.github.io/blog/2026/10/26/going-all-in-on-ai-agents-for-five-weeks/",
@@ -1625,6 +1625,7 @@
   "https://danluu.com/randomize-hn/"
  ],
  "Daniel Doubrovkine (dB.)": [
+  "https://code.dblock.org/2026/12/13/sharing-a-database-between-github-actions-job-runs",
   "https://code.dblock.org/2026/12/12/eating-the-backlog-of-a-15-year-old-jenkins-plugin",
   "https://code.dblock.org/2026/12/06/run-the-tests-most-likely-to-fail",
   "https://code.dblock.org/2026/12/04/work-stealing-on-github-actions-without-a-database",
@@ -1643,8 +1644,7 @@
   "https://code.dblock.org/2026/11/07/releasing-ruby-gems-with-oidc-and-github-actions",
   "https://code.dblock.org/2026/11/06/linting-both-prose-and-embedded-code-with-rubocop",
   "https://code.dblock.org/2026/11/04/distributing-a-rust-app-everywhere",
-  "https://code.dblock.org/2026/10/31/introducing-svet-a-git-repository-linter",
-  "https://code.dblock.org/2026/10/30/the-matter-of-taste"
+  "https://code.dblock.org/2026/10/31/introducing-svet-a-git-repository-linter"
  ],
  "Daniel Schmidt": [
   "https://medium.com/p/825e6dedf46d",
@@ -1790,6 +1790,7 @@
   "https://hookrace.net/blog/what-is-hookrace"
  ],
  "Dereuromark": [
+  "https://www.dereuromark.de/?p=3466",
   "https://www.dereuromark.de/?p=3455",
   "https://www.dereuromark.de/?p=3449",
   "https://www.dereuromark.de/?p=3440",
@@ -1798,8 +1799,7 @@
   "https://www.dereuromark.de/?p=3404",
   "https://www.dereuromark.de/?p=3367",
   "https://www.dereuromark.de/?p=3307",
-  "https://www.dereuromark.de/?p=3333",
-  "https://www.dereuromark.de/?p=3345"
+  "https://www.dereuromark.de/?p=3333"
  ],
  "Discord": [
   "https://discord.com/blog/checkpoint-2026-discover-your-stats-cook-up-a-unique-character",
@@ -6101,6 +6101,8 @@
   "https://hashrocket.com/blog/posts/nativewind-speeding-up-styling-in-react-native"
  ],
  "Hayden James": [
+  "https://linuxblog.io/?p=22293",
+  "https://haydenjames.io/?p=7675",
   "https://haydenjames.io/?p=11407",
   "https://linuxblog.io/?p=22056",
   "https://linuxblog.io/?p=21364",
@@ -6118,9 +6120,7 @@
   "https://haydenjames.io/?p=10695",
   "http://haydenjames.io/?p=2339",
   "https://linuxblog.io/?p=20926",
-  "https://linuxblog.io/?p=19535",
-  "https://linuxblog.io/?p=22653",
-  "https://linuxblog.io/?p=22643"
+  "https://linuxblog.io/?p=19535"
  ],
  "Helpshift": [
   "https://medium.com/p/08086a1da70b",
@@ -8678,6 +8678,7 @@
   "https://blog.reverberate.org/2018/08/07/bloaty-1.0.html"
  ],
  "Josh Sherman": [
+  "https://joshtronic.com/2026/12/13/pedantic-on-purpose/",
   "https://joshtronic.com/2026/12/06/aged-like-milk/",
   "https://joshtronic.com/2026/11/29/lobotomizing-my-agent/",
   "https://joshtronic.com/2026/11/22/eleventy-rebuilt-rust/",
@@ -8688,8 +8689,7 @@
   "https://joshtronic.com/2026/10/18/halloween-movies-watch-list-2026/",
   "https://joshtronic.com/2026/10/11/pros-cons-self-hosted-git/",
   "https://joshtronic.com/2026/10/04/confessions-domain-hoarder/",
-  "https://joshtronic.com/2026/09/27/rediscovering-long-form-email/",
-  "https://joshtronic.com/2026/09/20/i-stopped-drinking-the-ai-kool-aid/"
+  "https://joshtronic.com/2026/09/27/rediscovering-long-form-email/"
  ],
  "Juan Treminio": [
   "https://jtreminio.com/blog/openapi-tutorial-part-iii-paths-and-basic-request-data/",
@@ -9630,7 +9630,6 @@
   "https://www.maptiler.com/news/2014/01/visual-georeferencing-in-maptiler-0-5-2"
  ],
  "Marcelo Rinesi": [
-  "https://blog.rinesi.com/2026/03/choir/index.html",
   "https://blog.rinesi.com/2026/03/already-disruptive/index.html",
   "https://blog.rinesi.com/2026/04/saint/index.html",
   "https://blog.rinesi.com/2026/04/ablative/index.html",
@@ -9679,7 +9678,8 @@
   "https://blog.rinesi.com/2026/12/frontier-planet/index.html",
   "https://blog.rinesi.com/2026/12/unsilent-walls/index.html",
   "https://blog.rinesi.com/2026/12/the-terrain-of-the-game/index.html",
-  "https://blog.rinesi.com/2026/12/the-geometry-of-the-game/index.html"
+  "https://blog.rinesi.com/2026/12/the-geometry-of-the-game/index.html",
+  "https://blog.rinesi.com/2026/12/the-constancy-of-love/index.html"
  ],
  "Marco Pivetta": [
   "https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/",
@@ -13148,17 +13148,17 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
+  "https://realpython.com/how-to-use-numpy-arange/",
+  "https://realpython.com/build-a-python-url-shortener-with-fastapi/",
+  "https://realpython.com/python-first-steps/",
+  "https://realpython.com/python-scipy-linalg/",
+  "https://realpython.com/python-pandas-tricks/",
+  "https://realpython.com/python-introduction/",
+  "https://realpython.com/python-or-operator/",
+  "https://realpython.com/fast-flexible-pandas/",
+  "https://realpython.com/pandas-sort-python/",
+  "https://realpython.com/python-pass/",
   "https://realpython.com/quizzes/flask-connexion-rest-api/",
-  "https://realpython.com/playing-and-recording-sound-python/",
-  "https://realpython.com/np-linspace-numpy/",
-  "https://realpython.com/python-time-module/",
-  "https://realpython.com/pycon-guide/",
-  "https://realpython.com/build-recommendation-engine-collaborative-filtering/",
-  "https://realpython.com/python-encodings-guide/",
-  "https://realpython.com/python-menus-toolbars/",
-  "https://realpython.com/pointers-in-python/",
-  "https://realpython.com/python-mysql/",
-  "https://realpython.com/matlab-vs-python/",
   "https://realpython.com/quizzes/aws-chalice-serverless-python/",
   "https://realpython.com/podcasts/rpp/322/",
   "https://realpython.com/quizzes/linear-regression-in-python/",
@@ -15742,7 +15742,7 @@
   "https://upcoder.com/18/static-libs-do-not-modular-make"
  ],
  "Thoughtbot": [
-  "https://thoughtbot.com/blog/when-the-n-1-fix-becomes-the-problem"
+  "https://thoughtbot.com/blog/are-ai-agents-changing-the-economics-of-software-abstraction"
  ],
  "Thumbtack": [
   "https://medium.com/p/7a381b47c640",
