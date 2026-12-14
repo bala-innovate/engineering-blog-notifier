@@ -100,6 +100,7 @@
   "https://8thlight.com/insights/human-centered-design-clarity"
  ],
  "AWS": [
+  "d4661d793c1d115fbbeb9499b153ebad869686cc",
   "5d56ebb9b037b02c7283390bffa0d3adda984f96",
   "6ddbba8d80cf5717e08c98c0a5c1063fa7122015",
   "e087561219f1e2654bc09dda850bd02364b0229a",
@@ -118,8 +119,7 @@
   "cd5eb4df7600955259cf3d08d3dc859f994f08c5",
   "dde1e88f3c93eabd2dbb3913d365d085496d24b2",
   "7d8a98739984e60ca9480501cf2c370433bebfb8",
-  "4158873d220345e053e781fb51ca252fff001d13",
-  "26926696f501ea30f54a1a0580ce8eb01bf59235"
+  "4158873d220345e053e781fb51ca252fff001d13"
  ],
  "Aaron Patterson": [
   "https://tenderlovemaking.com/2026/10/18/static-analysis-for-the-uninitialized/",
@@ -749,6 +749,7 @@
   "https://artsy.github.io/blog/2022/04/13/stepping-out-of-the-knowledge-zone/"
  ],
  "Atomic Object": [
+  "https://spin.atomicobject.com/?p=3676501",
   "https://spin.atomicobject.com/?p=3676538",
   "https://spin.atomicobject.com/?p=3676461",
   "https://spin.atomicobject.com/?p=3676466",
@@ -757,10 +758,10 @@
   "https://spin.atomicobject.com/?p=3674858",
   "https://spin.atomicobject.com/?p=3676358",
   "https://spin.atomicobject.com/?p=3676527",
-  "https://spin.atomicobject.com/?p=3676445",
-  "https://spin.atomicobject.com/?p=3676479"
+  "https://spin.atomicobject.com/?p=3676445"
  ],
  "Auth0": [
+  "https://auth0.com/blog/auth0-relationship-sync-early-access/",
   "https://auth0.com/blog/claude-code-style-auto-mode-for-ai-agents/",
   "https://auth0.com/blog/become-enterprise-ready-without-rebuilding-your-identity-stack/",
   "https://auth0.com/blog/selecting-right-auth0-plan-for-production-security/",
@@ -769,8 +770,7 @@
   "https://auth0.com/blog/auth0-security-agent-early-access/",
   "https://auth0.com/blog/auth-for-personal-agents-beta-release/",
   "https://auth0.com/blog/legacy-factors-fail-in-ciam-passkeys-are-the-answer/",
-  "https://auth0.com/blog/authentication-and-authorization-what-s-new-in-net-11/",
-  "https://auth0.com/blog/secure-and-convenient-is-the-real-killer-app/"
+  "https://auth0.com/blog/authentication-and-authorization-what-s-new-in-net-11/"
  ],
  "Avenue Code": [
   "https://blog.avenuecode.com/using-generative-ai-to-streamline-internal-it-support-a-comprehensive-demonstration",
@@ -1401,6 +1401,8 @@
   "https://engineering.clever.com/?p=154"
  ],
  "Cloudflare": [
+  "01M9KZC2XCV7V0ACEXN93AHMQF",
+  "01M9KRMJE5AXC1NN572CAWY64K",
   "01M9GSE1413AYYV812NYZTW6EC",
   "01M9EA2X45CQ4D8QQMSFJHDW67",
   "01M9G236PV6Z0GYDH07XCK7K84",
@@ -1418,11 +1420,11 @@
   "01M7X91JJQ5CWGQ65DZBAHW4Q9",
   "01M7X76K1JK00SF9K4YN83WANQ",
   "01M7V6MST3Z48AB8DBH1WGS8EX",
-  "01M7R5N9JG35DGY66ZG3E9RXSW",
-  "01M7R89D5X67THE8N5T2YSWARZ",
-  "01M7QERD06VJ8ESJENBCYJESX5"
+  "01M7R5N9JG35DGY66ZG3E9RXSW"
  ],
  "Codrops": [
+  "https://tympanus.net/codrops/?p=127337",
+  "https://tympanus.net/codrops/?p=130366",
   "https://tympanus.net/codrops/?p=128788",
   "https://tympanus.net/codrops/?p=127785",
   "https://tympanus.net/codrops/?p=129482",
@@ -1430,9 +1432,7 @@
   "https://tympanus.net/codrops/?p=126105",
   "https://tympanus.net/codrops/?p=127671",
   "https://tympanus.net/codrops/?p=127846",
-  "https://tympanus.net/codrops/?p=126808",
-  "https://tympanus.net/codrops/?p=128025",
-  "https://tympanus.net/codrops/?p=126280"
+  "https://tympanus.net/codrops/?p=126808"
  ],
  "Confluent": [
   "https://www.confluent.io/blog/streamhouse-built-for-real-time-engineered-for-trust/",
@@ -1659,6 +1659,7 @@
   "https://medium.com/p/bf3aa4a715e5"
  ],
  "Databricks": [
+  "https://www.databricks.com/blog/breaking-telco-ai-glass-ceilings-how-att-built-open-telco-25-databricks",
   "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
   "https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks",
   "https://www.databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain",
@@ -1667,10 +1668,10 @@
   "https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies",
   "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
   "https://www.databricks.com/blog/genie-for-financial-services",
-  "https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog",
-  "https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage"
+  "https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog"
  ],
  "Dave Cheney": [
+  "https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting",
   "https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline",
   "https://dave.cheney.net/2026/12/06/please-excuse-our-mess",
   "https://dave.cheney.net/?p=4428",
@@ -1689,8 +1690,7 @@
   "https://dave.cheney.net/?p=3936",
   "https://dave.cheney.net/?p=3897",
   "https://dave.cheney.net/?p=3894",
-  "https://dave.cheney.net/?p=3882",
-  "https://dave.cheney.net/?p=3876"
+  "https://dave.cheney.net/?p=3882"
  ],
  "David Walsh": [
   "https://davidwalsh.name/?p=27898",
@@ -1802,6 +1802,7 @@
   "https://www.dereuromark.de/?p=3333"
  ],
  "Discord": [
+  "https://discord.com/blog/discord-patch-notes-december-14-2026",
   "https://discord.com/blog/checkpoint-2026-discover-your-stats-cook-up-a-unique-character",
   "https://discord.com/blog/black-friday-2026",
   "https://discord.com/blog/introducing-auto-clips",
@@ -1900,8 +1901,7 @@
   "https://discord.com/blog/get-more-from-your-boosts-with-new-server-perks",
   "https://discord.com/blog/gift-nitro-and-earn-a-flavorful-splash-for-your-avatar",
   "https://discord.com/blog/discord-social-sdk-updates-integrations",
-  "https://discord.com/blog/discord-patch-notes-june-3-2025",
-  "https://discord.com/blog/how-to-use-the-discord-soundboard-add-more-sounds"
+  "https://discord.com/blog/discord-patch-notes-june-3-2025"
  ],
  "Docker": [
   "https://www.docker.com/?p=96703",
@@ -2219,26 +2219,26 @@
   "https://medium.com/p/434677770fe9"
  ],
  "Facebook": [
+  "https://engineering.fb.com/?p=25265",
+  "https://engineering.fb.com/?p=25277",
   "https://engineering.fb.com/?p=25225",
   "https://engineering.fb.com/?p=25239",
   "https://engineering.fb.com/?p=25214",
   "https://engineering.fb.com/?p=25146",
   "https://engineering.fb.com/?p=25176",
   "https://engineering.fb.com/?p=25140",
-  "https://engineering.fb.com/?p=25068",
-  "https://engineering.fb.com/?p=25067",
-  "https://engineering.fb.com/?p=25047"
+  "https://engineering.fb.com/?p=25068"
  ],
  "Facebook AI Research": [
+  "https://engineering.fb.com/?p=25265",
+  "https://engineering.fb.com/?p=25277",
   "https://engineering.fb.com/?p=25225",
   "https://engineering.fb.com/?p=25239",
   "https://engineering.fb.com/?p=25214",
   "https://engineering.fb.com/?p=25146",
   "https://engineering.fb.com/?p=25176",
   "https://engineering.fb.com/?p=25140",
-  "https://engineering.fb.com/?p=25068",
-  "https://engineering.fb.com/?p=25067",
-  "https://engineering.fb.com/?p=25047"
+  "https://engineering.fb.com/?p=25068"
  ],
  "Federico Cargnelutti": [
   "http://blog.fedecarg.com/?p=2190",
@@ -6101,6 +6101,7 @@
   "https://hashrocket.com/blog/posts/nativewind-speeding-up-styling-in-react-native"
  ],
  "Hayden James": [
+  "http://haydenjames.io/?p=1678",
   "https://linuxblog.io/?p=22293",
   "https://haydenjames.io/?p=7675",
   "https://haydenjames.io/?p=11407",
@@ -6114,7 +6115,6 @@
   "https://linuxblog.io/?p=19884",
   "https://haydenjames.io/?p=17221",
   "https://linuxblog.io/?p=19437",
-  "http://haydenjames.io/?p=1678",
   "https://haydenjames.io/?p=13210",
   "http://haydenjames.io/?p=1765",
   "https://haydenjames.io/?p=10695",
@@ -6200,15 +6200,15 @@
   "https://medium.com/p/e08972ae873e"
  ],
  "Hostinger": [
+  "https://www.hostinger.com/blog/?p=11790",
+  "https://www.hostinger.com/blog/?p=11754",
   "https://www.hostinger.com/blog/?p=11708",
   "https://www.hostinger.com/blog/?p=11711",
   "https://www.hostinger.com/blog/?p=11701",
   "https://www.hostinger.com/blog/?p=11658",
   "https://www.hostinger.com/blog/?p=11621",
   "https://www.hostinger.com/blog/?p=11611",
-  "https://www.hostinger.com/blog/?p=11587",
-  "https://www.hostinger.com/blog/?p=11584",
-  "https://www.hostinger.com/blog/?p=11557"
+  "https://www.hostinger.com/blog/?p=11587"
  ],
  "Housing.com": [
   "https://medium.com/p/b5dbd492fe88",
@@ -8655,6 +8655,7 @@
   "http://codeblog.jonskeet.uk/2025/03/27/election-2029-storage/"
  ],
  "Jonathan Snook": [
+  "https://snook.ca/everything/a-whole-bunch-of-good-songs/",
   "https://snook.ca/everything/new-iphone/",
   "https://snook.ca/everything/reminder-of-things/",
   "https://snook.ca/everything/forever-a-student/",
@@ -8663,8 +8664,7 @@
   "https://snook.ca/everything/connections-part-one/",
   "https://snook.ca/everything/slash-what-now/",
   "https://snook.ca/everything/secret-rss-posts/",
-  "https://snook.ca/everything/midsummer-update/",
-  "https://snook.ca/everything/the-walk-back/"
+  "https://snook.ca/everything/midsummer-update/"
  ],
  "Josh Haberman": [
   "https://blog.reverberate.org/2025/02/10/tail-call-updates.html",
@@ -8767,6 +8767,7 @@
   "https://useyourloaf.com/blog/swift-default-value-in-string-interpolations/"
  ],
  "Kevin Burke": [
+  "https://kevin.burke.dev/?p=3903",
   "https://kevin.burke.dev/?p=3897",
   "https://kevin.burke.dev/?p=3893",
   "https://kevin.burke.dev/?p=3886",
@@ -8775,8 +8776,7 @@
   "https://kevin.burke.dev/?p=3870",
   "https://kevin.burke.dev/?p=3866",
   "https://kevin.burke.dev/?p=3856",
-  "https://kevin.burke.dev/?p=3848",
-  "https://kevin.burke.dev/?p=3845"
+  "https://kevin.burke.dev/?p=3848"
  ],
  "Khan Academy": [
   "http://engineering.khanacademy.org/posts/react-native-at-khan.htm",
@@ -8852,6 +8852,7 @@
   "https://medium.com/p/19085dc15b67"
  ],
  "Kogan.com": [
+  "5664c2f3e4b0957c43aa14f4:5666531469a91a17ec801e9c:6b1f774a7aea7f58a81583e1",
   "5664c2f3e4b0957c43aa14f4:5666531469a91a17ec801e9c:6af242c4937aff7b074f0190",
   "5664c2f3e4b0957c43aa14f4:5666531469a91a17ec801e9c:6aa0b57b7783e2634e371923",
   "5664c2f3e4b0957c43aa14f4:5666531469a91a17ec801e9c:6a73e26e42b1975ccd6d49b7",
@@ -8870,10 +8871,11 @@
   "5664c2f3e4b0957c43aa14f4:5666531469a91a17ec801e9c:6682061bd3276b1e70030176",
   "5664c2f3e4b0957c43aa14f4:5666531469a91a17ec801e9c:664152951371a036af9d6bdd",
   "5664c2f3e4b0957c43aa14f4:5666531469a91a17ec801e9c:65f2ab6a666f52178fb7a077",
-  "5664c2f3e4b0957c43aa14f4:5666531469a91a17ec801e9c:65dd6d88e6dab419429591a2",
-  "5664c2f3e4b0957c43aa14f4:5666531469a91a17ec801e9c:65b1f007149f361907318203"
+  "5664c2f3e4b0957c43aa14f4:5666531469a91a17ec801e9c:65dd6d88e6dab419429591a2"
  ],
  "Kotlin": [
+  "https://blog.jetbrains.com/?post_type=kotlin&p=767094",
+  "https://blog.jetbrains.com/?post_type=kotlin&p=766966",
   "https://blog.jetbrains.com/?post_type=kotlin&p=765012",
   "https://blog.jetbrains.com/?post_type=kotlin&p=766685",
   "https://blog.jetbrains.com/?post_type=kotlin&p=764927",
@@ -8883,9 +8885,7 @@
   "https://blog.jetbrains.com/?post_type=kotlin&p=760787",
   "https://blog.jetbrains.com/?post_type=kotlin&p=763422",
   "https://blog.jetbrains.com/?post_type=kotlin&p=762861",
-  "https://blog.jetbrains.com/?post_type=kotlin&p=761896",
-  "https://blog.jetbrains.com/?post_type=kotlin&p=761744",
-  "https://blog.jetbrains.com/?post_type=kotlin&p=761144"
+  "https://blog.jetbrains.com/?post_type=kotlin&p=761896"
  ],
  "Kyle Kingsbury": [
   "https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys",
@@ -8919,11 +8919,11 @@
   "http://lambda-the-ultimate.org/ltu-blockchain-plt-thinktank"
  ],
  "Laravel": [
+  "https://laravel-news.com/decide-with-jev-test-ai-rules-with-fakes-and-real-examples",
+  "https://laravel-news.com/laravel-rust-github-release-watchlist",
+  "https://laravel-news.com/laravel-mcp-1-4-0",
   "https://laravel-news.com/packagist-github-security-advisories",
-  "https://laravel-news.com/laravel-dimensions-rule-svg",
-  "https://laravel-news.com/laravel-13-46-0",
-  "https://laravel-news.com/progress-laravel-job-tracking",
-  "https://laravel-news.com/fuse-for-laravel-rust-and-laravel-go-circuit-breakers-for-queue-jobs"
+  "https://laravel-news.com/laravel-dimensions-rule-svg"
  ],
  "Larry Land": [
   "https://lg.io/2016/10/12/cloudy-gamer-playing-overwatch-on-azures-new-monster-gpu-instances.html",
@@ -9218,16 +9218,16 @@
   "https://lea.verou.me/blog/2026/nudeps/"
  ],
  "Lerner Consulting Blog": [
+  "https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/",
+  "https://lernerpython.com/2026/12/12/python-datetime-astimezone-naive-datetimes-assume-local-time/",
+  "https://lernerpython.com/2026/12/11/python-timezone-conversion-using-astimezone-with-zoneinfo/",
+  "https://lernerpython.com/2026/12/10/list-all-time-zones-in-python-with-zoneinfo-available-timezones/",
   "https://lernerpython.com/2026/12/09/python-time-zones-making-a-datetime-aware-with-zoneinfo/",
   "https://lernerpython.com/2026/12/08/python-time-zones-creating-an-aware-datetime-with-timezone-utc/",
   "https://lernerpython.com/2026/12/07/python-datetime-datetime-getting-the-current-date-and-time/",
   "https://lernerpython.com/2026/12/06/python-pathlib-path-walk-listing-all-subdirectories-and-files/",
   "https://lernerpython.com/2026/12/02/python-glob-finding-files-that-match-a-pattern-with-pathlib/",
-  "https://lernerpython.com/2026/12/01/python-list-files-in-a-directory-use-pathlibs-iterdir/",
-  "https://lernerpython.com/2026/11/29/python-pathlib-one-interface-for-files-and-directories/",
-  "https://lernerpython.com/2026/11/28/sorting-a-counter-by-key-ordering-a-text-histogram-with-sorted/",
-  "https://lernerpython.com/?p=19421",
-  "https://lernerpython.com/2026/11/26/python-holidays-module-finding-the-earliest-thanksgiving/"
+  "https://lernerpython.com/2026/12/01/python-list-files-in-a-directory-use-pathlibs-iterdir/"
  ],
  "Life Plus Linux": [
   "tag:blogger.com,1999:blog-6272733848189485006.post-3094632893629608548",
@@ -9342,6 +9342,7 @@
   "https://loige.co/simple-echo-server-written-in-go-dockerized/",
   "https://loige.co/symfony-edit-the-response-globally-using-the-kernel-response-event/",
   "https://loige.co/symfony-security-authentication-made-simple/",
+  "https://loige.co/the-sd-card-that-was-empty-except-it-wasnt/",
   "https://loige.co/the-senior-dev/",
   "https://loige.co/to-promise-or-to-callback-that-is-the-question/",
   "https://loige.co/transparent-pixel-response-with-symfony-how-to-track-email-opening/",
@@ -9357,6 +9358,7 @@
   "https://loige.co/writing-middlewares-for-rust-lambda-functions/"
  ],
  "Lyft": [
+  "https://medium.com/p/75ff9f136024",
   "https://medium.com/p/b6a461e16f2a",
   "https://medium.com/p/c69dddadb115",
   "https://medium.com/p/1edc53e0fd5f",
@@ -9365,10 +9367,10 @@
   "https://medium.com/p/5c5643c192d9",
   "https://medium.com/p/56bee3643c29",
   "https://medium.com/p/2ab50856d0c8",
-  "https://medium.com/p/47416e9df029",
-  "https://medium.com/p/07227ff92789"
+  "https://medium.com/p/47416e9df029"
  ],
  "MapTiler": [
+  "https://www.maptiler.com/news/2026/12/maptiler-routing-now-available",
   "https://www.maptiler.com/news/2026/12/mapsnippets-org-map-code-examples-for-leaflet-maplibre-openlayers-and-maptiler-sdk",
   "https://www.maptiler.com/news/2026/11/maptiler-engine-14-2-native-apple-silicon-support-and-faster-jp2-processing",
   "https://www.maptiler.com/news/2026/11/eu-data-residency-for-your-maps-user-ips-never-leave-the-eu",
@@ -10765,6 +10767,7 @@
   "http://blog.apps.npr.org/2012/11/08/npr-news-apps-blog"
  ],
  "NSHipster": [
+  "https://nshipster.com/post-quantum-cryptography-on-apple-platforms",
   "https://nshipster.com/cron-and-calendar-recurrencerule",
   "https://nshipster.com/replay",
   "https://nshipster.com/manim",
@@ -10773,8 +10776,7 @@
   "https://nshipster.com/model-context-protocol",
   "https://nshipster.com/ollama",
   "https://nshipster.com/1password-cli",
-  "https://nshipster.com/as-we-may-code",
-  "https://nshipster.com/wwdc-2020"
+  "https://nshipster.com/as-we-may-code"
  ],
  "Nate Berkopec": [
   "https://www.nateberkopec.com/blog/thoughts-on-llms-in-2026/",
@@ -11059,6 +11061,7 @@
   "https://nikola-breznjak.com/blog/?p=4823"
  ],
  "Nordic APIs": [
+  "https://nordicapis.com/?p=24713",
   "https://nordicapis.com/?p=24558",
   "https://nordicapis.com/?p=24662",
   "https://nordicapis.com/?p=24540",
@@ -11067,8 +11070,7 @@
   "https://nordicapis.com/?p=24388",
   "https://nordicapis.com/?p=24455",
   "https://nordicapis.com/?p=24450",
-  "https://nordicapis.com/?p=24444",
-  "https://nordicapis.com/?p=24431"
+  "https://nordicapis.com/?p=24444"
  ],
  "Novoda": [
   "https://novoda.com/?p=10414",
@@ -11085,6 +11087,7 @@
   "https://novoda.com/?p=10009"
  ],
  "Nvidia": [
+  "https://blogs.nvidia.com/?p=100562",
   "https://blogs.nvidia.com/?p=98677",
   "https://blogs.nvidia.com/?p=100538",
   "https://blogs.nvidia.com/?p=100509",
@@ -11101,10 +11104,10 @@
   "https://blogs.nvidia.com/?p=100273",
   "https://blogs.nvidia.com/?p=100210",
   "https://blogs.nvidia.com/?p=100262",
-  "https://blogs.nvidia.com/?p=100191",
-  "https://blogs.nvidia.com/?p=100194"
+  "https://blogs.nvidia.com/?p=100191"
  ],
  "OCTO Technology": [
+  "https://blog.octo.com/du-software-craftsmanship-a-lartisanat-logiciel-augmente",
   "https://blog.octo.com/comptoir-octo--construire-une-organisation-tech-qui-apprend-a-progresser-en-permanence",
   "https://blog.octo.com/dun-design-sprint-a-une-organisation-produit--laventure-louis-vuitton",
   "https://blog.octo.com/au-dela-du-livre-bleu--le-defi-des-processus-metier-distribues",
@@ -11113,8 +11116,7 @@
   "https://blog.octo.com/school-of-product-2026_lintelligence-de-creer-le-gout-de-choisir",
   "https://blog.octo.com/octo-article-de-blog-27",
   "https://blog.octo.com/sopo-2026--conference-de-chloe-lemarie",
-  "https://blog.octo.com/la-school-of-product-2026--de-loutil-a-lusage-faire-adopter-lia-agentique-a-des-product-managers",
-  "https://blog.octo.com/school-of-product-2026--iaffectivite--quand-lia-reconfigure-nos-emotions"
+  "https://blog.octo.com/la-school-of-product-2026--de-loutil-a-lusage-faire-adopter-lia-agentique-a-des-product-managers"
  ],
  "OLX": [
   "https://medium.com/p/ee1519586520",
@@ -13148,27 +13150,27 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
-  "https://realpython.com/how-to-use-numpy-arange/",
-  "https://realpython.com/build-a-python-url-shortener-with-fastapi/",
-  "https://realpython.com/python-first-steps/",
-  "https://realpython.com/python-scipy-linalg/",
-  "https://realpython.com/python-pandas-tricks/",
-  "https://realpython.com/python-introduction/",
-  "https://realpython.com/python-or-operator/",
-  "https://realpython.com/fast-flexible-pandas/",
-  "https://realpython.com/pandas-sort-python/",
-  "https://realpython.com/python-pass/",
+  "https://realpython.com/build-llm-rag-chatbot-with-langchain/",
+  "https://realpython.com/asteroids-game-python/",
+  "https://realpython.com/pyspark-intro/",
+  "https://realpython.com/pycharm-guide/",
+  "https://realpython.com/how-to-implement-python-stack/",
+  "https://realpython.com/python-pyqt-layout/",
+  "https://realpython.com/python-kwargs-and-args/",
+  "https://realpython.com/python-traceback/",
+  "https://realpython.com/python-pyqt-database/",
+  "https://realpython.com/nltk-nlp-python/",
+  "https://realpython.com/quizzes/build-llm-rag-chatbot-with-langchain/",
   "https://realpython.com/quizzes/flask-connexion-rest-api/",
   "https://realpython.com/quizzes/aws-chalice-serverless-python/",
   "https://realpython.com/podcasts/rpp/322/",
-  "https://realpython.com/quizzes/linear-regression-in-python/",
   "https://realpython.com/quizzes/pycharm-guide/",
+  "https://realpython.com/quizzes/linear-regression-in-python/",
   "https://realpython.com/quizzes/python-encodings-guide/",
   "https://realpython.com/quizzes/nicegui/",
   "https://realpython.com/quizzes/python-enumerate/",
   "https://realpython.com/quizzes/jupyter-notebook-introduction/",
   "https://realpython.com/quizzes/sdd-openspec/",
-  "https://realpython.com/quizzes/python-thonny/",
   "https://realpython.com/courses/using-python-for-data-analysis/",
   "https://realpython.com/podcasts/rpp/321/",
   "https://realpython.com/courses/plotting-declarative-charts-with-altair/",
@@ -15185,6 +15187,7 @@
   "2126"
  ],
  "Stack Overflow": [
+  "e6c4366f-0210-4cd1-a95d-3e83075505d4",
   "16b9286c-6687-439a-af3b-9965ce0cf569",
   "108e60f6-2663-4f5a-af3a-fce7b5cc6693",
   "a6b2d580-a741-48ff-9fd6-0b031879d57e",
@@ -15223,8 +15226,7 @@
   "3b45bd6a-a1d0-4a4d-99f1-cd6feb56e083",
   "e08e7a97-f678-4f32-8577-a5e15e31bcfb",
   "7e5742ce-e3b9-4fb8-a551-bc6ba0abbb1e",
-  "cd7d9284-492f-4ff8-9cdf-3febdef17906",
-  "6f410a39-0c37-419f-b9dd-b787092801db"
+  "cd7d9284-492f-4ff8-9cdf-3febdef17906"
  ],
  "Stanko Tadi\u0107": [
   "https://muffinman.io/blog/show-page-titles-firefox-on-pinned-tabs/",
@@ -15529,6 +15531,7 @@
   "https://medium.com/p/9e47a6c8743b"
  ],
  "Stripe": [
+  "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse",
   "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
   "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
   "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
@@ -15537,10 +15540,10 @@
   "https://stripe.com/blog/custom-software-specialized-workflows-and-other-new-growth-paths-from-saas-platform-summit",
   "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
   "https://stripe.com/blog/analyze-your-stripe-data-directly-with-your-agent",
-  "https://stripe.com/blog/stripe-on-stripe-what-we-learned-moving-1b-in-vendor-payments-to-global-payouts",
-  "https://stripe.com/blog/how-the-fastest-growing-enterprises-on-stripe-scale-globally"
+  "https://stripe.com/blog/stripe-on-stripe-what-we-learned-moving-1b-in-vendor-payments-to-global-payouts"
  ],
  "SurveyMonkey": [
+  "https://www.surveymonkey.com/curiosity/whats-new-gemini-ukg-launchpad/",
   "https://www.surveymonkey.com/curiosity/how-to-get-more-honest-employee-feedback/",
   "https://www.surveymonkey.com/curiosity/ask-the-market-gamers-and-ai/",
   "https://www.surveymonkey.com/curiosity/whats-new-hris-docusign/",
@@ -15549,8 +15552,7 @@
   "https://www.surveymonkey.com/curiosity/ask-the-market-holiday-shopping-pricing/",
   "https://www.surveymonkey.com/curiosity/hris-integrations/",
   "https://www.surveymonkey.com/curiosity/surveymonkey-research-ai-sentiment-study/",
-  "https://www.surveymonkey.com/curiosity/surveymonkey-research-customer-feedback-ca/",
-  "https://www.surveymonkey.com/curiosity/diy-research-how-to-get-expert-level-human-insights/"
+  "https://www.surveymonkey.com/curiosity/surveymonkey-research-customer-feedback-ca/"
  ],
  "Swizec Teller": [
   "https://swizec.com/blog/vibe-coding-is-the-new-spreadsheet",
@@ -15718,6 +15720,7 @@
   "https://www.thecodedself.com/A-Caution-On-Superfluous-Code/"
  ],
  "The Daily WTF": [
+  "https://thedailywtf.com/articles/rm-rf-employment",
   "https://thedailywtf.com/articles/it-s-beginning-to-look-a-lot-like-a-wtf",
   "https://thedailywtf.com/articles/constant-static",
   "https://thedailywtf.com/articles/if-we-make-it-through-december",
@@ -15731,8 +15734,7 @@
   "https://thedailywtf.com/articles/mental-health",
   "https://thedailywtf.com/articles/classic-wtf-the-quine-programmer",
   "https://thedailywtf.com/articles/referenceerror-hell-is-not-defined",
-  "https://thedailywtf.com/articles/how-not-to-get-honey-trapped",
-  "https://thedailywtf.com/articles/the-perils-of-web-development"
+  "https://thedailywtf.com/articles/how-not-to-get-honey-trapped"
  ],
  "Thomas Young": [
   "https://upcoder.com/22/the-alignment-trap-ai-safety-as-path-to-power",
@@ -15848,6 +15850,7 @@
   "https://medium.com/p/757e0e6d32e4"
  ],
  "Trivago": [
+  "https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/",
   "https://tech.trivago.com/post/2026-05-12-turning-build-time-into-flow-time/",
   "https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/",
   "https://tech.trivago.com/post/2026-11-30-web-performance-journey-part-1-doing-less-on-the-page/",
