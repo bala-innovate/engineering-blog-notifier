@@ -1,5 +1,6 @@
 {
  ".NET": [
+  "https://devblogs.microsoft.com/dotnet/?p=61437",
   "https://devblogs.microsoft.com/dotnet/?p=61396",
   "https://devblogs.microsoft.com/dotnet/?p=61404",
   "https://devblogs.microsoft.com/dotnet/?p=61381",
@@ -8,8 +9,7 @@
   "https://devblogs.microsoft.com/dotnet/?p=61276",
   "https://devblogs.microsoft.com/dotnet/?p=61288",
   "https://devblogs.microsoft.com/dotnet/?p=61260",
-  "https://devblogs.microsoft.com/dotnet/?p=61205",
-  "https://devblogs.microsoft.com/dotnet/?p=61211"
+  "https://devblogs.microsoft.com/dotnet/?p=61205"
  ],
  "0xADADA": [
   "https://0xadada.pub/2024/06/23/the-disappearance-of-lived-time-film/",
@@ -560,6 +560,9 @@
   "https://www.andrewcbancroft.com/portfolio/"
  ],
  "Android": [
+  "tag:developer.android.com,2026-12-15:/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
+  "tag:developer.android.com,2026-12-15:/blog/posts/jetpack-compose-performance-skill-ai-agent",
+  "tag:developer.android.com,2026-12-15:/blog/posts/androidx-biometric-libraries-jetpack-compose-android",
   "tag:developer.android.com,2026-12-10:/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today",
   "tag:developer.android.com,2026-12-09:/blog/posts/migrate-views-ui-to-jetpack-compose",
   "tag:developer.android.com,2026-12-09:/blog/posts/opinionated-build-guidance-for-large-projects",
@@ -576,10 +579,7 @@
   "tag:developer.android.com,2026-11-16:/blog/posts/beyond-the-app-google-play-buyer-reach",
   "tag:developer.android.com,2026-11-11:/blog/posts/smileid-camerax-android-identity-verification",
   "tag:developer.android.com,2026-11-10:/blog/posts/open-source-google-sign-in-unity",
-  "tag:developer.android.com,2026-11-06:/blog/posts/build-android-xr-devices-tools",
-  "tag:developer.android.com,2026-11-05:/blog/posts/android-intelligence-system-in-app-agents-ads",
-  "tag:developer.android.com,2026-11-04:/blog/posts/build-for-every-screen-jetpack-compose-updates",
-  "tag:developer.android.com,2026-11-02:/blog/posts/building-apps-developer-sessions"
+  "tag:developer.android.com,2026-11-06:/blog/posts/build-android-xr-devices-tools"
  ],
  "Antirez": [
   "http://antirez.com/news/172",
@@ -761,6 +761,7 @@
   "https://spin.atomicobject.com/?p=3676527"
  ],
  "Auth0": [
+  "https://auth0.com/blog/device-authorization-grant-vs-ciba-who-moves-the-session/",
   "https://auth0.com/blog/auth0-relationship-sync-early-access/",
   "https://auth0.com/blog/claude-code-style-auto-mode-for-ai-agents/",
   "https://auth0.com/blog/become-enterprise-ready-without-rebuilding-your-identity-stack/",
@@ -769,8 +770,7 @@
   "https://auth0.com/blog/registering-mcp-clients-with-cimd-in-auth0/",
   "https://auth0.com/blog/auth0-security-agent-early-access/",
   "https://auth0.com/blog/auth-for-personal-agents-beta-release/",
-  "https://auth0.com/blog/legacy-factors-fail-in-ciam-passkeys-are-the-answer/",
-  "https://auth0.com/blog/authentication-and-authorization-what-s-new-in-net-11/"
+  "https://auth0.com/blog/legacy-factors-fail-in-ciam-passkeys-are-the-answer/"
  ],
  "Avenue Code": [
   "https://blog.avenuecode.com/using-generative-ai-to-streamline-internal-it-support-a-comprehensive-demonstration",
@@ -1660,6 +1660,8 @@
   "https://medium.com/p/bf3aa4a715e5"
  ],
  "Databricks": [
+  "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
+  "https://www.databricks.com/blog/how-eos-built-ai-agent-field-service",
   "https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow",
   "https://www.databricks.com/blog/ask-dont-wait-four-ways-organizations-are-putting-databricks-genie-work",
   "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl",
@@ -1667,9 +1669,7 @@
   "https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert",
   "https://www.databricks.com/blog/breaking-telco-ai-glass-ceilings-how-att-built-open-telco-25-databricks",
   "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
-  "https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks",
-  "https://www.databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain",
-  "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data"
+  "https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks"
  ],
  "Dave Cheney": [
   "https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting",
@@ -2185,6 +2185,7 @@
   "evanmiller.org/news/go20150421"
  ],
  "Evil Martians": [
+  "https://evilmartians.com/chronicles/4-questions-to-ask-before-fixing-an-ai-reviewers-findings-and-the-humanness-of-saying-no",
   "https://evilmartians.com/chronicles/3-things-to-protect-when-agents-are-writing-disposable-code",
   "https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site",
   "https://evilmartians.com/chronicles/redprints-advent-an-open-source-advent-calendar-app-built-with-rails-herb-and-anycable",
@@ -2203,8 +2204,7 @@
   "https://evilmartians.com/chronicles/dont-get-burned-make-your-stripe-mrr-boring-and-correct",
   "https://evilmartians.com/chronicles/dont-bet-on-select-order-shuffle-your-rows-see-what-folds",
   "https://evilmartians.com/chronicles/ai-makes-design-system-guardrails-mandatory-this-framework-delivers-them",
-  "https://evilmartians.com/chronicles/rails-hyperdrive-supercharged-agentic-development-for-rails",
-  "https://evilmartians.com/chronicles/give-up-a-little-speed-get-your-team-back"
+  "https://evilmartians.com/chronicles/rails-hyperdrive-supercharged-agentic-development-for-rails"
  ],
  "Expedia": [
   "https://medium.com/p/6dae2ee92067",
@@ -2450,6 +2450,7 @@
   "https://tech.gc.com/demystifying-ios-layout"
  ],
  "GitHub": [
+  "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
   "https://github.blog/update-on-the-may-2026-github-security-incident",
   "https://github.blog/github-availability-report-november-2026",
   "https://github.blog/podcast-from-algoraves-to-quantum-computing",
@@ -2458,10 +2459,10 @@
   "https://github.blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
   "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
   "https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-  "https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
-  "https://github.blog/art-of-play-in-the-age-of-ai"
+  "https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github"
  ],
  "GitHub Old": [
+  "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
   "https://github.blog/update-on-the-may-2026-github-security-incident",
   "https://github.blog/github-availability-report-november-2026",
   "https://github.blog/podcast-from-algoraves-to-quantum-computing",
@@ -2470,8 +2471,7 @@
   "https://github.blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
   "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
   "https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-  "https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
-  "https://github.blog/art-of-play-in-the-age-of-ai"
+  "https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github"
  ],
  "Gleb Bahmutov": [
   "https://glebbahmutov.com/blog/use-merged-pull-requests/",
@@ -6201,6 +6201,7 @@
   "https://medium.com/p/e08972ae873e"
  ],
  "Hostinger": [
+  "https://www.hostinger.com/blog/?p=11854",
   "https://www.hostinger.com/blog/?p=11820",
   "https://www.hostinger.com/blog/?p=11790",
   "https://www.hostinger.com/blog/?p=11754",
@@ -6208,8 +6209,7 @@
   "https://www.hostinger.com/blog/?p=11711",
   "https://www.hostinger.com/blog/?p=11701",
   "https://www.hostinger.com/blog/?p=11658",
-  "https://www.hostinger.com/blog/?p=11621",
-  "https://www.hostinger.com/blog/?p=11611"
+  "https://www.hostinger.com/blog/?p=11621"
  ],
  "Housing.com": [
   "https://medium.com/p/b5dbd492fe88",
@@ -7769,6 +7769,7 @@
  ],
  "Jeremy Kun": [
   "https://www.jeremykun.com/2011/06/20/featured-posts/",
+  "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
   "https://www.jeremykun.com/shortform/2026-12-06-2216/",
   "https://www.jeremykun.com/shortform/2026-11-30-1600/",
   "https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/",
@@ -8875,6 +8876,7 @@
   "5664c2f3e4b0957c43aa14f4:5666531469a91a17ec801e9c:65dd6d88e6dab419429591a2"
  ],
  "Kotlin": [
+  "https://blog.jetbrains.com/?post_type=kotlin&p=767234",
   "https://blog.jetbrains.com/?post_type=kotlin&p=767094",
   "https://blog.jetbrains.com/?post_type=kotlin&p=766966",
   "https://blog.jetbrains.com/?post_type=kotlin&p=765012",
@@ -8885,8 +8887,7 @@
   "https://blog.jetbrains.com/?post_type=kotlin&p=763024",
   "https://blog.jetbrains.com/?post_type=kotlin&p=760787",
   "https://blog.jetbrains.com/?post_type=kotlin&p=763422",
-  "https://blog.jetbrains.com/?post_type=kotlin&p=762861",
-  "https://blog.jetbrains.com/?post_type=kotlin&p=761896"
+  "https://blog.jetbrains.com/?post_type=kotlin&p=762861"
  ],
  "Kyle Kingsbury": [
   "https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys",
@@ -10891,6 +10892,8 @@
   "https://blog.nelhage.com/2007/02/3/"
  ],
  "Netflix": [
+  "https://medium.com/p/c8f6e4c505e7",
+  "https://medium.com/p/09a835d6335a",
   "https://medium.com/p/28ba6b9b08f1",
   "https://medium.com/p/b5f3e838b56d",
   "https://medium.com/p/a13b8b1ae8da",
@@ -10898,9 +10901,7 @@
   "https://medium.com/p/d7d85859d808",
   "https://medium.com/p/6b0811a1c015",
   "https://medium.com/p/2e6b42810f49",
-  "https://medium.com/p/9474f2fd4f90",
-  "https://medium.com/p/6d8b1909d163",
-  "https://medium.com/p/421392cf5adf"
+  "https://medium.com/p/9474f2fd4f90"
  ],
  "New York Times": [
   "https://medium.com/p/6bb2ed3f5338",
@@ -11144,6 +11145,7 @@
   "http://fullstack.info/?p=807"
  ],
  "Okta": [
+  "https://developer.okta.com/blog/2026/12/15/post-quantum-identity/",
   "https://developer.okta.com/blog/2026/11/23/secure-go-mcp-app-cross-app-access/",
   "https://developer.okta.com/blog/2026/10/09/typescript-mcp-sdk-cross-app-access/",
   "https://developer.okta.com/blog/2026/09/18/okta-classic-engine-deprecation/",
@@ -11162,8 +11164,7 @@
   "https://developer.okta.com/blog/2026/06/24/aasawari-sahasrabuddhe-intro-blog/",
   "https://developer.okta.com/blog/2026/06/09/okta-developer-connect-sf-recap/",
   "https://developer.okta.com/blog/2026/06/05/zahwah-intro-blog/",
-  "https://developer.okta.com/blog/2026/05/12/low-code-api-integration/",
-  "https://developer.okta.com/blog/2026/02/10/xaa-client/"
+  "https://developer.okta.com/blog/2026/05/12/low-code-api-integration/"
  ],
  "Ole Begemann": [
   "https://oleb.net/2025/git-mv-case-change/",
@@ -13122,6 +13123,8 @@
   "https://www.kodeco.com/ios/paths/object-oriented-programming"
  ],
  "Raymond Chen": [
+  "https://devblogs.microsoft.com/oldnewthing/?p=112949",
+  "https://devblogs.microsoft.com/oldnewthing/?p=112945",
   "https://devblogs.microsoft.com/oldnewthing/?p=112942",
   "https://devblogs.microsoft.com/oldnewthing/?p=112940",
   "https://devblogs.microsoft.com/oldnewthing/?p=112938",
@@ -13129,9 +13132,7 @@
   "https://devblogs.microsoft.com/oldnewthing/?p=112926",
   "https://devblogs.microsoft.com/oldnewthing/?p=112918",
   "https://devblogs.microsoft.com/oldnewthing/?p=112913",
-  "https://devblogs.microsoft.com/oldnewthing/?p=112909",
-  "https://devblogs.microsoft.com/oldnewthing/?p=112904",
-  "https://devblogs.microsoft.com/oldnewthing/?p=112901"
+  "https://devblogs.microsoft.com/oldnewthing/?p=112909"
  ],
  "Raymond Hettinger": [
   "http://rhettinger.wordpress.com/?p=134",
@@ -15532,16 +15533,16 @@
   "https://medium.com/p/9e47a6c8743b"
  ],
  "Stripe": [
+  "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027",
   "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse",
-  "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
   "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
+  "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
   "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
   "https://stripe.com/blog/pqc",
   "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
   "https://stripe.com/blog/custom-software-specialized-workflows-and-other-new-growth-paths-from-saas-platform-summit",
   "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
-  "https://stripe.com/blog/analyze-your-stripe-data-directly-with-your-agent",
-  "https://stripe.com/blog/stripe-on-stripe-what-we-learned-moving-1b-in-vendor-payments-to-global-payouts"
+  "https://stripe.com/blog/analyze-your-stripe-data-directly-with-your-agent"
  ],
  "SurveyMonkey": [
   "https://www.surveymonkey.com/curiosity/whats-new-gemini-ukg-launchpad/",
