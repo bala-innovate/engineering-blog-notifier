@@ -2077,11 +2077,11 @@
   "https://elegantcode.com/?p=1"
  ],
  "Eli Bendersky": [
+  "tag:eli.thegreenplace.net,2026-12-16:/2026/a-lean-introduction-to-dependent-types/",
   "tag:eli.thegreenplace.net,2026-11-21:/2026/notes-on-the-discrete-fourier-transform-dft/",
   "tag:eli.thegreenplace.net,2026-11-10:/2026/monads-in-lean/",
   "tag:eli.thegreenplace.net,2026-10-17:/2026/notes-on-the-complex-roots-of-unity/",
-  "tag:eli.thegreenplace.net,2026-10-07:/2026/monte-carlo-simulations/",
-  "tag:eli.thegreenplace.net,2026-09-30:/2026/summary-of-reading-july-september-2026/"
+  "tag:eli.thegreenplace.net,2026-10-07:/2026/monte-carlo-simulations/"
  ],
  "Eric Elliot": [
   "https://medium.com/p/30ac7a3bf49c",
@@ -2219,6 +2219,7 @@
   "https://medium.com/p/434677770fe9"
  ],
  "Facebook": [
+  "https://engineering.fb.com/?p=25315",
   "https://engineering.fb.com/?p=25265",
   "https://engineering.fb.com/?p=25277",
   "https://engineering.fb.com/?p=25225",
@@ -2226,10 +2227,10 @@
   "https://engineering.fb.com/?p=25214",
   "https://engineering.fb.com/?p=25146",
   "https://engineering.fb.com/?p=25176",
-  "https://engineering.fb.com/?p=25140",
-  "https://engineering.fb.com/?p=25068"
+  "https://engineering.fb.com/?p=25140"
  ],
  "Facebook AI Research": [
+  "https://engineering.fb.com/?p=25315",
   "https://engineering.fb.com/?p=25265",
   "https://engineering.fb.com/?p=25277",
   "https://engineering.fb.com/?p=25225",
@@ -2237,8 +2238,7 @@
   "https://engineering.fb.com/?p=25214",
   "https://engineering.fb.com/?p=25146",
   "https://engineering.fb.com/?p=25176",
-  "https://engineering.fb.com/?p=25140",
-  "https://engineering.fb.com/?p=25068"
+  "https://engineering.fb.com/?p=25140"
  ],
  "Federico Cargnelutti": [
   "http://blog.fedecarg.com/?p=2190",
@@ -15746,6 +15746,7 @@
   "https://upcoder.com/19/automatic-object-linkage-with-include-graphs"
  ],
  "Thoughtbot": [
+  "https://thoughtbot.com/blog/5-ai-predictions-for-2027-from-1-100-conversations-with-buyers",
   "https://thoughtbot.com/blog/are-ai-agents-changing-the-economics-of-software-abstraction"
  ],
  "Thumbtack": [
