@@ -897,6 +897,7 @@
   "https://medium.com/p/3aae52d2f6"
  ],
  "Blender": [
+  "https://code.blender.org/?p=13985",
   "https://code.blender.org/?p=13920",
   "https://code.blender.org/?p=13752",
   "https://code.blender.org/?p=13800",
@@ -905,8 +906,7 @@
   "https://code.blender.org/?p=13548",
   "https://code.blender.org/?p=13558",
   "https://code.blender.org/?p=13495",
-  "https://code.blender.org/?p=13411",
-  "https://code.blender.org/?p=13361"
+  "https://code.blender.org/?p=13411"
  ],
  "Blundell's Android Tutorials": [
   "https://blog.blundellapps.co.uk/?p=1859",
@@ -11063,6 +11063,7 @@
   "https://nikola-breznjak.com/blog/?p=4823"
  ],
  "Nordic APIs": [
+  "https://nordicapis.com/?p=24595",
   "https://nordicapis.com/?p=24701",
   "https://nordicapis.com/?p=24577",
   "https://nordicapis.com/?p=24713",
@@ -11071,8 +11072,7 @@
   "https://nordicapis.com/?p=24540",
   "https://nordicapis.com/?p=24525",
   "https://nordicapis.com/?p=24475",
-  "https://nordicapis.com/?p=24388",
-  "https://nordicapis.com/?p=24455"
+  "https://nordicapis.com/?p=24388"
  ],
  "Novoda": [
   "https://novoda.com/?p=10414",
@@ -13555,6 +13555,7 @@
   "https://blog.rust-lang.org/2026/10/01/Rust-1.99.0/"
  ],
  "Sam Saffron": [
+  "discuss.samsaffron.com-post-16763",
   "discuss.samsaffron.com-post-16580",
   "discuss.samsaffron.com-post-15969",
   "discuss.samsaffron.com-post-15920",
@@ -13603,8 +13604,7 @@
   "discuss.samsaffron.com-post-3461",
   "discuss.samsaffron.com-post-3460",
   "discuss.samsaffron.com-post-3430",
-  "discuss.samsaffron.com-post-3401",
-  "discuss.samsaffron.com-post-3335"
+  "discuss.samsaffron.com-post-3401"
  ],
  "Schakko": [
   "https://www.schakko.de/?p=3704",
@@ -14772,6 +14772,7 @@
   "https://shopify.engineering/activemerchant-version-1-9-released"
  ],
  "SitePoint": [
+  "https://www.sitepoint.com/best-hr-software-companies/",
   "https://www.sitepoint.com/gemini-4-neon-pricing-limits-when-to-choose/",
   "https://www.sitepoint.com/google-antigravity-agent-first-development-explained/",
   "https://www.sitepoint.com/migrate-gemini-cli-to-antigravity-cli/",
@@ -14870,8 +14871,7 @@
   "https://www.sitepoint.com/consumer-ai-companions-context-memory-voice-latency/",
   "https://www.sitepoint.com/is-kling-4-0-the-right-ai-video-generator-for-your-project/",
   "https://www.sitepoint.com/hostinger-vps-ai-managed-vps-review/",
-  "https://www.sitepoint.com/how-to-test-wcag-2-2-in-ci-what-axe-core-misses/",
-  "https://www.sitepoint.com/building-email-integrations-apis-webhooks-automation-and-deliverability/"
+  "https://www.sitepoint.com/how-to-test-wcag-2-2-in-ci-what-axe-core-misses/"
  ],
  "Skyscanner": [
   "https://medium.com/p/655167a49d2f",
@@ -15722,6 +15722,7 @@
   "https://www.thecodedself.com/A-Caution-On-Superfluous-Code/"
  ],
  "The Daily WTF": [
+  "https://thedailywtf.com/articles/less-than-plus",
   "https://thedailywtf.com/articles/clarity-in-design",
   "https://thedailywtf.com/articles/a-true-ui-library",
   "https://thedailywtf.com/articles/rm-rf-employment",
@@ -15735,8 +15736,7 @@
   "https://thedailywtf.com/articles/java-dot-cpp",
   "https://thedailywtf.com/articles/what-the-font",
   "https://thedailywtf.com/articles/switched-on-readability",
-  "https://thedailywtf.com/articles/mental-health",
-  "https://thedailywtf.com/articles/classic-wtf-the-quine-programmer"
+  "https://thedailywtf.com/articles/mental-health"
  ],
  "Thomas Young": [
   "https://upcoder.com/23/the-oldest-digital-signature",
@@ -15853,6 +15853,7 @@
   "https://medium.com/p/757e0e6d32e4"
  ],
  "Trivago": [
+  "https://tech.trivago.com/post/2026-12-16-building-one-trivago-how-we-unified-ios-and-android-with-kmp/",
   "https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/",
   "https://tech.trivago.com/post/2026-05-12-turning-build-time-into-flow-time/",
   "https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/",
@@ -16055,6 +16056,9 @@
   "https://engineering.tumblr.com/post/733445594295762944"
  ],
  "Twilio": [
+  "https://www.twilio.com/en-us/blog/developers/tutorials/integrations/build-proactive-ai-voice-agent-openclaw-twilio-conversation-relay-amd-csharp",
+  "https://www.twilio.com/en-us/blog/developers/best-practices/verify-comprehensive-engine-experience-fraud",
+  "https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-configuration-api",
   "https://www.twilio.com/en-us/blog/events/Beyond-the-Unknown-Number",
   "https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-language-model-inside-512mb-twilio-function",
   "https://www.twilio.com/en-us/blog/developers/tutorials/product/build-rcs-business-messaging-campaign-twilio-python",
@@ -16081,10 +16085,7 @@
   "https://www.twilio.com/en-us/blog/mms-messages-not-sending",
   "https://www.twilio.com/en-us/blog/insights/sms-marketing-for-beginners",
   "https://www.twilio.com/en-us/blog/developers/tutorials/product/conversation-relay-graceful-ai-to-human-handoff",
-  "https://www.twilio.com/en-us/blog/insights/best-practices/update-to-fcc-tcpa-consent-revocation-rules",
-  "https://www.twilio.com/en-us/blog/insights/best-practices/improving-your-chances-of-a2p10dlc-registration-approval",
-  "https://www.twilio.com/en-us/blog/developers/tutorials/build-gemini-live-voice-agent-twilio-connect-python",
-  "https://www.twilio.com/en-us/blog/developers/new-shape-twilio-docs"
+  "https://www.twilio.com/en-us/blog/insights/best-practices/update-to-fcc-tcpa-consent-revocation-rules"
  ],
  "Una Kravets": [
   "https://una.im/modern-css-theming/",
