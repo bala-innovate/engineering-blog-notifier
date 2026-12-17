@@ -1660,6 +1660,7 @@
   "https://medium.com/p/bf3aa4a715e5"
  ],
  "Databricks": [
+  "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
   "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
   "https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology",
   "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
@@ -1668,8 +1669,7 @@
   "https://www.databricks.com/blog/ask-dont-wait-four-ways-organizations-are-putting-databricks-genie-work",
   "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl",
   "https://www.databricks.com/blog/guide-real-time-data-processing-tools-2027",
-  "https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert",
-  "https://www.databricks.com/blog/breaking-telco-ai-glass-ceilings-how-att-built-open-telco-25-databricks"
+  "https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert"
  ],
  "Dave Cheney": [
   "https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting",
@@ -13123,6 +13123,7 @@
   "https://www.kodeco.com/ios/paths/object-oriented-programming"
  ],
  "Raymond Chen": [
+  "https://devblogs.microsoft.com/oldnewthing/?p=112952",
   "https://devblogs.microsoft.com/oldnewthing/?p=112949",
   "https://devblogs.microsoft.com/oldnewthing/?p=112945",
   "https://devblogs.microsoft.com/oldnewthing/?p=112942",
@@ -13131,8 +13132,7 @@
   "https://devblogs.microsoft.com/oldnewthing/?p=112931",
   "https://devblogs.microsoft.com/oldnewthing/?p=112926",
   "https://devblogs.microsoft.com/oldnewthing/?p=112918",
-  "https://devblogs.microsoft.com/oldnewthing/?p=112913",
-  "https://devblogs.microsoft.com/oldnewthing/?p=112909"
+  "https://devblogs.microsoft.com/oldnewthing/?p=112913"
  ],
  "Raymond Hettinger": [
   "http://rhettinger.wordpress.com/?p=134",
@@ -13152,20 +13152,20 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
+  "https://realpython.com/directory-tree-generator-python/",
+  "https://realpython.com/python-contact-book/",
+  "https://realpython.com/python-redis/",
+  "https://realpython.com/python-class-constructor/",
+  "https://realpython.com/bulk-file-rename-tool-python/",
+  "https://realpython.com/convert-python-string-to-int/",
+  "https://realpython.com/generate-images-openai/",
+  "https://realpython.com/python-metaclasses/",
   "https://realpython.com/prompt-injection-python/",
+  "https://realpython.com/python-counter/",
   "https://realpython.com/quizzes/prompt-injection-python/",
   "https://realpython.com/quizzes/python-coding-interviews-tips-best-practices/",
   "https://realpython.com/quizzes/generate-images-openai/",
   "https://realpython.com/quizzes/python-developer-career-javascript/",
-  "https://realpython.com/python-nltk-sentiment-analysis/",
-  "https://realpython.com/python-developer-career-javascript/",
-  "https://realpython.com/c-for-python-programmers/",
-  "https://realpython.com/knn-python/",
-  "https://realpython.com/python-command-line-arguments/",
-  "https://realpython.com/qt-designer-python/",
-  "https://realpython.com/ai-benchmark-deepseek-v4-1-flash-1214/",
-  "https://realpython.com/build-a-content-aggregator-python/",
-  "https://realpython.com/python-ordereddict/",
   "https://realpython.com/courses/understanding-python-namespace-packages/",
   "https://realpython.com/quizzes/how-to-implement-python-stack/",
   "https://realpython.com/quizzes/build-llm-rag-chatbot-with-langchain/",
