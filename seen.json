@@ -749,6 +749,7 @@
   "https://artsy.github.io/blog/2022/04/13/stepping-out-of-the-knowledge-zone/"
  ],
  "Atomic Object": [
+  "https://spin.atomicobject.com/?p=3676583",
   "https://spin.atomicobject.com/?p=3676605",
   "https://spin.atomicobject.com/?p=3676396",
   "https://spin.atomicobject.com/?p=3676501",
@@ -757,8 +758,7 @@
   "https://spin.atomicobject.com/?p=3676466",
   "https://spin.atomicobject.com/?p=3676454",
   "https://spin.atomicobject.com/?p=3676401",
-  "https://spin.atomicobject.com/?p=3674858",
-  "https://spin.atomicobject.com/?p=3676358"
+  "https://spin.atomicobject.com/?p=3674858"
  ],
  "Auth0": [
   "https://auth0.com/blog/enterprise-connections-support-par-jwe-tokens-early-access/",
@@ -1424,6 +1424,8 @@
   "01M7X91JJQ5CWGQ65DZBAHW4Q9"
  ],
  "Codrops": [
+  "https://tympanus.net/codrops/?p=127285",
+  "https://tympanus.net/codrops/?p=131217",
   "https://tympanus.net/codrops/?p=128499",
   "https://tympanus.net/codrops/?p=127033",
   "https://tympanus.net/codrops/?p=127337",
@@ -1431,9 +1433,7 @@
   "https://tympanus.net/codrops/?p=128788",
   "https://tympanus.net/codrops/?p=127785",
   "https://tympanus.net/codrops/?p=129482",
-  "https://tympanus.net/codrops/?p=126758",
-  "https://tympanus.net/codrops/?p=126105",
-  "https://tympanus.net/codrops/?p=127671"
+  "https://tympanus.net/codrops/?p=126758"
  ],
  "Confluent": [
   "https://www.confluent.io/blog/streamhouse-built-for-real-time-engineered-for-trust/",
@@ -1660,6 +1660,7 @@
   "https://medium.com/p/bf3aa4a715e5"
  ],
  "Databricks": [
+  "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
   "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
   "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
   "https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology",
@@ -1668,8 +1669,7 @@
   "https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow",
   "https://www.databricks.com/blog/ask-dont-wait-four-ways-organizations-are-putting-databricks-genie-work",
   "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl",
-  "https://www.databricks.com/blog/guide-real-time-data-processing-tools-2027",
-  "https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert"
+  "https://www.databricks.com/blog/guide-real-time-data-processing-tools-2027"
  ],
  "Dave Cheney": [
   "https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting",
@@ -1905,6 +1905,7 @@
   "https://discord.com/blog/discord-patch-notes-june-3-2025"
  ],
  "Docker": [
+  "https://www.docker.com/?p=96838",
   "https://www.docker.com/?p=96703",
   "https://www.docker.com/?p=96590",
   "https://www.docker.com/?p=96627",
@@ -1913,8 +1914,7 @@
   "https://www.docker.com/?p=96403",
   "https://www.docker.com/?p=96314",
   "https://www.docker.com/?p=96224",
-  "https://www.docker.com/?p=96241",
-  "https://www.docker.com/?p=96139"
+  "https://www.docker.com/?p=96241"
  ],
  "Domenico Luciani": [
   "https://domenicoluciani.com/2025/11/29/getting-started-with-open-telemetry.html",
@@ -8921,11 +8921,11 @@
   "http://lambda-the-ultimate.org/ltu-blockchain-plt-thinktank"
  ],
  "Laravel": [
+  "https://laravel-news.com/laravel-ai-interrupted-streams",
+  "https://laravel-news.com/laravel-assert-batched-jobs",
   "https://laravel-news.com/laravel-rust-go-0-4-0",
   "https://laravel-news.com/pelican-panel-1-0",
-  "https://laravel-news.com/laravel-13-47-0",
-  "https://laravel-news.com/state-of-php-2026",
-  "https://laravel-news.com/laravel-rust-watchlist-sqlite"
+  "https://laravel-news.com/laravel-13-47-0"
  ],
  "Larry Land": [
   "https://lg.io/2016/10/12/cloudy-gamer-playing-overwatch-on-azures-new-monster-gpu-instances.html",
@@ -9821,6 +9821,7 @@
   "tag:blogger.com,1999:blog-3888382143307542639.post-649405965458119143"
  ],
  "Martin Fowler": [
+  "tag:martinfowler.com,2026-12-17:Owning-the-story-and-outsourcing-visuals-to-AI",
   "https://martinfowler.com/fragments/2026-12-15.html",
   "https://martinfowler.com/fragments/2026-12-05.html",
   "https://martinfowler.com/fragments/2026-11-20.html",
@@ -9849,8 +9850,7 @@
   "https://martinfowler.com/fragments/2026-09-16.html",
   "tag:martinfowler.com,2026-09-15:Nail-the-Narrative",
   "tag:martinfowler.com,2026-09-09:Social-Media-Engagement--summer-2026",
-  "tag:martinfowler.com,2026-09-08:Do-you-even-need-a-presentation-",
-  "https://martinfowler.com/bliki/ParacelsusMaxim.html"
+  "tag:martinfowler.com,2026-09-08:Do-you-even-need-a-presentation-"
  ],
  "Mary Rose Cook": [
   "https://maryrosecook.com/blog/post/using-encapsulated-development-to-code-on-my-phone",
@@ -11089,8 +11089,8 @@
   "https://novoda.com/?p=10009"
  ],
  "Nvidia": [
-  "https://blogs.nvidia.com/?p=100562",
   "https://blogs.nvidia.com/?p=98677",
+  "https://blogs.nvidia.com/?p=100562",
   "https://blogs.nvidia.com/?p=100538",
   "https://blogs.nvidia.com/?p=100509",
   "https://blogs.nvidia.com/?p=100514",
@@ -13152,28 +13152,28 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
-  "https://realpython.com/directory-tree-generator-python/",
-  "https://realpython.com/python-contact-book/",
-  "https://realpython.com/python-redis/",
-  "https://realpython.com/python-class-constructor/",
-  "https://realpython.com/bulk-file-rename-tool-python/",
-  "https://realpython.com/convert-python-string-to-int/",
-  "https://realpython.com/generate-images-openai/",
-  "https://realpython.com/python-metaclasses/",
-  "https://realpython.com/prompt-injection-python/",
-  "https://realpython.com/python-counter/",
-  "https://realpython.com/quizzes/prompt-injection-python/",
+  "https://realpython.com/python-complex-numbers/",
+  "https://realpython.com/add-python-to-path/",
+  "https://realpython.com/embedded-python/",
+  "https://realpython.com/prevent-python-sql-injection/",
+  "https://realpython.com/tic-tac-toe-python/",
+  "https://realpython.com/flask-blueprint/",
+  "https://realpython.com/python-django-blog/",
+  "https://realpython.com/visualizing-python-plt-scatter/",
+  "https://realpython.com/git-worktree-ai-agents/",
+  "https://realpython.com/pandas-python-explore-dataset/",
+  "https://realpython.com/quizzes/add-python-to-path/",
+  "https://realpython.com/quizzes/structuring-python-application/",
+  "https://realpython.com/quizzes/git-worktree-ai-agents/",
+  "https://realpython.com/quizzes/python-developer-career-javascript/",
   "https://realpython.com/quizzes/python-coding-interviews-tips-best-practices/",
   "https://realpython.com/quizzes/generate-images-openai/",
-  "https://realpython.com/quizzes/python-developer-career-javascript/",
+  "https://realpython.com/quizzes/prompt-injection-python/",
   "https://realpython.com/courses/understanding-python-namespace-packages/",
   "https://realpython.com/quizzes/how-to-implement-python-stack/",
   "https://realpython.com/quizzes/build-llm-rag-chatbot-with-langchain/",
   "https://realpython.com/quizzes/flask-connexion-rest-api/",
-  "https://realpython.com/quizzes/aws-chalice-serverless-python/",
   "https://realpython.com/podcasts/rpp/322/",
-  "https://realpython.com/quizzes/pycharm-guide/",
-  "https://realpython.com/quizzes/linear-regression-in-python/",
   "https://realpython.com/courses/using-python-for-data-analysis/",
   "https://realpython.com/podcasts/rpp/321/",
   "https://realpython.com/courses/plotting-declarative-charts-with-altair/",
@@ -13543,6 +13543,7 @@
   "tag:ruslanspivak.com,2015-03-09:/lsbaws-part1/"
  ],
  "Rust": [
+  "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
   "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
   "https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/",
   "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/",
@@ -13551,8 +13552,7 @@
   "https://blog.rust-lang.org/2026/10/26/how-to-fund-rust-contributors/",
   "https://blog.rust-lang.org/2026/10/20/Rustup-1.29.2/",
   "https://blog.rust-lang.org/2026/10/15/Rust-1.99.1/",
-  "https://blog.rust-lang.org/2026/10/02/demoting-i686-windows-targets-to-std-only/",
-  "https://blog.rust-lang.org/2026/10/01/Rust-1.99.0/"
+  "https://blog.rust-lang.org/2026/10/02/demoting-i686-windows-targets-to-std-only/"
  ],
  "Sam Saffron": [
   "discuss.samsaffron.com-post-16763",
@@ -15545,6 +15545,7 @@
   "https://stripe.com/blog/analyze-your-stripe-data-directly-with-your-agent"
  ],
  "SurveyMonkey": [
+  "https://www.surveymonkey.com/curiosity/ask-the-market-employee-wellness-benefits/",
   "https://www.surveymonkey.com/curiosity/whats-new-gemini-ukg-launchpad/",
   "https://www.surveymonkey.com/curiosity/how-to-get-more-honest-employee-feedback/",
   "https://www.surveymonkey.com/curiosity/ask-the-market-gamers-and-ai/",
@@ -15553,8 +15554,7 @@
   "https://www.surveymonkey.com/curiosity/trends-forecast-5-business-shifts/",
   "https://www.surveymonkey.com/curiosity/ask-the-market-holiday-shopping-pricing/",
   "https://www.surveymonkey.com/curiosity/hris-integrations/",
-  "https://www.surveymonkey.com/curiosity/surveymonkey-research-ai-sentiment-study/",
-  "https://www.surveymonkey.com/curiosity/surveymonkey-research-customer-feedback-ca/"
+  "https://www.surveymonkey.com/curiosity/surveymonkey-research-ai-sentiment-study/"
  ],
  "Swizec Teller": [
   "https://swizec.com/blog/interview-about-ai-agents-code-review-and-owning-what-you-ship",
@@ -15746,8 +15746,11 @@
   "https://upcoder.com/19/automatic-object-linkage-with-include-graphs"
  ],
  "Thoughtbot": [
+  "https://thoughtbot.com/blog/giant-robots-podcast-ep-636-taking-the-ai-red-pill-with-josh-hart",
   "https://thoughtbot.com/blog/5-ai-predictions-for-2027-from-1-100-conversations-with-buyers",
-  "https://thoughtbot.com/blog/are-ai-agents-changing-the-economics-of-software-abstraction"
+  "https://thoughtbot.com/blog/the-bike-shed-ep-512-code-review",
+  "https://thoughtbot.com/blog/are-ai-agents-changing-the-economics-of-software-abstraction",
+  "https://thoughtbot.com/blog/giant-robots-podcast-ep-635-never-really-liked-waiting-with-dan-manges"
  ],
  "Thumbtack": [
   "https://medium.com/p/7a381b47c640",
