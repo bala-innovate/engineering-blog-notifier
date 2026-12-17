@@ -73,6 +73,7 @@
   "https://0xadada.pub/2003/01/01/hikikomori-otaku-japans-latest-outcasts/"
  ],
  "8th Light": [
+  "https://8thlight.com/insights/first-ai-product",
   "https://8thlight.com/insights/how-i-shipped-39-prs-to-prod-as-a-non-dev-2",
   "https://8thlight.com/insights/choosing-ai-development-partner-edtech",
   "https://8thlight.com/insights/5-lessons-for-getting-agentic-ai-into-production",
@@ -96,8 +97,7 @@
   "https://8thlight.com/insights/celebrating-our-beacons-hugh-and-pierce",
   "https://8thlight.com/insights/ai-assisted-coding-is-not-doing-my-dishes-and-laundry",
   "https://8thlight.com/insights/embracing-ai-software-development",
-  "https://8thlight.com/insights/how-to-make-your-customers-happy-and-your-engineers-even-happier",
-  "https://8thlight.com/insights/human-centered-design-clarity"
+  "https://8thlight.com/insights/how-to-make-your-customers-happy-and-your-engineers-even-happier"
  ],
  "AWS": [
   "d4661d793c1d115fbbeb9499b153ebad869686cc",
@@ -560,6 +560,7 @@
   "https://www.andrewcbancroft.com/portfolio/"
  ],
  "Android": [
+  "tag:developer.android.com,2026-12-17:/blog/posts/time-based-garbage-collection-triggering",
   "tag:developer.android.com,2026-12-16:/blog/posts/notes-from-google-play-2026",
   "tag:developer.android.com,2026-12-15:/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
   "tag:developer.android.com,2026-12-15:/blog/posts/jetpack-compose-performance-skill-ai-agent",
@@ -578,8 +579,7 @@
   "tag:developer.android.com,2026-11-18:/blog/posts/jetpack-compose-november-2026-release",
   "tag:developer.android.com,2026-11-17:/blog/posts/ship-smarter-keep-rules-unblock-dex-optimization",
   "tag:developer.android.com,2026-11-16:/blog/posts/beyond-the-app-google-play-buyer-reach",
-  "tag:developer.android.com,2026-11-11:/blog/posts/smileid-camerax-android-identity-verification",
-  "tag:developer.android.com,2026-11-10:/blog/posts/open-source-google-sign-in-unity"
+  "tag:developer.android.com,2026-11-11:/blog/posts/smileid-camerax-android-identity-verification"
  ],
  "Antirez": [
   "http://antirez.com/news/172",
@@ -1660,16 +1660,16 @@
   "https://medium.com/p/bf3aa4a715e5"
  ],
  "Databricks": [
+  "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
+  "https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one",
+  "https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks",
+  "https://www.databricks.com/blog/ai-investment-research-built-your-own-data",
+  "https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate",
   "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
   "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
   "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
   "https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology",
-  "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
-  "https://www.databricks.com/blog/how-eos-built-ai-agent-field-service",
-  "https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow",
-  "https://www.databricks.com/blog/ask-dont-wait-four-ways-organizations-are-putting-databricks-genie-work",
-  "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl",
-  "https://www.databricks.com/blog/guide-real-time-data-processing-tools-2027"
+  "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine"
  ],
  "Dave Cheney": [
   "https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting",
@@ -1803,6 +1803,7 @@
   "https://www.dereuromark.de/?p=3333"
  ],
  "Discord": [
+  "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
   "https://discord.com/blog/discord-patch-notes-december-14-2026",
   "https://discord.com/blog/checkpoint-2026-discover-your-stats-cook-up-a-unique-character",
   "https://discord.com/blog/black-friday-2026",
@@ -1901,10 +1902,10 @@
   "https://discord.com/blog/how-to-set-up-your-servers-roles-for-members-mods-admins",
   "https://discord.com/blog/get-more-from-your-boosts-with-new-server-perks",
   "https://discord.com/blog/gift-nitro-and-earn-a-flavorful-splash-for-your-avatar",
-  "https://discord.com/blog/discord-social-sdk-updates-integrations",
-  "https://discord.com/blog/discord-patch-notes-june-3-2025"
+  "https://discord.com/blog/discord-social-sdk-updates-integrations"
  ],
  "Docker": [
+  "https://www.docker.com/?p=96848",
   "https://www.docker.com/?p=96838",
   "https://www.docker.com/?p=96703",
   "https://www.docker.com/?p=96590",
@@ -1913,8 +1914,7 @@
   "https://www.docker.com/?p=96491",
   "https://www.docker.com/?p=96403",
   "https://www.docker.com/?p=96314",
-  "https://www.docker.com/?p=96224",
-  "https://www.docker.com/?p=96241"
+  "https://www.docker.com/?p=96224"
  ],
  "Domenico Luciani": [
   "https://domenicoluciani.com/2025/11/29/getting-started-with-open-telemetry.html",
@@ -1995,6 +1995,7 @@
   "https://drewdevault.com/blog/No-Billionares-at-FOSDEM-please/"
  ],
  "Dropbox": [
+  "https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark",
   "https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi",
   "https://dropbox.tech/machine-learning/how-two-engineer-side-projects-became-the-agent-taking-action-inside-dropbox",
   "https://dropbox.tech/machine-learning/how-aiassisted-development-helped-us-build-the-new-dropbox-experience",
@@ -2003,8 +2004,7 @@
   "https://dropbox.tech/developers/new-dropbox-api-documentation",
   "https://dropbox.tech/security/how-our-inhouse-auditor-tests-cookie-behavior-across-hundreds-of-web-surfaces",
   "https://dropbox.tech/infrastructure/improving-infrastructure-efficiency-for-growing-demand-in-the-age-of-ai",
-  "https://dropbox.tech/infrastructure/how-our-universal-content-processing-platform-riviera-evolved-for-ai-and-beyond",
-  "https://dropbox.tech/machine-learning/how-we-turned-ai-evaluations-into-better-responses-in-dash-chat"
+  "https://dropbox.tech/infrastructure/how-our-universal-content-processing-platform-riviera-evolved-for-ai-and-beyond"
  ],
  "Ebay": [
   "https://www.ebayinc.com/stories/news/ebay-and-bread-financial-unveil-new-ebay-world-elite-mastercard-credit-card-designed-to-bring-more-rewards-to-enthusiasts/",
@@ -2265,6 +2265,7 @@
   "https://medium.com/p/22ecfb342fb0"
  ],
  "Filippo Valsorda": [
+  "177bb507-e5a4-47bb-b8e0-5f7d3746d810",
   "057f3746-7cd2-4c1a-9506-a9e7be43cf33",
   "bae3afac-15d1-47eb-ac6c-8551068b168b",
   "c4205310-974e-4ee3-8631-69262f76174d",
@@ -2273,8 +2274,7 @@
   "04ee47ca-b3fa-404c-8341-59ac01e74387",
   "0f203933-57c1-4b1b-a314-945d565dfe57",
   "ef208827-6e2d-4fee-b876-bbbdc92c71d1",
-  "78167567-16ac-421c-87ea-c8632d59cb62",
-  "821d2995-cb55-4b5e-a984-1d04f17180d7"
+  "78167567-16ac-421c-87ea-c8632d59cb62"
  ],
  "Findmypast": [
   "https://tech.findmypast.com/technology-behind-names/",
@@ -11622,6 +11622,7 @@
   "https://os.phil-opp.com/multiboot-kernel/"
  ],
  "Pinterest": [
+  "https://medium.com/p/c83d8142d2fd",
   "https://medium.com/p/fa90771b8dd4",
   "https://medium.com/p/1d588b772f1e",
   "https://medium.com/p/d2d35f4390ae",
@@ -11630,8 +11631,7 @@
   "https://medium.com/p/103bec2abc83",
   "https://medium.com/p/4a96cd12cc11",
   "https://medium.com/p/b7e9be9d29f8",
-  "https://medium.com/p/8fcb387d899c",
-  "https://medium.com/p/9652b9417626"
+  "https://medium.com/p/8fcb387d899c"
  ],
  "Piotr Pasich": [
   "http://piotrpasich.com/?p=2884",
