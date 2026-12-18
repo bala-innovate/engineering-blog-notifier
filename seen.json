@@ -560,6 +560,7 @@
   "https://www.andrewcbancroft.com/portfolio/"
  ],
  "Android": [
+  "tag:developer.android.com,2026-12-17:/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026",
   "tag:developer.android.com,2026-12-17:/blog/posts/time-based-garbage-collection-triggering",
   "tag:developer.android.com,2026-12-16:/blog/posts/notes-from-google-play-2026",
   "tag:developer.android.com,2026-12-15:/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
@@ -578,8 +579,7 @@
   "tag:developer.android.com,2026-11-18:/blog/posts/elevating-game-quality-foldables-large-screens-google-play",
   "tag:developer.android.com,2026-11-18:/blog/posts/jetpack-compose-november-2026-release",
   "tag:developer.android.com,2026-11-17:/blog/posts/ship-smarter-keep-rules-unblock-dex-optimization",
-  "tag:developer.android.com,2026-11-16:/blog/posts/beyond-the-app-google-play-buyer-reach",
-  "tag:developer.android.com,2026-11-11:/blog/posts/smileid-camerax-android-identity-verification"
+  "tag:developer.android.com,2026-11-16:/blog/posts/beyond-the-app-google-play-buyer-reach"
  ],
  "Antirez": [
   "http://antirez.com/news/172",
@@ -1660,6 +1660,7 @@
   "https://medium.com/p/bf3aa4a715e5"
  ],
  "Databricks": [
+  "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
   "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
   "https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one",
   "https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks",
@@ -1668,8 +1669,7 @@
   "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
   "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
   "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
-  "https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology",
-  "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine"
+  "https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology"
  ],
  "Dave Cheney": [
   "https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting",
@@ -2450,6 +2450,7 @@
   "https://tech.gc.com/demystifying-ios-layout"
  ],
  "GitHub": [
+  "https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
   "https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective",
   "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
   "https://github.blog/update-on-the-may-2026-github-security-incident",
@@ -2458,10 +2459,10 @@
   "https://github.blog/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
   "https://github.blog/secure-your-repository-in-two-minutes-gh-secure",
   "https://github.blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-  "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
-  "https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review"
+  "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code"
  ],
  "GitHub Old": [
+  "https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
   "https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective",
   "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
   "https://github.blog/update-on-the-may-2026-github-security-incident",
@@ -2470,8 +2471,7 @@
   "https://github.blog/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
   "https://github.blog/secure-your-repository-in-two-minutes-gh-secure",
   "https://github.blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-  "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
-  "https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review"
+  "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code"
  ],
  "Gleb Bahmutov": [
   "https://glebbahmutov.com/blog/use-merged-pull-requests/",
@@ -6593,6 +6593,7 @@
   "https://jaketrent.com/post/deploy-astro-site-gitlab-pages",
   "https://jaketrent.com/post/find-kill-locks-postgres",
   "https://jaketrent.com/post/synergy-ubuntu",
+  "https://jaketrent.com/post/multiple-git-push-urls-origin",
   "https://jaketrent.com/post/serve-json-from-sinatra",
   "https://jaketrent.com/post/prevent-children-filling-css-grid-cell",
   "https://jaketrent.com/post/determine-health-of-culture",
@@ -15533,6 +15534,7 @@
   "https://medium.com/p/9e47a6c8743b"
  ],
  "Stripe": [
+  "https://stripe.com/blog/atlas-10-year-census",
   "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027",
   "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse",
   "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
@@ -15541,8 +15543,7 @@
   "https://stripe.com/blog/pqc",
   "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
   "https://stripe.com/blog/custom-software-specialized-workflows-and-other-new-growth-paths-from-saas-platform-summit",
-  "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
-  "https://stripe.com/blog/analyze-your-stripe-data-directly-with-your-agent"
+  "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds"
  ],
  "SurveyMonkey": [
   "https://www.surveymonkey.com/curiosity/ask-the-market-employee-wellness-benefits/",
@@ -15749,8 +15750,7 @@
   "https://thoughtbot.com/blog/giant-robots-podcast-ep-636-taking-the-ai-red-pill-with-josh-hart",
   "https://thoughtbot.com/blog/5-ai-predictions-for-2027-from-1-100-conversations-with-buyers",
   "https://thoughtbot.com/blog/the-bike-shed-ep-512-code-review",
-  "https://thoughtbot.com/blog/are-ai-agents-changing-the-economics-of-software-abstraction",
-  "https://thoughtbot.com/blog/giant-robots-podcast-ep-635-never-really-liked-waiting-with-dan-manges"
+  "https://thoughtbot.com/blog/are-ai-agents-changing-the-economics-of-software-abstraction"
  ],
  "Thumbtack": [
   "https://medium.com/p/7a381b47c640",
