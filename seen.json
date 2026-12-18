@@ -749,6 +749,7 @@
   "https://artsy.github.io/blog/2022/04/13/stepping-out-of-the-knowledge-zone/"
  ],
  "Atomic Object": [
+  "https://spin.atomicobject.com/?p=3676620",
   "https://spin.atomicobject.com/?p=3676583",
   "https://spin.atomicobject.com/?p=3676605",
   "https://spin.atomicobject.com/?p=3676396",
@@ -757,10 +758,11 @@
   "https://spin.atomicobject.com/?p=3676461",
   "https://spin.atomicobject.com/?p=3676466",
   "https://spin.atomicobject.com/?p=3676454",
-  "https://spin.atomicobject.com/?p=3676401",
-  "https://spin.atomicobject.com/?p=3674858"
+  "https://spin.atomicobject.com/?p=3676401"
  ],
  "Auth0": [
+  "https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/",
+  "https://auth0.com/blog/add-human-approval-ai-agents-ciba/",
   "https://auth0.com/blog/enterprise-connections-support-par-jwe-tokens-early-access/",
   "https://auth0.com/blog/device-authorization-grant-vs-ciba-who-moves-the-session/",
   "https://auth0.com/blog/auth0-relationship-sync-early-access/",
@@ -768,9 +770,7 @@
   "https://auth0.com/blog/become-enterprise-ready-without-rebuilding-your-identity-stack/",
   "https://auth0.com/blog/selecting-right-auth0-plan-for-production-security/",
   "https://auth0.com/blog/new-add-ons-self-service-enterprise/",
-  "https://auth0.com/blog/registering-mcp-clients-with-cimd-in-auth0/",
-  "https://auth0.com/blog/auth0-security-agent-early-access/",
-  "https://auth0.com/blog/auth-for-personal-agents-beta-release/"
+  "https://auth0.com/blog/registering-mcp-clients-with-cimd-in-auth0/"
  ],
  "Avenue Code": [
   "https://blog.avenuecode.com/using-generative-ai-to-streamline-internal-it-support-a-comprehensive-demonstration",
@@ -1402,6 +1402,7 @@
   "https://engineering.clever.com/?p=154"
  ],
  "Cloudflare": [
+  "01MA505FZ1S49TWEDH20JJ4TQK",
   "01M9XX5NJ8NNKGBV1F4T5F9V3H",
   "01M9Y4A7T21ECY8XCR6D5JX4TQ",
   "01M9XTXXDZWVABSFD09CHG3BWB",
@@ -1420,10 +1421,10 @@
   "01M8T07HRDAQ8TNX7HV9JM3BBB",
   "01M8QHTG2X8919VMG9FHJMCABJ",
   "01M87EHEACB4SNPV680X1CZPQ1",
-  "01M7XNSFEMYQNMHGRYWVF2TQ82",
-  "01M7X91JJQ5CWGQ65DZBAHW4Q9"
+  "01M7XNSFEMYQNMHGRYWVF2TQ82"
  ],
  "Codrops": [
+  "https://tympanus.net/codrops/?p=130588",
   "https://tympanus.net/codrops/?p=127285",
   "https://tympanus.net/codrops/?p=131217",
   "https://tympanus.net/codrops/?p=128499",
@@ -1432,8 +1433,7 @@
   "https://tympanus.net/codrops/?p=130366",
   "https://tympanus.net/codrops/?p=128788",
   "https://tympanus.net/codrops/?p=127785",
-  "https://tympanus.net/codrops/?p=129482",
-  "https://tympanus.net/codrops/?p=126758"
+  "https://tympanus.net/codrops/?p=129482"
  ],
  "Confluent": [
   "https://www.confluent.io/blog/streamhouse-built-for-real-time-engineered-for-trust/",
@@ -1660,16 +1660,16 @@
   "https://medium.com/p/bf3aa4a715e5"
  ],
  "Databricks": [
+  "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
   "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
+  "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
   "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
   "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
   "https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one",
   "https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks",
   "https://www.databricks.com/blog/ai-investment-research-built-your-own-data",
   "https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate",
-  "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
-  "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
-  "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai"
+  "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent"
  ],
  "Dave Cheney": [
   "https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting",
@@ -1905,6 +1905,7 @@
   "https://discord.com/blog/discord-social-sdk-updates-integrations"
  ],
  "Docker": [
+  "https://www.docker.com/?p=96883",
   "https://www.docker.com/?p=96848",
   "https://www.docker.com/?p=96838",
   "https://www.docker.com/?p=96703",
@@ -1913,8 +1914,7 @@
   "https://www.docker.com/?p=96595",
   "https://www.docker.com/?p=96491",
   "https://www.docker.com/?p=96403",
-  "https://www.docker.com/?p=96314",
-  "https://www.docker.com/?p=96224"
+  "https://www.docker.com/?p=96314"
  ],
  "Domenico Luciani": [
   "https://domenicoluciani.com/2025/11/29/getting-started-with-open-telemetry.html",
@@ -2450,6 +2450,7 @@
   "https://tech.gc.com/demystifying-ios-layout"
  ],
  "GitHub": [
+  "https://github.blog/adding-custom-codeql-queries-to-code-scanning",
   "https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
   "https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective",
   "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
@@ -2458,10 +2459,10 @@
   "https://github.blog/podcast-from-algoraves-to-quantum-computing",
   "https://github.blog/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
   "https://github.blog/secure-your-repository-in-two-minutes-gh-secure",
-  "https://github.blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-  "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code"
+  "https://github.blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost"
  ],
  "GitHub Old": [
+  "https://github.blog/adding-custom-codeql-queries-to-code-scanning",
   "https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
   "https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective",
   "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
@@ -2470,8 +2471,7 @@
   "https://github.blog/podcast-from-algoraves-to-quantum-computing",
   "https://github.blog/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
   "https://github.blog/secure-your-repository-in-two-minutes-gh-secure",
-  "https://github.blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-  "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code"
+  "https://github.blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost"
  ],
  "Gleb Bahmutov": [
   "https://glebbahmutov.com/blog/use-merged-pull-requests/",
@@ -8877,6 +8877,7 @@
   "5664c2f3e4b0957c43aa14f4:5666531469a91a17ec801e9c:65dd6d88e6dab419429591a2"
  ],
  "Kotlin": [
+  "https://blog.jetbrains.com/?post_type=kotlin&p=766679",
   "https://blog.jetbrains.com/?post_type=kotlin&p=767732",
   "https://blog.jetbrains.com/?post_type=kotlin&p=767234",
   "https://blog.jetbrains.com/?post_type=kotlin&p=767094",
@@ -8887,8 +8888,7 @@
   "https://blog.jetbrains.com/?post_type=kotlin&p=763980",
   "https://blog.jetbrains.com/?post_type=kotlin&p=763942",
   "https://blog.jetbrains.com/?post_type=kotlin&p=763024",
-  "https://blog.jetbrains.com/?post_type=kotlin&p=760787",
-  "https://blog.jetbrains.com/?post_type=kotlin&p=763422"
+  "https://blog.jetbrains.com/?post_type=kotlin&p=760787"
  ],
  "Kyle Kingsbury": [
   "https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys",
@@ -8922,11 +8922,11 @@
   "http://lambda-the-ultimate.org/ltu-blockchain-plt-thinktank"
  ],
  "Laravel": [
+  "https://laravel-news.com/laravel-fail-queued-notifications",
   "https://laravel-news.com/laravel-ai-interrupted-streams",
   "https://laravel-news.com/laravel-assert-batched-jobs",
   "https://laravel-news.com/laravel-rust-go-0-4-0",
-  "https://laravel-news.com/pelican-panel-1-0",
-  "https://laravel-news.com/laravel-13-47-0"
+  "https://laravel-news.com/pelican-panel-1-0"
  ],
  "Larry Land": [
   "https://lg.io/2016/10/12/cloudy-gamer-playing-overwatch-on-azures-new-monster-gpu-instances.html",
@@ -9373,6 +9373,7 @@
   "https://medium.com/p/2ab50856d0c8"
  ],
  "MapTiler": [
+  "https://www.maptiler.com/news/2026/12/map-the-mountains-in-more-detail",
   "https://www.maptiler.com/news/2026/12/maptiler-routing-now-available",
   "https://www.maptiler.com/news/2026/12/mapsnippets-org-map-code-examples-for-leaflet-maplibre-openlayers-and-maptiler-sdk",
   "https://www.maptiler.com/news/2026/11/maptiler-engine-14-2-native-apple-silicon-support-and-faster-jp2-processing",
@@ -9546,9 +9547,9 @@
   "https://www.maptiler.com/news/2019/11/maptiler-in-swiss-tv-news",
   "https://www.maptiler.com/news/2019/11/welkom-maptiler-nl",
   "https://www.maptiler.com/news/2019/11/manage-your-costs-with-maptiler-cloud",
+  "https://www.maptiler.com/news/2019/10/openstreetmap-in-wgs84",
   "https://www.maptiler.com/news/2019/10/hosting-for-geopackage",
   "https://www.maptiler.com/news/2019/10/maptiler-desktop-10-2",
-  "https://www.maptiler.com/news/2019/10/openstreetmap-in-wgs84",
   "https://www.maptiler.com/news/2019/10/airbus-satellite-maps-in-maptiler-maps-api",
   "https://www.maptiler.com/news/2019/09/highlights-from-state-of-the-map",
   "https://www.maptiler.com/news/2019/09/announcing-maptiler-cloud-geocoding-api",
@@ -11110,6 +11111,8 @@
   "https://blogs.nvidia.com/?p=100191"
  ],
  "OCTO Technology": [
+  "https://blog.octo.com/rpg-mo--on-a-reconstruit-un-wiki-entier-sans-ecrire-une-ligne-de-code-(lia-si)",
+  "https://blog.octo.com/retour-sur-le-databricks-data-+-ai-world-tour-paris-2026",
   "https://blog.octo.com/la-clause-de-souverainete-ultime--un-bon-mecanisme-contractuel-une-promesse-a-tester",
   "https://blog.octo.com/du-software-craftsmanship-a-lartisanat-logiciel-augmente",
   "https://blog.octo.com/comptoir-octo--construire-une-organisation-tech-qui-apprend-a-progresser-en-permanence",
@@ -11117,9 +11120,7 @@
   "https://blog.octo.com/au-dela-du-livre-bleu--le-defi-des-processus-metier-distribues",
   "https://blog.octo.com/quand-le-code-nest-plus-le-goulot-detranglement--lamont-et-laval-du-sdlc-sous-pression",
   "https://blog.octo.com/quand-les-agents-realisent-de-plus-en-plus-comment-lequipe-doit-elle-evoluer",
-  "https://blog.octo.com/school-of-product-2026_lintelligence-de-creer-le-gout-de-choisir",
-  "https://blog.octo.com/octo-article-de-blog-27",
-  "https://blog.octo.com/sopo-2026--conference-de-chloe-lemarie"
+  "https://blog.octo.com/school-of-product-2026_lintelligence-de-creer-le-gout-de-choisir"
  ],
  "OLX": [
   "https://medium.com/p/ee1519586520",
@@ -13153,18 +13154,18 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
+  "https://realpython.com/ai-benchmark-mistral-5-flash/",
+  "https://realpython.com/ai-benchmark-mistral-5-nano/",
+  "https://realpython.com/ai-news-weekly-2026-12-18/",
   "https://realpython.com/podcasts/rpp/323/",
   "https://realpython.com/quizzes/prevent-python-sql-injection/",
-  "https://realpython.com/python-complex-numbers/",
-  "https://realpython.com/add-python-to-path/",
-  "https://realpython.com/visualizing-python-plt-scatter/",
   "https://realpython.com/embedded-python/",
-  "https://realpython.com/tic-tac-toe-python/",
-  "https://realpython.com/flask-blueprint/",
   "https://realpython.com/git-worktree-ai-agents/",
-  "https://realpython.com/python-django-blog/",
+  "https://realpython.com/visualizing-python-plt-scatter/",
   "https://realpython.com/prevent-python-sql-injection/",
-  "https://realpython.com/pandas-python-explore-dataset/",
+  "https://realpython.com/tic-tac-toe-python/",
+  "https://realpython.com/python-django-blog/",
+  "https://realpython.com/python-complex-numbers/",
   "https://realpython.com/quizzes/git-worktree-ai-agents/",
   "https://realpython.com/quizzes/structuring-python-application/",
   "https://realpython.com/quizzes/add-python-to-path/",
@@ -13544,6 +13545,7 @@
   "tag:ruslanspivak.com,2015-03-09:/lsbaws-part1/"
  ],
  "Rust": [
+  "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
   "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
   "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
   "https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/",
@@ -13552,8 +13554,7 @@
   "https://blog.rust-lang.org/2026/11/03/Rustup-1.29.3/",
   "https://blog.rust-lang.org/2026/10/26/how-to-fund-rust-contributors/",
   "https://blog.rust-lang.org/2026/10/20/Rustup-1.29.2/",
-  "https://blog.rust-lang.org/2026/10/15/Rust-1.99.1/",
-  "https://blog.rust-lang.org/2026/10/02/demoting-i686-windows-targets-to-std-only/"
+  "https://blog.rust-lang.org/2026/10/15/Rust-1.99.1/"
  ],
  "Sam Saffron": [
   "discuss.samsaffron.com-post-16763",
@@ -15190,6 +15191,7 @@
   "2126"
  ],
  "Stack Overflow": [
+  "688fd603-7027-4677-a266-4bdd65c53ff5",
   "c9e12642-c3ad-48dd-b3b7-077031282da3",
   "3fceda98-105b-406b-9ee8-1d2ae0964a41",
   "e6c4366f-0210-4cd1-a95d-3e83075505d4",
@@ -15228,8 +15230,7 @@
   "af995b78-ffc3-49a7-b34a-5591a8d4cc6c",
   "ebcfb20b-77a8-4861-8d00-04bac4cbf04f",
   "aff25b90-6c0a-41e4-b8f6-f6e24c534c7f",
-  "3b45bd6a-a1d0-4a4d-99f1-cd6feb56e083",
-  "e08e7a97-f678-4f32-8577-a5e15e31bcfb"
+  "3b45bd6a-a1d0-4a4d-99f1-cd6feb56e083"
  ],
  "Stanko Tadi\u0107": [
   "https://muffinman.io/blog/show-page-titles-firefox-on-pinned-tabs/",
