@@ -1660,6 +1660,7 @@
   "https://medium.com/p/bf3aa4a715e5"
  ],
  "Databricks": [
+  "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
   "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
   "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
   "https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one",
@@ -1668,8 +1669,7 @@
   "https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate",
   "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
   "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
-  "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
-  "https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology"
+  "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai"
  ],
  "Dave Cheney": [
   "https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting",
