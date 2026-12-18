@@ -6201,15 +6201,15 @@
   "https://medium.com/p/e08972ae873e"
  ],
  "Hostinger": [
+  "https://www.hostinger.com/blog/?p=11979",
+  "https://www.hostinger.com/blog/?p=11916",
   "https://www.hostinger.com/blog/?p=11858",
   "https://www.hostinger.com/blog/?p=11854",
   "https://www.hostinger.com/blog/?p=11820",
   "https://www.hostinger.com/blog/?p=11790",
   "https://www.hostinger.com/blog/?p=11754",
   "https://www.hostinger.com/blog/?p=11708",
-  "https://www.hostinger.com/blog/?p=11711",
-  "https://www.hostinger.com/blog/?p=11701",
-  "https://www.hostinger.com/blog/?p=11658"
+  "https://www.hostinger.com/blog/?p=11711"
  ],
  "Housing.com": [
   "https://medium.com/p/b5dbd492fe88",
@@ -11064,6 +11064,7 @@
   "https://nikola-breznjak.com/blog/?p=4823"
  ],
  "Nordic APIs": [
+  "https://nordicapis.com/?p=24691",
   "https://nordicapis.com/?p=24595",
   "https://nordicapis.com/?p=24701",
   "https://nordicapis.com/?p=24577",
@@ -11072,8 +11073,7 @@
   "https://nordicapis.com/?p=24662",
   "https://nordicapis.com/?p=24540",
   "https://nordicapis.com/?p=24525",
-  "https://nordicapis.com/?p=24475",
-  "https://nordicapis.com/?p=24388"
+  "https://nordicapis.com/?p=24475"
  ],
  "Novoda": [
   "https://novoda.com/?p=10414",
@@ -13153,27 +13153,28 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
+  "https://realpython.com/podcasts/rpp/323/",
+  "https://realpython.com/quizzes/prevent-python-sql-injection/",
   "https://realpython.com/python-complex-numbers/",
   "https://realpython.com/add-python-to-path/",
+  "https://realpython.com/visualizing-python-plt-scatter/",
   "https://realpython.com/embedded-python/",
-  "https://realpython.com/prevent-python-sql-injection/",
   "https://realpython.com/tic-tac-toe-python/",
   "https://realpython.com/flask-blueprint/",
-  "https://realpython.com/python-django-blog/",
-  "https://realpython.com/visualizing-python-plt-scatter/",
   "https://realpython.com/git-worktree-ai-agents/",
+  "https://realpython.com/python-django-blog/",
+  "https://realpython.com/prevent-python-sql-injection/",
   "https://realpython.com/pandas-python-explore-dataset/",
-  "https://realpython.com/quizzes/add-python-to-path/",
-  "https://realpython.com/quizzes/structuring-python-application/",
   "https://realpython.com/quizzes/git-worktree-ai-agents/",
+  "https://realpython.com/quizzes/structuring-python-application/",
+  "https://realpython.com/quizzes/add-python-to-path/",
+  "https://realpython.com/quizzes/prompt-injection-python/",
+  "https://realpython.com/quizzes/generate-images-openai/",
   "https://realpython.com/quizzes/python-developer-career-javascript/",
   "https://realpython.com/quizzes/python-coding-interviews-tips-best-practices/",
-  "https://realpython.com/quizzes/generate-images-openai/",
-  "https://realpython.com/quizzes/prompt-injection-python/",
   "https://realpython.com/courses/understanding-python-namespace-packages/",
   "https://realpython.com/quizzes/how-to-implement-python-stack/",
   "https://realpython.com/quizzes/build-llm-rag-chatbot-with-langchain/",
-  "https://realpython.com/quizzes/flask-connexion-rest-api/",
   "https://realpython.com/podcasts/rpp/322/",
   "https://realpython.com/courses/using-python-for-data-analysis/",
   "https://realpython.com/podcasts/rpp/321/",
@@ -13182,8 +13183,8 @@
   "https://realpython.com/courses/build-ai-agent-scratch-python/",
   "https://realpython.com/courses/getting-started-with-git/",
   "https://realpython.com/podcasts/rpp/319/",
-  "https://realpython.com/courses/coding-interview-practice-prefix-sums-binary-search/",
   "https://realpython.com/courses/coding-interview-practice-hashing-two-pointers-sliding-windows/",
+  "https://realpython.com/courses/coding-interview-practice-prefix-sums-binary-search/",
   "https://realpython.com/podcasts/rpp/318/",
   "https://realpython.com/courses/converting-documents-markdown-markitdown/",
   "https://realpython.com/podcasts/rpp/317/",
@@ -13192,7 +13193,6 @@
   "https://realpython.com/podcasts/rpp/316/",
   "https://realpython.com/podcasts/rpp/315/",
   "https://realpython.com/podcasts/rpp/314/",
-  "https://realpython.com/podcasts/rpp/313/",
   "https://realpython.com/learning-paths/fastapi/",
   "https://realpython.com/learning-paths/python-game-development/",
   "https://realpython.com/learning-paths/llm-application-development-python/",
@@ -15190,6 +15190,7 @@
   "2126"
  ],
  "Stack Overflow": [
+  "c9e12642-c3ad-48dd-b3b7-077031282da3",
   "3fceda98-105b-406b-9ee8-1d2ae0964a41",
   "e6c4366f-0210-4cd1-a95d-3e83075505d4",
   "16b9286c-6687-439a-af3b-9965ce0cf569",
@@ -15228,8 +15229,7 @@
   "ebcfb20b-77a8-4861-8d00-04bac4cbf04f",
   "aff25b90-6c0a-41e4-b8f6-f6e24c534c7f",
   "3b45bd6a-a1d0-4a4d-99f1-cd6feb56e083",
-  "e08e7a97-f678-4f32-8577-a5e15e31bcfb",
-  "7e5742ce-e3b9-4fb8-a551-bc6ba0abbb1e"
+  "e08e7a97-f678-4f32-8577-a5e15e31bcfb"
  ],
  "Stanko Tadi\u0107": [
   "https://muffinman.io/blog/show-page-titles-firefox-on-pinned-tabs/",
@@ -15723,6 +15723,7 @@
   "https://www.thecodedself.com/A-Caution-On-Superfluous-Code/"
  ],
  "The Daily WTF": [
+  "https://thedailywtf.com/articles/plus-a-change",
   "https://thedailywtf.com/articles/less-than-plus",
   "https://thedailywtf.com/articles/clarity-in-design",
   "https://thedailywtf.com/articles/a-true-ui-library",
@@ -15736,8 +15737,7 @@
   "https://thedailywtf.com/articles/cleanup-in-the-breakroom",
   "https://thedailywtf.com/articles/java-dot-cpp",
   "https://thedailywtf.com/articles/what-the-font",
-  "https://thedailywtf.com/articles/switched-on-readability",
-  "https://thedailywtf.com/articles/mental-health"
+  "https://thedailywtf.com/articles/switched-on-readability"
  ],
  "Thomas Young": [
   "https://upcoder.com/23/the-oldest-digital-signature",
