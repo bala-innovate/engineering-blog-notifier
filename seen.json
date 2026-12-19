@@ -303,6 +303,7 @@
   "https://alanastorm.com/?p=12538"
  ],
  "Alex Russell": [
+  "https://infrequently.org/2026/12/contemporary-web-architecture-repair-playbook/",
   "https://infrequently.org/2026/12/contemporary-web-architecture-guidance/",
   "https://infrequently.org/2026/11/app-stores-pwas-and-corruption/",
   "https://infrequently.org/2026/09/microlighter/",
@@ -331,8 +332,7 @@
   "https://infrequently.org/2024/08/object-lesson/",
   "https://infrequently.org/2024/08/the-landscape/",
   "https://infrequently.org/2024/07/misfire/",
-  "https://infrequently.org/2024/03/why-browsers-get-built/",
-  "https://infrequently.org/2024/02/home-screen-advantage/"
+  "https://infrequently.org/2024/03/why-browsers-get-built/"
  ],
  "Amit Merchant": [
   "https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead",
@@ -1436,6 +1436,7 @@
   "https://tympanus.net/codrops/?p=129482"
  ],
  "Confluent": [
+  "https://www.confluent.io/blog/introducing-lightning-tables/",
   "https://www.confluent.io/blog/streamhouse-built-for-real-time-engineered-for-trust/",
   "https://www.confluent.io/blog/managed-model-inference/",
   "https://www.confluent.io/blog/is-your-observability-pipeline-becoming-the-bottleneck/",
@@ -1444,8 +1445,7 @@
   "https://www.confluent.io/blog/streamhouse-your-business-always-current/",
   "https://www.confluent.io/blog/graphiant-named-confluent-2027-data-streaming-startup-of-the-year-for-the-americas/",
   "https://www.confluent.io/blog/introducing-apache-kafka-4-4-0/",
-  "https://www.confluent.io/blog/new-forrester-study-why-modernizing-data-streaming-is-about-more-than-cost-savings/",
-  "https://www.confluent.io/blog/confluent-strengthens-trust-for-singapores-markets-with-ospar-attestation/"
+  "https://www.confluent.io/blog/new-forrester-study-why-modernizing-data-streaming-is-about-more-than-cost-savings/"
  ],
  "Criteo": [
   "https://medium.com/p/d477d39a286f",
