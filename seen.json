@@ -749,6 +749,7 @@
   "https://artsy.github.io/blog/2022/04/13/stepping-out-of-the-knowledge-zone/"
  ],
  "Atomic Object": [
+  "https://spin.atomicobject.com/?p=3676792",
   "https://spin.atomicobject.com/?p=3676679",
   "https://spin.atomicobject.com/?p=3676620",
   "https://spin.atomicobject.com/?p=3676583",
@@ -757,8 +758,7 @@
   "https://spin.atomicobject.com/?p=3676501",
   "https://spin.atomicobject.com/?p=3676538",
   "https://spin.atomicobject.com/?p=3676461",
-  "https://spin.atomicobject.com/?p=3676466",
-  "https://spin.atomicobject.com/?p=3676454"
+  "https://spin.atomicobject.com/?p=3676466"
  ],
  "Auth0": [
   "https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/",
@@ -1626,6 +1626,7 @@
   "https://danluu.com/randomize-hn/"
  ],
  "Daniel Doubrovkine (dB.)": [
+  "https://code.dblock.org/2026/12/20/using-ai-to-auto-update-my-github-public-profile",
   "https://code.dblock.org/2026/12/13/sharing-a-database-between-github-actions-job-runs",
   "https://code.dblock.org/2026/12/12/eating-the-backlog-of-a-15-year-old-jenkins-plugin",
   "https://code.dblock.org/2026/12/06/run-the-tests-most-likely-to-fail",
@@ -1644,8 +1645,7 @@
   "https://code.dblock.org/2026/11/10/how-i-learned-to-use-copilot-sessions-400-million-tokens-later",
   "https://code.dblock.org/2026/11/07/releasing-ruby-gems-with-oidc-and-github-actions",
   "https://code.dblock.org/2026/11/06/linting-both-prose-and-embedded-code-with-rubocop",
-  "https://code.dblock.org/2026/11/04/distributing-a-rust-app-everywhere",
-  "https://code.dblock.org/2026/10/31/introducing-svet-a-git-repository-linter"
+  "https://code.dblock.org/2026/11/04/distributing-a-rust-app-everywhere"
  ],
  "Daniel Schmidt": [
   "https://medium.com/p/825e6dedf46d",
@@ -13144,17 +13144,17 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
+  "https://realpython.com/python-deque/",
+  "https://realpython.com/python-https/",
+  "https://realpython.com/python-sum-function/",
+  "https://realpython.com/invalid-syntax-python/",
+  "https://realpython.com/build-llm-rag-chatbot-with-langchain/",
+  "https://realpython.com/python-testing/",
+  "https://realpython.com/huggingface-transformers/",
+  "https://realpython.com/pytest-python-testing/",
+  "https://realpython.com/nicegui/",
+  "https://realpython.com/python-http-server/",
   "https://realpython.com/quizzes/asynchronous-tasks-with-django-and-celery/",
-  "https://realpython.com/data-engineer-interview-questions-python/",
-  "https://realpython.com/python-optional-arguments/",
-  "https://realpython.com/how-long-does-it-take-to-learn-python/",
-  "https://realpython.com/arcade-python-game-framework/",
-  "https://realpython.com/python-ai-neural-network/",
-  "https://realpython.com/ai-benchmark-gemini-helium/",
-  "https://realpython.com/ai-benchmark-intellect-4/",
-  "https://realpython.com/gradient-descent-algorithm-python/",
-  "https://realpython.com/python-data-engineer/",
-  "https://realpython.com/python-collections-module/",
   "https://realpython.com/quizzes/python-continuous-integration/",
   "https://realpython.com/quizzes/django-migrations-a-primer/",
   "https://realpython.com/podcasts/rpp/323/",
