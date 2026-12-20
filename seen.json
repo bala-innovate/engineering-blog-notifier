@@ -1380,14 +1380,14 @@
   "https://engineering.cerner.com/careers/"
  ],
  "Chris Wellons": [
+  "urn:uuid:885b4af0-52e4-8723-ad3b-99ee3beb09df",
   "urn:uuid:6c84c4b4-ce88-8661-b161-46e107b7182d",
   "urn:uuid:b46c3a39-cd7b-892a-8874-ac2710d5d7e0",
   "urn:uuid:b62a4635-27cc-8d16-8e4a-6e39942cdcc4",
   "urn:uuid:6d69f504-f96a-8e26-8a48-b4aa367ee034",
   "urn:uuid:21156575-515c-862e-9b0f-8a86d5b229fc",
   "urn:uuid:bee8d4c0-5185-8d4b-b14a-4aba71276e87",
-  "urn:uuid:843e3ff4-8bd3-4106-bca9-608a80e66545",
-  "urn:uuid:0b80f9d8-07a1-4d9f-a26d-f119b08364da"
+  "urn:uuid:843e3ff4-8bd3-4106-bca9-608a80e66545"
  ],
  "Clever": [
   "https://engineering.clever.com/?p=301",
@@ -8681,6 +8681,7 @@
   "https://blog.reverberate.org/2018/08/07/bloaty-1.0.html"
  ],
  "Josh Sherman": [
+  "https://joshtronic.com/2026/12/20/thanksgiving-burger/",
   "https://joshtronic.com/2026/12/13/pedantic-on-purpose/",
   "https://joshtronic.com/2026/12/06/aged-like-milk/",
   "https://joshtronic.com/2026/11/29/lobotomizing-my-agent/",
@@ -8691,8 +8692,7 @@
   "https://joshtronic.com/2026/10/26/learning-new-tech-stack-with-llm/",
   "https://joshtronic.com/2026/10/18/halloween-movies-watch-list-2026/",
   "https://joshtronic.com/2026/10/11/pros-cons-self-hosted-git/",
-  "https://joshtronic.com/2026/10/04/confessions-domain-hoarder/",
-  "https://joshtronic.com/2026/09/27/rediscovering-long-form-email/"
+  "https://joshtronic.com/2026/10/04/confessions-domain-hoarder/"
  ],
  "Juan Treminio": [
   "https://jtreminio.com/blog/openapi-tutorial-part-iii-paths-and-basic-request-data/",
