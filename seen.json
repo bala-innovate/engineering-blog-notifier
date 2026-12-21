@@ -9221,6 +9221,7 @@
   "https://lea.verou.me/blog/2026/nudeps/"
  ],
  "Lerner Consulting Blog": [
+  "https://lernerpython.com/2026/12/20/python-dateparser-returning-timezone-aware-datetimes/",
   "https://lernerpython.com/2026/12/15/parsing-date-strings-in-python-strptime-vs-dateparser/",
   "https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/",
   "https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/",
@@ -9229,8 +9230,7 @@
   "https://lernerpython.com/2026/12/10/list-all-time-zones-in-python-with-zoneinfo-available-timezones/",
   "https://lernerpython.com/2026/12/09/python-time-zones-making-a-datetime-aware-with-zoneinfo/",
   "https://lernerpython.com/2026/12/08/python-time-zones-creating-an-aware-datetime-with-timezone-utc/",
-  "https://lernerpython.com/2026/12/07/python-datetime-datetime-getting-the-current-date-and-time/",
-  "https://lernerpython.com/2026/12/06/python-pathlib-path-walk-listing-all-subdirectories-and-files/"
+  "https://lernerpython.com/2026/12/07/python-datetime-datetime-getting-the-current-date-and-time/"
  ],
  "Life Plus Linux": [
   "tag:blogger.com,1999:blog-6272733848189485006.post-3094632893629608548",
@@ -11065,6 +11065,7 @@
   "https://nikola-breznjak.com/blog/?p=4823"
  ],
  "Nordic APIs": [
+  "https://nordicapis.com/?p=24685",
   "https://nordicapis.com/?p=24691",
   "https://nordicapis.com/?p=24595",
   "https://nordicapis.com/?p=24701",
@@ -11073,8 +11074,7 @@
   "https://nordicapis.com/?p=24558",
   "https://nordicapis.com/?p=24662",
   "https://nordicapis.com/?p=24540",
-  "https://nordicapis.com/?p=24525",
-  "https://nordicapis.com/?p=24475"
+  "https://nordicapis.com/?p=24525"
  ],
  "Novoda": [
   "https://novoda.com/?p=10414",
@@ -15857,6 +15857,7 @@
   "https://medium.com/p/757e0e6d32e4"
  ],
  "Trivago": [
+  "https://tech.trivago.com/post/2026-12-21-web-performance-journey-part-4-defending-the-gains/",
   "https://tech.trivago.com/post/2026-12-16-building-one-trivago-how-we-unified-ios-and-android-with-kmp/",
   "https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/",
   "https://tech.trivago.com/post/2026-05-12-turning-build-time-into-flow-time/",
