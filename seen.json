@@ -2265,6 +2265,7 @@
   "https://medium.com/p/22ecfb342fb0"
  ],
  "Filippo Valsorda": [
+  "535a5d1b-16df-46b0-a8a3-8d5888dd7052",
   "177bb507-e5a4-47bb-b8e0-5f7d3746d810",
   "057f3746-7cd2-4c1a-9506-a9e7be43cf33",
   "bae3afac-15d1-47eb-ac6c-8551068b168b",
@@ -2273,8 +2274,7 @@
   "934ab302-3024-430f-856d-f850cdbedbb4",
   "04ee47ca-b3fa-404c-8341-59ac01e74387",
   "0f203933-57c1-4b1b-a314-945d565dfe57",
-  "ef208827-6e2d-4fee-b876-bbbdc92c71d1",
-  "78167567-16ac-421c-87ea-c8632d59cb62"
+  "ef208827-6e2d-4fee-b876-bbbdc92c71d1"
  ],
  "Findmypast": [
   "https://tech.findmypast.com/technology-behind-names/",
@@ -9361,16 +9361,16 @@
   "https://loige.co/writing-middlewares-for-rust-lambda-functions/"
  ],
  "Lyft": [
+  "https://medium.com/p/79ffa5239709",
+  "https://medium.com/p/521922ab7c57",
+  "https://medium.com/p/bf431e5470c9",
+  "https://medium.com/p/6bd3125410b6",
+  "https://medium.com/p/930724add57a",
   "https://medium.com/p/ac6a1aa221b7",
   "https://medium.com/p/75ff9f136024",
   "https://medium.com/p/b6a461e16f2a",
   "https://medium.com/p/c69dddadb115",
-  "https://medium.com/p/1edc53e0fd5f",
-  "https://medium.com/p/5be3efbc82ea",
-  "https://medium.com/p/36f20246d250",
-  "https://medium.com/p/5c5643c192d9",
-  "https://medium.com/p/56bee3643c29",
-  "https://medium.com/p/2ab50856d0c8"
+  "https://medium.com/p/1edc53e0fd5f"
  ],
  "MapTiler": [
   "https://www.maptiler.com/news/2026/12/map-the-mountains-in-more-detail",
@@ -14774,6 +14774,7 @@
   "https://shopify.engineering/activemerchant-version-1-9-released"
  ],
  "SitePoint": [
+  "https://www.sitepoint.com/gpt-6-3-astra-prompts/",
   "https://www.sitepoint.com/best-hr-software-companies/",
   "https://www.sitepoint.com/gemini-4-neon-pricing-limits-when-to-choose/",
   "https://www.sitepoint.com/google-antigravity-agent-first-development-explained/",
@@ -14872,8 +14873,7 @@
   "https://www.sitepoint.com/serving-a-local-llm-to-several-users-ollama-lm-studio-llama-cpp-and-vllm-benchmarked/",
   "https://www.sitepoint.com/consumer-ai-companions-context-memory-voice-latency/",
   "https://www.sitepoint.com/is-kling-4-0-the-right-ai-video-generator-for-your-project/",
-  "https://www.sitepoint.com/hostinger-vps-ai-managed-vps-review/",
-  "https://www.sitepoint.com/how-to-test-wcag-2-2-in-ci-what-axe-core-misses/"
+  "https://www.sitepoint.com/hostinger-vps-ai-managed-vps-review/"
  ],
  "Skyscanner": [
   "https://medium.com/p/655167a49d2f",
