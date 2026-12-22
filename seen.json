@@ -73,8 +73,9 @@
   "https://0xadada.pub/2003/01/01/hikikomori-otaku-japans-latest-outcasts/"
  ],
  "8th Light": [
+  "https://8thlight.com/insights/2026-year-in-review",
   "https://8thlight.com/insights/first-ai-product",
-  "https://8thlight.com/insights/how-i-shipped-39-prs-to-prod-as-a-non-dev-2",
+  "https://8thlight.com/insights/how-i-shipped-39-prs-to-prod-as-a-non-dev",
   "https://8thlight.com/insights/choosing-ai-development-partner-edtech",
   "https://8thlight.com/insights/5-lessons-for-getting-agentic-ai-into-production",
   "https://8thlight.com/insights/harness-engineering-in-practice",
@@ -96,8 +97,7 @@
   "https://8thlight.com/insights/wwe-and-netflix-go-live-loud-and-hopefully-unbreakable",
   "https://8thlight.com/insights/celebrating-our-beacons-hugh-and-pierce",
   "https://8thlight.com/insights/ai-assisted-coding-is-not-doing-my-dishes-and-laundry",
-  "https://8thlight.com/insights/embracing-ai-software-development",
-  "https://8thlight.com/insights/how-to-make-your-customers-happy-and-your-engineers-even-happier"
+  "https://8thlight.com/insights/embracing-ai-software-development"
  ],
  "AWS": [
   "d4661d793c1d115fbbeb9499b153ebad869686cc",
@@ -761,6 +761,7 @@
   "https://spin.atomicobject.com/?p=3676538"
  ],
  "Auth0": [
+  "https://auth0.com/blog/secure-mcp-server-auth0-mc-sdks/",
   "https://auth0.com/blog/connectid-for-auth0-powered-by-persona/",
   "https://auth0.com/blog/tokenomics/",
   "https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/",
@@ -769,8 +770,7 @@
   "https://auth0.com/blog/device-authorization-grant-vs-ciba-who-moves-the-session/",
   "https://auth0.com/blog/auth0-relationship-sync-early-access/",
   "https://auth0.com/blog/claude-code-style-auto-mode-for-ai-agents/",
-  "https://auth0.com/blog/become-enterprise-ready-without-rebuilding-your-identity-stack/",
-  "https://auth0.com/blog/selecting-right-auth0-plan-for-production-security/"
+  "https://auth0.com/blog/become-enterprise-ready-without-rebuilding-your-identity-stack/"
  ],
  "Avenue Code": [
   "https://blog.avenuecode.com/using-generative-ai-to-streamline-internal-it-support-a-comprehensive-demonstration",
@@ -1402,6 +1402,9 @@
   "https://engineering.clever.com/?p=154"
  ],
  "Cloudflare": [
+  "01MAFQBDWXXVWJMYWVG0KB51M4",
+  "01MAFFS3HNHHXBQHWDFYYGRXT0",
+  "01MAFBE9Y3Q6P5T5T6T1D3RJBV",
   "01MA5RQ1RCT3KFPADDZKRF1CH2",
   "01MA505FZ1S49TWEDH20JJ4TQK",
   "01M9XX5NJ8NNKGBV1F4T5F9V3H",
@@ -1418,12 +1421,10 @@
   "01M992J6W8J9NDKMKK6VP06R2N",
   "01M8VY9KRYF49Y5TK1GZGQQ4RY",
   "01M9BAS3A39BVKQEGXYXT8J8KX",
-  "01M8XVW93E0KAJH0HTD8QVZM69",
-  "01M8T07HRDAQ8TNX7HV9JM3BBB",
-  "01M8QHTG2X8919VMG9FHJMCABJ",
-  "01M87EHEACB4SNPV680X1CZPQ1"
+  "01M8XVW93E0KAJH0HTD8QVZM69"
  ],
  "Codrops": [
+  "https://tympanus.net/codrops/?p=131276",
   "https://tympanus.net/codrops/?p=131629",
   "https://tympanus.net/codrops/?p=130588",
   "https://tympanus.net/codrops/?p=127285",
@@ -1432,8 +1433,7 @@
   "https://tympanus.net/codrops/?p=127033",
   "https://tympanus.net/codrops/?p=127337",
   "https://tympanus.net/codrops/?p=130366",
-  "https://tympanus.net/codrops/?p=128788",
-  "https://tympanus.net/codrops/?p=127785"
+  "https://tympanus.net/codrops/?p=128788"
  ],
  "Confluent": [
   "https://www.confluent.io/blog/your-business-always-current-wherever-it-runs/",
@@ -1803,6 +1803,7 @@
   "https://www.dereuromark.de/?p=3333"
  ],
  "Discord": [
+  "https://discord.com/blog/discord-update-december-22-2026",
   "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
   "https://discord.com/blog/discord-patch-notes-december-14-2026",
   "https://discord.com/blog/checkpoint-2026-discover-your-stats-cook-up-a-unique-character",
@@ -1901,10 +1902,10 @@
   "https://discord.com/blog/staff-picks-june-2025-summer-of-showcases",
   "https://discord.com/blog/how-to-set-up-your-servers-roles-for-members-mods-admins",
   "https://discord.com/blog/get-more-from-your-boosts-with-new-server-perks",
-  "https://discord.com/blog/gift-nitro-and-earn-a-flavorful-splash-for-your-avatar",
-  "https://discord.com/blog/discord-social-sdk-updates-integrations"
+  "https://discord.com/blog/gift-nitro-and-earn-a-flavorful-splash-for-your-avatar"
  ],
  "Docker": [
+  "https://www.docker.com/?p=96968",
   "https://www.docker.com/?p=96951",
   "https://www.docker.com/?p=96948",
   "https://www.docker.com/?p=96883",
@@ -1913,8 +1914,7 @@
   "https://www.docker.com/?p=96703",
   "https://www.docker.com/?p=96590",
   "https://www.docker.com/?p=96627",
-  "https://www.docker.com/?p=96595",
-  "https://www.docker.com/?p=96491"
+  "https://www.docker.com/?p=96595"
  ],
  "Domenico Luciani": [
   "https://domenicoluciani.com/2025/11/29/getting-started-with-open-telemetry.html",
@@ -2450,6 +2450,7 @@
   "https://tech.gc.com/demystifying-ios-layout"
  ],
  "GitHub": [
+  "https://github.blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
   "https://github.blog/highlights-from-git-2-98",
   "https://github.blog/these-are-the-copilot-skills-github-employees-use-every-day",
   "https://github.blog/adding-custom-codeql-queries-to-code-scanning",
@@ -2458,10 +2459,10 @@
   "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
   "https://github.blog/update-on-the-may-2026-github-security-incident",
   "https://github.blog/github-availability-report-november-2026",
-  "https://github.blog/podcast-from-algoraves-to-quantum-computing",
-  "https://github.blog/2026-12-10-12-years-of-the-github-security-bug-bounty-program"
+  "https://github.blog/podcast-from-algoraves-to-quantum-computing"
  ],
  "GitHub Old": [
+  "https://github.blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
   "https://github.blog/highlights-from-git-2-98",
   "https://github.blog/these-are-the-copilot-skills-github-employees-use-every-day",
   "https://github.blog/adding-custom-codeql-queries-to-code-scanning",
@@ -2470,8 +2471,7 @@
   "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
   "https://github.blog/update-on-the-may-2026-github-security-incident",
   "https://github.blog/github-availability-report-november-2026",
-  "https://github.blog/podcast-from-algoraves-to-quantum-computing",
-  "https://github.blog/2026-12-10-12-years-of-the-github-security-bug-bounty-program"
+  "https://github.blog/podcast-from-algoraves-to-quantum-computing"
  ],
  "Gleb Bahmutov": [
   "https://glebbahmutov.com/blog/use-merged-pull-requests/",
@@ -8922,11 +8922,11 @@
   "http://lambda-the-ultimate.org/ltu-blockchain-plt-thinktank"
  ],
  "Laravel": [
+  "https://laravel-news.com/laravel-rust-go-0-5-0",
+  "https://laravel-news.com/laravel-rust-go-ai-sdk",
   "https://laravel-news.com/laravel-rust-release-notifications",
   "https://laravel-news.com/pest-5-5-0",
-  "https://laravel-news.com/laravel-rust-watchlist-sign-in",
-  "https://laravel-news.com/laravel-news-community",
-  "https://laravel-news.com/laravel-fail-queued-notifications"
+  "https://laravel-news.com/laravel-rust-watchlist-sign-in"
  ],
  "Larry Land": [
   "https://lg.io/2016/10/12/cloudy-gamer-playing-overwatch-on-azures-new-monster-gpu-instances.html",
@@ -11684,6 +11684,7 @@
   "https://postmarkapp.com/blog/how-to-keep-your-postmark-account-secure-best-practices-guide"
  ],
  "PubNub": [
+  "https://www.pubnub.com/blog/2026-product-year-in-review",
   "https://www.pubnub.com/blog/pub-nub-statement-on-post-quantum-cryptography/",
   "https://www.pubnub.com/blog/datasync-vs-realtime-databases/",
   "https://www.pubnub.com/blog/why-mcp-alone-isnt-enough-for-ai-assisted-real-time-development/",
@@ -14787,6 +14788,7 @@
   "https://www.sitepoint.com/prevent-sql-injection-node-js-playbook/",
   "https://www.sitepoint.com/nodejs-26-15-0-security-release-cve-triage-rollout/",
   "https://www.sitepoint.com/nextjs-16-5-updatetag-vs-revalidatetag-use-cache-remote/",
+  "https://www.sitepoint.com/keeping-a-medical-device-sbom-alive-after-release-per-build-inventories-cve-matching-and-vex/",
   "https://www.sitepoint.com/minicpm-ocr-parser-and-verifier/",
   "https://www.sitepoint.com/react-setstate-same-value-re-render-bailout/",
   "https://www.sitepoint.com/automating-html-to-epub-conversion-clean-input-an-api-client-with-retries-and-real-validation/",
@@ -14872,8 +14874,7 @@
   "https://www.sitepoint.com/how-to-test-android-apps-on-windows-a-practical-guide-to-emulators-and-apk-testing/",
   "https://www.sitepoint.com/how-developers-can-detect-fake-payment-gateways-and-build-secure-checkout-integrations/",
   "https://www.sitepoint.com/your-ai-pipeline-works-but-can-you-trust-it/",
-  "https://www.sitepoint.com/from-script-to-screen-a-developer-s-workflow-for-long-form-ai-video/",
-  "https://www.sitepoint.com/sizing-gpu-memory-for-a-rag-service-kv-cache-context-and-concurrency/"
+  "https://www.sitepoint.com/from-script-to-screen-a-developer-s-workflow-for-long-form-ai-video/"
  ],
  "Skyscanner": [
   "https://medium.com/p/655167a49d2f",
