@@ -749,6 +749,7 @@
   "https://artsy.github.io/blog/2022/04/13/stepping-out-of-the-knowledge-zone/"
  ],
  "Atomic Object": [
+  "https://spin.atomicobject.com/?p=3676557",
   "https://spin.atomicobject.com/?p=3676570&preview=true&preview_id=3676570",
   "https://spin.atomicobject.com/?p=3676792",
   "https://spin.atomicobject.com/?p=3676679",
@@ -757,10 +758,11 @@
   "https://spin.atomicobject.com/?p=3676605",
   "https://spin.atomicobject.com/?p=3676396",
   "https://spin.atomicobject.com/?p=3676501",
-  "https://spin.atomicobject.com/?p=3676538",
-  "https://spin.atomicobject.com/?p=3676461"
+  "https://spin.atomicobject.com/?p=3676538"
  ],
  "Auth0": [
+  "https://auth0.com/blog/connectid-for-auth0-powered-by-persona/",
+  "https://auth0.com/blog/tokenomics/",
   "https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/",
   "https://auth0.com/blog/add-human-approval-ai-agents-ciba/",
   "https://auth0.com/blog/enterprise-connections-support-par-jwe-tokens-early-access/",
@@ -768,9 +770,7 @@
   "https://auth0.com/blog/auth0-relationship-sync-early-access/",
   "https://auth0.com/blog/claude-code-style-auto-mode-for-ai-agents/",
   "https://auth0.com/blog/become-enterprise-ready-without-rebuilding-your-identity-stack/",
-  "https://auth0.com/blog/selecting-right-auth0-plan-for-production-security/",
-  "https://auth0.com/blog/new-add-ons-self-service-enterprise/",
-  "https://auth0.com/blog/registering-mcp-clients-with-cimd-in-auth0/"
+  "https://auth0.com/blog/selecting-right-auth0-plan-for-production-security/"
  ],
  "Avenue Code": [
   "https://blog.avenuecode.com/using-generative-ai-to-streamline-internal-it-support-a-comprehensive-demonstration",
@@ -8922,11 +8922,11 @@
   "http://lambda-the-ultimate.org/ltu-blockchain-plt-thinktank"
  ],
  "Laravel": [
+  "https://laravel-news.com/laravel-rust-release-notifications",
+  "https://laravel-news.com/pest-5-5-0",
   "https://laravel-news.com/laravel-rust-watchlist-sign-in",
   "https://laravel-news.com/laravel-news-community",
-  "https://laravel-news.com/laravel-fail-queued-notifications",
-  "https://laravel-news.com/laravel-ai-interrupted-streams",
-  "https://laravel-news.com/laravel-assert-batched-jobs"
+  "https://laravel-news.com/laravel-fail-queued-notifications"
  ],
  "Larry Land": [
   "https://lg.io/2016/10/12/cloudy-gamer-playing-overwatch-on-azures-new-monster-gpu-instances.html",
@@ -13154,27 +13154,28 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
-  "https://realpython.com/python-linear-algebra/",
-  "https://realpython.com/python-and-operator/",
-  "https://realpython.com/python-not-operator/",
-  "https://realpython.com/django-templates-tags-filters/",
-  "https://realpython.com/python-fractions/",
-  "https://realpython.com/python-descriptors/",
-  "https://realpython.com/ai-red-teaming/",
-  "https://realpython.com/beginners-guide-python-turtle/",
-  "https://realpython.com/len-python-function/",
-  "https://realpython.com/reverse-string-python/",
-  "https://realpython.com/quizzes/python-datetime/",
+  "https://realpython.com/python-zipfile/",
+  "https://realpython.com/django-social-network-1/",
+  "https://realpython.com/django-social-front-end-2/",
+  "https://realpython.com/python-defaultdict/",
+  "https://realpython.com/mandelbrot-set-python/",
+  "https://realpython.com/python-typer-cli/",
+  "https://realpython.com/python-math-module/",
+  "https://realpython.com/django-template-custom-tags-filters/",
+  "https://realpython.com/django-social-post-3/",
+  "https://realpython.com/django-social-forms-4/",
+  "https://realpython.com/courses/creating-hash-table-python-tdd/",
+  "https://realpython.com/quizzes/creating-hash-table-python-tdd/",
+  "https://realpython.com/quizzes/python-urllib-request/",
   "https://realpython.com/quizzes/ai-red-teaming/",
+  "https://realpython.com/quizzes/python-datetime/",
   "https://realpython.com/quizzes/asynchronous-tasks-with-django-and-celery/",
-  "https://realpython.com/quizzes/django-migrations-a-primer/",
   "https://realpython.com/quizzes/python-continuous-integration/",
+  "https://realpython.com/quizzes/django-migrations-a-primer/",
   "https://realpython.com/podcasts/rpp/323/",
   "https://realpython.com/quizzes/prevent-python-sql-injection/",
   "https://realpython.com/quizzes/git-worktree-ai-agents/",
   "https://realpython.com/quizzes/structuring-python-application/",
-  "https://realpython.com/quizzes/add-python-to-path/",
-  "https://realpython.com/quizzes/prompt-injection-python/",
   "https://realpython.com/courses/understanding-python-namespace-packages/",
   "https://realpython.com/podcasts/rpp/322/",
   "https://realpython.com/courses/using-python-for-data-analysis/",
@@ -13190,7 +13191,6 @@
   "https://realpython.com/courses/converting-documents-markdown-markitdown/",
   "https://realpython.com/podcasts/rpp/317/",
   "https://realpython.com/courses/exploring-ai-coding-agent-workflows/",
-  "https://realpython.com/courses/ai-agents-101/",
   "https://realpython.com/podcasts/rpp/316/",
   "https://realpython.com/podcasts/rpp/315/",
   "https://realpython.com/podcasts/rpp/314/",
@@ -15191,6 +15191,7 @@
   "2126"
  ],
  "Stack Overflow": [
+  "98b82a2d-0dce-488e-9693-6926338d6bf0",
   "ba330a23-206f-4b81-a389-1f46dd98d53c",
   "0b29a35f-382d-4119-8dfd-1c4ad9da3337",
   "ffd0f62d-2597-4506-a15a-f073dbaae590",
@@ -15229,8 +15230,7 @@
   "71ac000b-6ddd-42a0-8c20-0f525b414eb0",
   "ab816818-65bf-497b-a765-d7c6250deb92",
   "36d88082-2c6e-437a-abae-0a265d2acd72",
-  "744b8ec3-a144-4d46-b8f1-d7a80a534898",
-  "3e9f61bf-ac99-4dda-99be-643153e773f6"
+  "744b8ec3-a144-4d46-b8f1-d7a80a534898"
  ],
  "Stanko Tadi\u0107": [
   "https://muffinman.io/blog/show-page-titles-firefox-on-pinned-tabs/",
@@ -15724,6 +15724,7 @@
   "https://www.thecodedself.com/A-Caution-On-Superfluous-Code/"
  ],
  "The Daily WTF": [
+  "https://thedailywtf.com/articles/zero-purpose",
   "https://thedailywtf.com/articles/direct-insult",
   "https://thedailywtf.com/articles/plus-a-change",
   "https://thedailywtf.com/articles/less-than-plus",
@@ -15737,8 +15738,7 @@
   "https://thedailywtf.com/articles/two-turns-around-the-block",
   "https://thedailywtf.com/articles/order-up",
   "https://thedailywtf.com/articles/cleanup-in-the-breakroom",
-  "https://thedailywtf.com/articles/java-dot-cpp",
-  "https://thedailywtf.com/articles/what-the-font"
+  "https://thedailywtf.com/articles/java-dot-cpp"
  ],
  "Thomas Young": [
   "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures",
@@ -15793,6 +15793,7 @@
   "https://medium.com/p/d6cd0a58b0da"
  ],
  "Toptal": [
+  "digital-transformation-in-healthcare",
   "mvvm-architecture",
   "cybersecurity-skills-gap",
   "programming-a-robot-an-introductory-tutorial",
@@ -15841,8 +15842,7 @@
   "supply-chain-uncertainty",
   "partner-with-a-food-delivery-app",
   "ai-in-medical-imaging",
-  "what-is-a-fractional-cmo",
-  "agile-marketing"
+  "what-is-a-fractional-cmo"
  ],
  "Transferwise": [
   "https://medium.com/p/876942d6031f",
