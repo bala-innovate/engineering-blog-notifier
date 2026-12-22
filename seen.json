@@ -1436,6 +1436,7 @@
   "https://tympanus.net/codrops/?p=127785"
  ],
  "Confluent": [
+  "https://www.confluent.io/blog/your-business-always-current-wherever-it-runs/",
   "https://www.confluent.io/blog/introducing-lightning-tables/",
   "https://www.confluent.io/blog/streamhouse-built-for-real-time-engineered-for-trust/",
   "https://www.confluent.io/blog/managed-model-inference/",
@@ -1444,8 +1445,7 @@
   "https://www.confluent.io/blog/a-tale-of-two-houses-streamhouse-lakehouse/",
   "https://www.confluent.io/blog/streamhouse-your-business-always-current/",
   "https://www.confluent.io/blog/graphiant-named-confluent-2027-data-streaming-startup-of-the-year-for-the-americas/",
-  "https://www.confluent.io/blog/introducing-apache-kafka-4-4-0/",
-  "https://www.confluent.io/blog/new-forrester-study-why-modernizing-data-streaming-is-about-more-than-cost-savings/"
+  "https://www.confluent.io/blog/introducing-apache-kafka-4-4-0/"
  ],
  "Criteo": [
   "https://medium.com/p/d477d39a286f",
@@ -9361,16 +9361,16 @@
   "https://loige.co/writing-middlewares-for-rust-lambda-functions/"
  ],
  "Lyft": [
+  "https://medium.com/p/7cde95d9e4bb",
+  "https://medium.com/p/8969771ce6a8",
+  "https://medium.com/p/0d0dfe230422",
+  "https://medium.com/p/b0d2f924a224",
   "https://medium.com/p/79ffa5239709",
   "https://medium.com/p/521922ab7c57",
   "https://medium.com/p/bf431e5470c9",
   "https://medium.com/p/6bd3125410b6",
   "https://medium.com/p/930724add57a",
-  "https://medium.com/p/ac6a1aa221b7",
-  "https://medium.com/p/75ff9f136024",
-  "https://medium.com/p/b6a461e16f2a",
-  "https://medium.com/p/c69dddadb115",
-  "https://medium.com/p/1edc53e0fd5f"
+  "https://medium.com/p/ac6a1aa221b7"
  ],
  "MapTiler": [
   "https://www.maptiler.com/news/2026/12/map-the-mountains-in-more-detail",
@@ -11065,6 +11065,7 @@
   "https://nikola-breznjak.com/blog/?p=4823"
  ],
  "Nordic APIs": [
+  "https://nordicapis.com/?p=24615",
   "https://nordicapis.com/?p=24685",
   "https://nordicapis.com/?p=24691",
   "https://nordicapis.com/?p=24595",
@@ -11073,8 +11074,7 @@
   "https://nordicapis.com/?p=24713",
   "https://nordicapis.com/?p=24558",
   "https://nordicapis.com/?p=24662",
-  "https://nordicapis.com/?p=24540",
-  "https://nordicapis.com/?p=24525"
+  "https://nordicapis.com/?p=24540"
  ],
  "Novoda": [
   "https://novoda.com/?p=10414",
@@ -14789,6 +14789,7 @@
   "https://www.sitepoint.com/nextjs-16-5-updatetag-vs-revalidatetag-use-cache-remote/",
   "https://www.sitepoint.com/minicpm-ocr-parser-and-verifier/",
   "https://www.sitepoint.com/react-setstate-same-value-re-render-bailout/",
+  "https://www.sitepoint.com/automating-html-to-epub-conversion-clean-input-an-api-client-with-retries-and-real-validation/",
   "https://www.sitepoint.com/how-to-integrate-mcp-servers-into-existing-saas-applications/",
   "https://www.sitepoint.com/prototype-a-brand-palette-with-a-free-ai-image-editor-then-make-it-accessible-in-code/",
   "https://www.sitepoint.com/build-a-transparent-lead-scoring-model-with-postgresql-and-python/",
@@ -14872,8 +14873,7 @@
   "https://www.sitepoint.com/how-developers-can-detect-fake-payment-gateways-and-build-secure-checkout-integrations/",
   "https://www.sitepoint.com/your-ai-pipeline-works-but-can-you-trust-it/",
   "https://www.sitepoint.com/from-script-to-screen-a-developer-s-workflow-for-long-form-ai-video/",
-  "https://www.sitepoint.com/sizing-gpu-memory-for-a-rag-service-kv-cache-context-and-concurrency/",
-  "https://www.sitepoint.com/5-ai-tools-for-creating-audio-led-music-videos-a-practical-workflow/"
+  "https://www.sitepoint.com/sizing-gpu-memory-for-a-rag-service-kv-cache-context-and-concurrency/"
  ],
  "Skyscanner": [
   "https://medium.com/p/655167a49d2f",
@@ -15191,6 +15191,7 @@
   "2126"
  ],
  "Stack Overflow": [
+  "ba330a23-206f-4b81-a389-1f46dd98d53c",
   "0b29a35f-382d-4119-8dfd-1c4ad9da3337",
   "ffd0f62d-2597-4506-a15a-f073dbaae590",
   "62b9499c-ced4-4a79-835c-41baffd0f0bd",
@@ -15229,8 +15230,7 @@
   "ab816818-65bf-497b-a765-d7c6250deb92",
   "36d88082-2c6e-437a-abae-0a265d2acd72",
   "744b8ec3-a144-4d46-b8f1-d7a80a534898",
-  "3e9f61bf-ac99-4dda-99be-643153e773f6",
-  "af995b78-ffc3-49a7-b34a-5591a8d4cc6c"
+  "3e9f61bf-ac99-4dda-99be-643153e773f6"
  ],
  "Stanko Tadi\u0107": [
   "https://muffinman.io/blog/show-page-titles-firefox-on-pinned-tabs/",
