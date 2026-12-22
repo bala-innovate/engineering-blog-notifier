@@ -1,5 +1,7 @@
 {
  ".NET": [
+  "https://devblogs.microsoft.com/dotnet/?p=61472",
+  "https://devblogs.microsoft.com/dotnet/?p=61450",
   "https://devblogs.microsoft.com/dotnet/?p=61437",
   "https://devblogs.microsoft.com/dotnet/?p=61396",
   "https://devblogs.microsoft.com/dotnet/?p=61404",
@@ -7,9 +9,7 @@
   "https://devblogs.microsoft.com/dotnet/?p=61359",
   "https://devblogs.microsoft.com/dotnet/?p=61302",
   "https://devblogs.microsoft.com/dotnet/?p=61276",
-  "https://devblogs.microsoft.com/dotnet/?p=61288",
-  "https://devblogs.microsoft.com/dotnet/?p=61260",
-  "https://devblogs.microsoft.com/dotnet/?p=61205"
+  "https://devblogs.microsoft.com/dotnet/?p=61288"
  ],
  "0xADADA": [
   "https://0xadada.pub/2024/06/23/the-disappearance-of-lived-time-film/",
@@ -1660,6 +1660,7 @@
   "https://medium.com/p/bf3aa4a715e5"
  ],
  "Databricks": [
+  "https://www.databricks.com/blog/insights-powered-diagnostics",
   "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
   "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
   "https://www.databricks.com/blog/production-ml-agentic-era-2026-review",
@@ -1668,8 +1669,7 @@
   "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
   "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
   "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
-  "https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one",
-  "https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks"
+  "https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one"
  ],
  "Dave Cheney": [
   "https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting",
@@ -1905,6 +1905,8 @@
   "https://discord.com/blog/discord-social-sdk-updates-integrations"
  ],
  "Docker": [
+  "https://www.docker.com/?p=96951",
+  "https://www.docker.com/?p=96948",
   "https://www.docker.com/?p=96883",
   "https://www.docker.com/?p=96848",
   "https://www.docker.com/?p=96838",
@@ -1912,9 +1914,7 @@
   "https://www.docker.com/?p=96590",
   "https://www.docker.com/?p=96627",
   "https://www.docker.com/?p=96595",
-  "https://www.docker.com/?p=96491",
-  "https://www.docker.com/?p=96403",
-  "https://www.docker.com/?p=96314"
+  "https://www.docker.com/?p=96491"
  ],
  "Domenico Luciani": [
   "https://domenicoluciani.com/2025/11/29/getting-started-with-open-telemetry.html",
@@ -2185,6 +2185,7 @@
   "evanmiller.org/news/go20150421"
  ],
  "Evil Martians": [
+  "https://evilmartians.com/chronicles/choosing-a-tech-stack-heres-what-ycs-top-100-use",
   "https://evilmartians.com/chronicles/4-questions-to-ask-before-fixing-an-ai-reviewers-findings-and-the-humanness-of-saying-no",
   "https://evilmartians.com/chronicles/3-things-to-protect-when-agents-are-writing-disposable-code",
   "https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site",
@@ -2203,8 +2204,7 @@
   "https://evilmartians.com/chronicles/why-engineers-should-come-to-the-sf-ruby-conference-in-2026",
   "https://evilmartians.com/chronicles/dont-get-burned-make-your-stripe-mrr-boring-and-correct",
   "https://evilmartians.com/chronicles/dont-bet-on-select-order-shuffle-your-rows-see-what-folds",
-  "https://evilmartians.com/chronicles/ai-makes-design-system-guardrails-mandatory-this-framework-delivers-them",
-  "https://evilmartians.com/chronicles/rails-hyperdrive-supercharged-agentic-development-for-rails"
+  "https://evilmartians.com/chronicles/ai-makes-design-system-guardrails-mandatory-this-framework-delivers-them"
  ],
  "Expedia": [
   "https://medium.com/p/6dae2ee92067",
@@ -6102,6 +6102,7 @@
   "https://hashrocket.com/blog/posts/nativewind-speeding-up-styling-in-react-native"
  ],
  "Hayden James": [
+  "https://linuxblog.io/?p=22836",
   "http://haydenjames.io/?p=1678",
   "https://linuxblog.io/?p=22293",
   "https://haydenjames.io/?p=7675",
@@ -6120,8 +6121,7 @@
   "http://haydenjames.io/?p=1765",
   "https://haydenjames.io/?p=10695",
   "http://haydenjames.io/?p=2339",
-  "https://linuxblog.io/?p=20926",
-  "https://linuxblog.io/?p=19535"
+  "https://linuxblog.io/?p=20926"
  ],
  "Helpshift": [
   "https://medium.com/p/08086a1da70b",
@@ -9636,7 +9636,6 @@
   "https://www.maptiler.com/news/2014/01/visual-georeferencing-in-maptiler-0-5-2"
  ],
  "Marcelo Rinesi": [
-  "https://blog.rinesi.com/2026/04/saint/index.html",
   "https://blog.rinesi.com/2026/04/ablative/index.html",
   "https://blog.rinesi.com/2026/04/industrial-secrets/index.html",
   "https://blog.rinesi.com/2026/04/pov/index.html",
@@ -9685,7 +9684,8 @@
   "https://blog.rinesi.com/2026/12/the-terrain-of-the-game/index.html",
   "https://blog.rinesi.com/2026/12/the-geometry-of-the-game/index.html",
   "https://blog.rinesi.com/2026/12/the-constancy-of-love/index.html",
-  "https://blog.rinesi.com/2026/12/in-the-cutting-room/index.html"
+  "https://blog.rinesi.com/2026/12/in-the-cutting-room/index.html",
+  "https://blog.rinesi.com/2026/12/the-deep-structure-of-etfs/index.html"
  ],
  "Marco Pivetta": [
   "https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/",
@@ -9823,6 +9823,7 @@
   "tag:blogger.com,1999:blog-3888382143307542639.post-649405965458119143"
  ],
  "Martin Fowler": [
+  "https://martinfowler.com/fragments/2026-12-21.html",
   "tag:martinfowler.com,2026-12-17:Owning-the-story-and-outsourcing-visuals-to-AI",
   "https://martinfowler.com/fragments/2026-12-15.html",
   "https://martinfowler.com/fragments/2026-12-05.html",
@@ -9849,7 +9850,6 @@
   "https://martinfowler.com/fragments/2026-09-24.html",
   "tag:martinfowler.com,2026-09-24:Healthy-Feedback",
   "https://martinfowler.com/articles/2026-dont-like-llms.html",
-  "https://martinfowler.com/fragments/2026-09-16.html",
   "tag:martinfowler.com,2026-09-15:Nail-the-Narrative",
   "tag:martinfowler.com,2026-09-09:Social-Media-Engagement--summer-2026",
   "tag:martinfowler.com,2026-09-08:Do-you-even-need-a-presentation-"
@@ -13125,16 +13125,16 @@
   "https://www.kodeco.com/ios/paths/object-oriented-programming"
  ],
  "Raymond Chen": [
+  "https://devblogs.microsoft.com/oldnewthing/?p=112968",
+  "https://devblogs.microsoft.com/oldnewthing/?p=112961",
+  "https://devblogs.microsoft.com/oldnewthing/?p=112959",
+  "https://devblogs.microsoft.com/oldnewthing/?p=112957",
   "https://devblogs.microsoft.com/oldnewthing/?p=112952",
   "https://devblogs.microsoft.com/oldnewthing/?p=112949",
   "https://devblogs.microsoft.com/oldnewthing/?p=112945",
   "https://devblogs.microsoft.com/oldnewthing/?p=112942",
   "https://devblogs.microsoft.com/oldnewthing/?p=112940",
-  "https://devblogs.microsoft.com/oldnewthing/?p=112938",
-  "https://devblogs.microsoft.com/oldnewthing/?p=112931",
-  "https://devblogs.microsoft.com/oldnewthing/?p=112926",
-  "https://devblogs.microsoft.com/oldnewthing/?p=112918",
-  "https://devblogs.microsoft.com/oldnewthing/?p=112913"
+  "https://devblogs.microsoft.com/oldnewthing/?p=112938"
  ],
  "Raymond Hettinger": [
   "http://rhettinger.wordpress.com/?p=134",
@@ -15748,10 +15748,10 @@
   "https://upcoder.com/20/cc-include-guidelines"
  ],
  "Thoughtbot": [
+  "https://thoughtbot.com/blog/100-companies-using-rails-in-2027",
   "https://thoughtbot.com/blog/giant-robots-podcast-ep-636-taking-the-ai-red-pill-with-josh-hart",
   "https://thoughtbot.com/blog/5-ai-predictions-for-2027-from-1-100-conversations-with-buyers",
-  "https://thoughtbot.com/blog/the-bike-shed-ep-512-code-review",
-  "https://thoughtbot.com/blog/are-ai-agents-changing-the-economics-of-software-abstraction"
+  "https://thoughtbot.com/blog/the-bike-shed-ep-512-code-review"
  ],
  "Thumbtack": [
   "https://medium.com/p/7a381b47c640",
