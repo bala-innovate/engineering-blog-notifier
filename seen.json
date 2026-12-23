@@ -563,21 +563,21 @@
   "tag:developer.android.com,2026-12-17:/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026",
   "tag:developer.android.com,2026-12-17:/blog/posts/time-based-garbage-collection-triggering",
   "tag:developer.android.com,2026-12-16:/blog/posts/notes-from-google-play-2026",
-  "tag:developer.android.com,2026-12-15:/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
   "tag:developer.android.com,2026-12-15:/blog/posts/jetpack-compose-performance-skill-ai-agent",
+  "tag:developer.android.com,2026-12-15:/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
   "tag:developer.android.com,2026-12-15:/blog/posts/androidx-biometric-libraries-jetpack-compose-android",
   "tag:developer.android.com,2026-12-10:/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today",
-  "tag:developer.android.com,2026-12-09:/blog/posts/migrate-views-ui-to-jetpack-compose",
   "tag:developer.android.com,2026-12-09:/blog/posts/opinionated-build-guidance-for-large-projects",
+  "tag:developer.android.com,2026-12-09:/blog/posts/migrate-views-ui-to-jetpack-compose",
   "tag:developer.android.com,2026-12-08:/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api",
   "tag:developer.android.com,2026-12-07:/blog/posts/porter-cut-anrs-memory-use-profiling-manager",
   "tag:developer.android.com,2026-12-04:/blog/posts/the-first-beta-of-android-18",
   "tag:developer.android.com,2026-12-03:/blog/posts/android-17-qpr-2-is-live-in-aosp",
   "tag:developer.android.com,2026-12-02:/blog/posts/vulkan-high-performance-android-gaming",
   "tag:developer.android.com,2026-11-19:/blog/posts/android-developer-verification-2027",
-  "tag:developer.android.com,2026-11-18:/blog/posts/google-play-adaptive-quality-standards",
   "tag:developer.android.com,2026-11-18:/blog/posts/elevating-game-quality-foldables-large-screens-google-play",
   "tag:developer.android.com,2026-11-18:/blog/posts/jetpack-compose-november-2026-release",
+  "tag:developer.android.com,2026-11-18:/blog/posts/google-play-adaptive-quality-standards",
   "tag:developer.android.com,2026-11-17:/blog/posts/ship-smarter-keep-rules-unblock-dex-optimization",
   "tag:developer.android.com,2026-11-16:/blog/posts/beyond-the-app-google-play-buyer-reach"
  ],
@@ -1402,6 +1402,7 @@
   "https://engineering.clever.com/?p=154"
  ],
  "Cloudflare": [
+  "01MAJ6J2FRJKHAMR2R7EGAATC3",
   "01MAFQBDWXXVWJMYWVG0KB51M4",
   "01MAFFS3HNHHXBQHWDFYYGRXT0",
   "01MAFBE9Y3Q6P5T5T6T1D3RJBV",
@@ -1420,10 +1421,10 @@
   "01M9E1GQ89DDRC93M5F61XSVZG",
   "01M992J6W8J9NDKMKK6VP06R2N",
   "01M8VY9KRYF49Y5TK1GZGQQ4RY",
-  "01M9BAS3A39BVKQEGXYXT8J8KX",
-  "01M8XVW93E0KAJH0HTD8QVZM69"
+  "01M9BAS3A39BVKQEGXYXT8J8KX"
  ],
  "Codrops": [
+  "https://tympanus.net/codrops/?p=133114",
   "https://tympanus.net/codrops/?p=132513",
   "https://tympanus.net/codrops/?p=131276",
   "https://tympanus.net/codrops/?p=131629",
@@ -1432,8 +1433,7 @@
   "https://tympanus.net/codrops/?p=131217",
   "https://tympanus.net/codrops/?p=128499",
   "https://tympanus.net/codrops/?p=127033",
-  "https://tympanus.net/codrops/?p=127337",
-  "https://tympanus.net/codrops/?p=130366"
+  "https://tympanus.net/codrops/?p=127337"
  ],
  "Confluent": [
   "https://www.confluent.io/blog/your-business-always-current-wherever-it-runs/",
@@ -1660,6 +1660,7 @@
   "https://medium.com/p/bf3aa4a715e5"
  ],
  "Databricks": [
+  "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
   "https://www.databricks.com/blog/insights-powered-diagnostics",
   "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
   "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
@@ -1668,8 +1669,7 @@
   "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
   "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
   "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
-  "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
-  "https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one"
+  "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia"
  ],
  "Dave Cheney": [
   "https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting",
@@ -1995,6 +1995,7 @@
   "https://drewdevault.com/blog/No-Billionares-at-FOSDEM-please/"
  ],
  "Dropbox": [
+  "https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp",
   "https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark",
   "https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi",
   "https://dropbox.tech/machine-learning/how-two-engineer-side-projects-became-the-agent-taking-action-inside-dropbox",
@@ -2003,8 +2004,7 @@
   "https://dropbox.tech/culture/learnings-from-deploying-ai-at-company-scale",
   "https://dropbox.tech/developers/new-dropbox-api-documentation",
   "https://dropbox.tech/security/how-our-inhouse-auditor-tests-cookie-behavior-across-hundreds-of-web-surfaces",
-  "https://dropbox.tech/infrastructure/improving-infrastructure-efficiency-for-growing-demand-in-the-age-of-ai",
-  "https://dropbox.tech/infrastructure/how-our-universal-content-processing-platform-riviera-evolved-for-ai-and-beyond"
+  "https://dropbox.tech/infrastructure/improving-infrastructure-efficiency-for-growing-demand-in-the-age-of-ai"
  ],
  "Ebay": [
   "https://www.ebayinc.com/stories/news/ebay-and-mayor-bagwell-announce-waterless-design-data-center-in-carson-city/",
@@ -2185,6 +2185,7 @@
   "evanmiller.org/news/go20150421"
  ],
  "Evil Martians": [
+  "https://evilmartians.com/chronicles/i-vibe-coded-a-65-dollar-t-800-that-hunts-santa-using-jev-and-an-esp32",
   "https://evilmartians.com/chronicles/choosing-a-tech-stack-heres-what-ycs-top-100-use",
   "https://evilmartians.com/chronicles/4-questions-to-ask-before-fixing-an-ai-reviewers-findings-and-the-humanness-of-saying-no",
   "https://evilmartians.com/chronicles/3-things-to-protect-when-agents-are-writing-disposable-code",
@@ -2203,8 +2204,7 @@
   "https://evilmartians.com/chronicles/the-agents-on-rails-files-designing-black-box-evals-for-coding-agents",
   "https://evilmartians.com/chronicles/why-engineers-should-come-to-the-sf-ruby-conference-in-2026",
   "https://evilmartians.com/chronicles/dont-get-burned-make-your-stripe-mrr-boring-and-correct",
-  "https://evilmartians.com/chronicles/dont-bet-on-select-order-shuffle-your-rows-see-what-folds",
-  "https://evilmartians.com/chronicles/ai-makes-design-system-guardrails-mandatory-this-framework-delivers-them"
+  "https://evilmartians.com/chronicles/dont-bet-on-select-order-shuffle-your-rows-see-what-folds"
  ],
  "Expedia": [
   "https://medium.com/p/6dae2ee92067",
@@ -15192,6 +15192,7 @@
   "2126"
  ],
  "Stack Overflow": [
+  "064ef7fa-b026-487a-a9b1-de9f70770bc3",
   "98b82a2d-0dce-488e-9693-6926338d6bf0",
   "ba330a23-206f-4b81-a389-1f46dd98d53c",
   "0b29a35f-382d-4119-8dfd-1c4ad9da3337",
@@ -15230,8 +15231,7 @@
   "fbc0f8b8-fad5-49c5-b515-a7ab8cf42768",
   "71ac000b-6ddd-42a0-8c20-0f525b414eb0",
   "ab816818-65bf-497b-a765-d7c6250deb92",
-  "36d88082-2c6e-437a-abae-0a265d2acd72",
-  "744b8ec3-a144-4d46-b8f1-d7a80a534898"
+  "36d88082-2c6e-437a-abae-0a265d2acd72"
  ],
  "Stanko Tadi\u0107": [
   "https://muffinman.io/blog/show-page-titles-firefox-on-pinned-tabs/",
