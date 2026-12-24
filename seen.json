@@ -1679,6 +1679,7 @@
   "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia"
  ],
  "Dave Cheney": [
+  "https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x",
   "https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting",
   "https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline",
   "https://dave.cheney.net/2026/12/06/please-excuse-our-mess",
@@ -1697,8 +1698,7 @@
   "https://dave.cheney.net/?p=4041",
   "https://dave.cheney.net/?p=3936",
   "https://dave.cheney.net/?p=3897",
-  "https://dave.cheney.net/?p=3894",
-  "https://dave.cheney.net/?p=3882"
+  "https://dave.cheney.net/?p=3894"
  ],
  "David Walsh": [
   "https://davidwalsh.name/?p=27898",
@@ -5683,6 +5683,7 @@
   "https://www.gosquared.com/blog/?p=10129"
  ],
  "Grab": [
+  "https://engineering.grab.com/canary-rollout",
   "https://engineering.grab.com/part-1-grading-an-analytics-agent",
   "https://engineering.grab.com/art-of-sending-less",
   "https://engineering.grab.com/part-2-ads-simulation-blogpost",
@@ -5691,8 +5692,7 @@
   "https://engineering.grab.com/how-grab-built-scarlet-blog",
   "https://engineering.grab.com/shared-merchant-data-service",
   "https://engineering.grab.com/app-stability-at-scale-with-a-layered-defense",
-  "https://engineering.grab.com/grabmart-data-for-faster-disease-outbreak-detection",
-  "https://engineering.grab.com/price-sensitivity-profiling-using-llm"
+  "https://engineering.grab.com/grabmart-data-for-faster-disease-outbreak-detection"
  ],
  "Graham King": [
   "https://darkcoding.net/software/personal-ai-evals-aug-2025/",
