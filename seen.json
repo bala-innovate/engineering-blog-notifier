@@ -737,6 +737,7 @@
   "https://lucumr.pocoo.org/2026/9/12/pdoom/"
  ],
  "Artsy": [
+  "https://artsy.github.io/blog/2026/12/21/making-image-processing-faster/",
   "https://artsy.github.io/blog/2026/10/26/going-all-in-on-ai-agents-for-five-weeks/",
   "https://artsy.github.io/blog/2026/01/09/artsy-mobile-2025-wrapped/",
   "https://artsy.github.io/blog/2024/03/07/nextjs-at-artsy-retrospective/",
@@ -745,8 +746,7 @@
   "https://artsy.github.io/blog/2023/02/10/mongo-geospatial-queries/",
   "https://artsy.github.io/blog/2022/09/07/quick-tips-to-speed-up-ci/",
   "https://artsy.github.io/blog/2022/08/23/getting-around-7-day-cookie/",
-  "https://artsy.github.io/blog/2022/05/09/deprecating-kaws/",
-  "https://artsy.github.io/blog/2022/04/13/stepping-out-of-the-knowledge-zone/"
+  "https://artsy.github.io/blog/2022/05/09/deprecating-kaws/"
  ],
  "Atlassian": [
   "https://www.atlassian.com/blog/?p=81183",
@@ -10215,6 +10215,7 @@
   "http://www.mattwarren.org/2014/06/05/roslyn-code-base-performance-lessons-part-1"
  ],
  "Matthew Green": [
+  "http://blog.cryptographyengineering.com/?p=9741",
   "http://blog.cryptographyengineering.com/?p=9692",
   "http://blog.cryptographyengineering.com/?p=9547",
   "http://blog.cryptographyengineering.com/?p=9463",
@@ -10223,8 +10224,7 @@
   "http://blog.cryptographyengineering.com/?p=9203",
   "http://blog.cryptographyengineering.com/?p=9053",
   "http://blog.cryptographyengineering.com/?p=8930",
-  "http://blog.cryptographyengineering.com/?p=7558",
-  "http://blog.cryptographyengineering.com/?p=8728"
+  "http://blog.cryptographyengineering.com/?p=7558"
  ],
  "Medium": [
   "https://medium.com/p/bd7ed791be14",
@@ -14782,8 +14782,14 @@
   "https://shopify.engineering/activemerchant-version-1-9-released"
  ],
  "SitePoint": [
+  "https://www.sitepoint.com/how-to-build-a-content-quality-assurance-workflow-for-saas-websites/",
+  "https://www.sitepoint.com/how-to-build-mcp-tools-chatgpt-can-use-safely/",
+  "https://www.sitepoint.com/from-prompt-to-production-preparing-ai-generated-images-for-the-web-with-python/",
   "https://www.sitepoint.com/gpt-6-3-astra-prompts/",
+  "https://www.sitepoint.com/keyset-pagination-in-postgresql-and-node-js-stable-cursors-that-stay-fast/",
   "https://www.sitepoint.com/best-hr-software-companies/",
+  "https://www.sitepoint.com/find-the-exact-field-where-users-give-up-on-your-form-ga4-field-events-without-collecting-pii/",
+  "https://www.sitepoint.com/which-page-templates-fail-core-web-vitals-a-per-template-report-with-the-crux-history-api/",
   "https://www.sitepoint.com/find-internal-links-that-point-at-redirects-and-fix-them-in-bulk-with-node-js/",
   "https://www.sitepoint.com/how-to-integrate-weather-data-apis-into-modern-web-applications/",
   "https://www.sitepoint.com/build-an-seo-content-agent-with-human-approval-gates/",
@@ -14800,7 +14806,9 @@
   "https://www.sitepoint.com/nextjs-16-5-updatetag-vs-revalidatetag-use-cache-remote/",
   "https://www.sitepoint.com/how-to-send-large-files-by-email-gmail-and-outlook-limits-and-what-to-do-instead/",
   "https://www.sitepoint.com/how-to-integrate-ai-skin-analysis-and-virtual-try-on-into-web-applications-using-apis/",
+  "https://www.sitepoint.com/how-to-show-verified-certifications-on-your-developer-portfolio/",
   "https://www.sitepoint.com/minicpm-ocr-parser-and-verifier/",
+  "https://www.sitepoint.com/why-medical-device-makers-need-to-maintain-an-sbom-after-release/",
   "https://www.sitepoint.com/react-setstate-same-value-re-render-bailout/",
   "https://www.sitepoint.com/automating-html-to-epub-conversion-clean-input-an-api-client-with-retries-and-real-validation/",
   "https://www.sitepoint.com/how-to-integrate-mcp-servers-into-existing-saas-applications/",
@@ -14873,15 +14881,7 @@
   "https://www.sitepoint.com/how-sd-card-photo-and-video-recovery-works-a-practical-guide-with-a-jpeg-carving-example/",
   "https://www.sitepoint.com/how-to-add-idempotency-keys-to-a-node-js-api-with-postgresql/",
   "https://www.sitepoint.com/a-practical-guide-to-browser-developer-tools-for-debugging-and-improving-websites/",
-  "https://www.sitepoint.com/top-10-black-friday-deals-designers-agencies/",
-  "https://www.sitepoint.com/why-the-agent-isn-t-the-hard-part-where-developers-go-wrong-with-agentic-workflows/",
-  "https://www.sitepoint.com/how-to-build-conference-talk-slides-with-ai-without-looking-generic/",
-  "https://www.sitepoint.com/your-pose-model-gives-you-coordinates-not-meaning/",
-  "https://www.sitepoint.com/designing-apps-for-ai-glasses-6-checks-developers-should-make-before-shipping/",
-  "https://www.sitepoint.com/how-to-add-ai-facial-expression-editing-to-your-video-pipeline-2026/",
-  "https://www.sitepoint.com/working-with-eps-files-today-a-practical-guide-for-designers-and-developers/",
-  "https://www.sitepoint.com/story-first-tools-second-a-practical-workflow-for-ai-generated-short-dramas/",
-  "https://www.sitepoint.com/webhooks-best-practices-before-you-ship/"
+  "https://www.sitepoint.com/top-10-black-friday-deals-designers-agencies/"
  ],
  "Skyscanner": [
   "https://medium.com/p/655167a49d2f",
@@ -15199,6 +15199,8 @@
   "2126"
  ],
  "Stack Overflow": [
+  "baa31ede-3af5-474e-b060-70dd536c4528",
+  "20cf7032-a4a3-48a2-94aa-ef9b0de42c1c",
   "064ef7fa-b026-487a-a9b1-de9f70770bc3",
   "98b82a2d-0dce-488e-9693-6926338d6bf0",
   "ba330a23-206f-4b81-a389-1f46dd98d53c",
@@ -15236,9 +15238,7 @@
   "776832c8-f8d2-4edd-9692-8634e675d611",
   "4bffa630-54f8-412c-8fb9-5a1e2fedfd94",
   "fbc0f8b8-fad5-49c5-b515-a7ab8cf42768",
-  "71ac000b-6ddd-42a0-8c20-0f525b414eb0",
-  "ab816818-65bf-497b-a765-d7c6250deb92",
-  "36d88082-2c6e-437a-abae-0a265d2acd72"
+  "71ac000b-6ddd-42a0-8c20-0f525b414eb0"
  ],
  "Stanko Tadi\u0107": [
   "https://muffinman.io/blog/show-page-titles-firefox-on-pinned-tabs/",
