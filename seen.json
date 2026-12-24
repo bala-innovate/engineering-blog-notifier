@@ -1968,6 +1968,7 @@
   "http://dragan.rocks/articles/22/Clojure-Sound-4-Ctrl-Left-Pedal"
  ],
  "Drew DeVault": [
+  "https://drewdevault.com/blog/Sneakernet-at-40c3/",
   "https://drewdevault.com/blog/A-weird-little-terminal/",
   "https://drewdevault.com/blog/Introducing-sneakernet/",
   "https://drewdevault.com/blog/Why-is-HN-like-that/",
@@ -1998,8 +1999,7 @@
   "https://drewdevault.com/blog/Stop-externalizing-your-costs-on-me/",
   "https://drewdevault.com/blog/On-intellectual-property/",
   "https://drewdevault.com/blog/Transparency-and-governance-FOSDEM/",
-  "https://drewdevault.com/blog/FOSDEM-protest/",
-  "https://drewdevault.com/blog/No-Billionares-at-FOSDEM-please/"
+  "https://drewdevault.com/blog/FOSDEM-protest/"
  ],
  "Dropbox": [
   "https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp",
@@ -6109,6 +6109,7 @@
   "https://hashrocket.com/blog/posts/nativewind-speeding-up-styling-in-react-native"
  ],
  "Hayden James": [
+  "https://linuxblog.io/?p=22870",
   "https://linuxblog.io/?p=22855",
   "https://linuxblog.io/?p=22840",
   "https://linuxblog.io/?p=22836",
@@ -6127,8 +6128,7 @@
   "https://haydenjames.io/?p=17221",
   "https://linuxblog.io/?p=19437",
   "https://haydenjames.io/?p=13210",
-  "http://haydenjames.io/?p=1765",
-  "https://haydenjames.io/?p=10695"
+  "http://haydenjames.io/?p=1765"
  ],
  "Helpshift": [
   "https://medium.com/p/08086a1da70b",
@@ -8929,11 +8929,11 @@
   "http://lambda-the-ultimate.org/ltu-blockchain-plt-thinktank"
  ],
  "Laravel": [
+  "https://laravel-news.com/laravel-13-49-0",
+  "https://laravel-news.com/picophp-package-manager",
   "https://laravel-news.com/oxleaf-laravel-rust-cms",
   "https://laravel-news.com/laravel-rust-go-0-5-0",
-  "https://laravel-news.com/laravel-rust-go-ai-sdk",
-  "https://laravel-news.com/laravel-rust-release-notifications",
-  "https://laravel-news.com/pest-5-5-0"
+  "https://laravel-news.com/laravel-rust-go-ai-sdk"
  ],
  "Larry Land": [
   "https://lg.io/2016/10/12/cloudy-gamer-playing-overwatch-on-azures-new-monster-gpu-instances.html",
@@ -9228,6 +9228,7 @@
   "https://lea.verou.me/blog/2026/nudeps/"
  ],
  "Lerner Consulting Blog": [
+  "https://lernerpython.com/2026/12/23/python-nonlocal-changing-enclosing-function-variables-in-closures/",
   "https://lernerpython.com/2026/12/20/python-dateparser-returning-timezone-aware-datetimes/",
   "https://lernerpython.com/2026/12/15/parsing-date-strings-in-python-strptime-vs-dateparser/",
   "https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/",
@@ -9236,8 +9237,7 @@
   "https://lernerpython.com/2026/12/11/python-timezone-conversion-using-astimezone-with-zoneinfo/",
   "https://lernerpython.com/2026/12/10/list-all-time-zones-in-python-with-zoneinfo-available-timezones/",
   "https://lernerpython.com/2026/12/09/python-time-zones-making-a-datetime-aware-with-zoneinfo/",
-  "https://lernerpython.com/2026/12/08/python-time-zones-creating-an-aware-datetime-with-timezone-utc/",
-  "https://lernerpython.com/2026/12/07/python-datetime-datetime-getting-the-current-date-and-time/"
+  "https://lernerpython.com/2026/12/08/python-time-zones-creating-an-aware-datetime-with-timezone-utc/"
  ],
  "Life Plus Linux": [
   "tag:blogger.com,1999:blog-6272733848189485006.post-3094632893629608548",
@@ -9368,16 +9368,16 @@
   "https://loige.co/writing-middlewares-for-rust-lambda-functions/"
  ],
  "Lyft": [
+  "https://medium.com/p/bf18dbdda78b",
+  "https://medium.com/p/7cde95d9e4bb",
+  "https://medium.com/p/8969771ce6a8",
+  "https://medium.com/p/0d0dfe230422",
+  "https://medium.com/p/b0d2f924a224",
+  "https://medium.com/p/79ffa5239709",
+  "https://medium.com/p/521922ab7c57",
   "https://medium.com/p/bf431e5470c9",
   "https://medium.com/p/6bd3125410b6",
-  "https://medium.com/p/930724add57a",
-  "https://medium.com/p/ac6a1aa221b7",
-  "https://medium.com/p/75ff9f136024",
-  "https://medium.com/p/b6a461e16f2a",
-  "https://medium.com/p/c69dddadb115",
-  "https://medium.com/p/1edc53e0fd5f",
-  "https://medium.com/p/5be3efbc82ea",
-  "https://medium.com/p/36f20246d250"
+  "https://medium.com/p/930724add57a"
  ],
  "MapTiler": [
   "https://www.maptiler.com/news/2026/12/map-the-mountains-in-more-detail",
@@ -11072,6 +11072,7 @@
   "https://nikola-breznjak.com/blog/?p=4823"
  ],
  "Nordic APIs": [
+  "https://nordicapis.com/?p=24719",
   "https://nordicapis.com/?p=24679",
   "https://nordicapis.com/?p=24615",
   "https://nordicapis.com/?p=24685",
@@ -11080,8 +11081,7 @@
   "https://nordicapis.com/?p=24701",
   "https://nordicapis.com/?p=24577",
   "https://nordicapis.com/?p=24713",
-  "https://nordicapis.com/?p=24558",
-  "https://nordicapis.com/?p=24662"
+  "https://nordicapis.com/?p=24558"
  ],
  "Novoda": [
   "https://novoda.com/?p=10414",
@@ -13162,27 +13162,27 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
+  "https://realpython.com/ai-benchmark-hy4-1-flash/",
+  "https://realpython.com/quizzes/python-beginner-tips-video/",
+  "https://realpython.com/quizzes/python-pydantic/",
+  "https://realpython.com/python-modulo-string-formatting/",
+  "https://realpython.com/django-todo-lists/",
+  "https://realpython.com/python-zip-import/",
+  "https://realpython.com/null-in-python/",
+  "https://realpython.com/ai-agent-memory/",
+  "https://realpython.com/python-zipapp/",
+  "https://realpython.com/python-multiple-constructors/",
   "https://realpython.com/python-all/",
   "https://realpython.com/python-pretty-print/",
-  "https://realpython.com/python-zip-import/",
-  "https://realpython.com/python-modulo-string-formatting/",
-  "https://realpython.com/python-multiple-constructors/",
-  "https://realpython.com/django-todo-lists/",
-  "https://realpython.com/ai-agent-memory/",
-  "https://realpython.com/null-in-python/",
-  "https://realpython.com/python-zipapp/",
-  "https://realpython.com/platformer-python-arcade/",
-  "https://realpython.com/quizzes/lru-cache-python/",
   "https://realpython.com/quizzes/null-in-python/",
   "https://realpython.com/quizzes/ai-agent-memory/",
+  "https://realpython.com/quizzes/lru-cache-python/",
   "https://realpython.com/courses/creating-hash-table-python-tdd/",
-  "https://realpython.com/quizzes/creating-hash-table-python-tdd/",
   "https://realpython.com/quizzes/python-urllib-request/",
+  "https://realpython.com/quizzes/creating-hash-table-python-tdd/",
   "https://realpython.com/quizzes/python-datetime/",
   "https://realpython.com/quizzes/ai-red-teaming/",
   "https://realpython.com/quizzes/asynchronous-tasks-with-django-and-celery/",
-  "https://realpython.com/quizzes/django-migrations-a-primer/",
-  "https://realpython.com/quizzes/python-continuous-integration/",
   "https://realpython.com/podcasts/rpp/323/",
   "https://realpython.com/courses/understanding-python-namespace-packages/",
   "https://realpython.com/podcasts/rpp/322/",
@@ -13553,6 +13553,7 @@
   "tag:ruslanspivak.com,2015-03-09:/lsbaws-part1/"
  ],
  "Rust": [
+  "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
   "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
   "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
   "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
@@ -13561,8 +13562,7 @@
   "https://blog.rust-lang.org/2026/11/11/gsoc-2026-results/",
   "https://blog.rust-lang.org/2026/11/03/Rustup-1.29.3/",
   "https://blog.rust-lang.org/2026/10/26/how-to-fund-rust-contributors/",
-  "https://blog.rust-lang.org/2026/10/20/Rustup-1.29.2/",
-  "https://blog.rust-lang.org/2026/10/15/Rust-1.99.1/"
+  "https://blog.rust-lang.org/2026/10/20/Rustup-1.29.2/"
  ],
  "Sam Saffron": [
   "discuss.samsaffron.com-post-16763",
@@ -14784,6 +14784,9 @@
  "SitePoint": [
   "https://www.sitepoint.com/gpt-6-3-astra-prompts/",
   "https://www.sitepoint.com/best-hr-software-companies/",
+  "https://www.sitepoint.com/find-internal-links-that-point-at-redirects-and-fix-them-in-bulk-with-node-js/",
+  "https://www.sitepoint.com/how-to-integrate-weather-data-apis-into-modern-web-applications/",
+  "https://www.sitepoint.com/build-an-seo-content-agent-with-human-approval-gates/",
   "https://www.sitepoint.com/gemini-4-neon-pricing-limits-when-to-choose/",
   "https://www.sitepoint.com/google-antigravity-agent-first-development-explained/",
   "https://www.sitepoint.com/migrate-gemini-cli-to-antigravity-cli/",
@@ -14803,6 +14806,7 @@
   "https://www.sitepoint.com/how-to-integrate-mcp-servers-into-existing-saas-applications/",
   "https://www.sitepoint.com/the-hidden-developer-job-market-search-career-pages-then-prepare-for-the-interview/",
   "https://www.sitepoint.com/prototype-a-brand-palette-with-a-free-ai-image-editor-then-make-it-accessible-in-code/",
+  "https://www.sitepoint.com/stop-building-to-do-apps-turn-a-real-job-ticket-into-a-portfolio-project-with-python/",
   "https://www.sitepoint.com/build-a-transparent-lead-scoring-model-with-postgresql-and-python/",
   "https://www.sitepoint.com/how-to-present-an-architecture-decision-to-your-team-a-slide-by-slide-guide-for-developers/",
   "https://www.sitepoint.com/how-to-build-chat-and-voice-shopping-into-your-online-store/",
@@ -14877,11 +14881,7 @@
   "https://www.sitepoint.com/how-to-add-ai-facial-expression-editing-to-your-video-pipeline-2026/",
   "https://www.sitepoint.com/working-with-eps-files-today-a-practical-guide-for-designers-and-developers/",
   "https://www.sitepoint.com/story-first-tools-second-a-practical-workflow-for-ai-generated-short-dramas/",
-  "https://www.sitepoint.com/webhooks-best-practices-before-you-ship/",
-  "https://www.sitepoint.com/what-is-bio-tagging-and-how-to-use-it-for-document-ai-training-data/",
-  "https://www.sitepoint.com/what-to-check-before-adding-a-tripo-model-to-a-website/",
-  "https://www.sitepoint.com/how-to-test-android-apps-on-windows-a-practical-guide-to-emulators-and-apk-testing/",
-  "https://www.sitepoint.com/how-developers-can-detect-fake-payment-gateways-and-build-secure-checkout-integrations/"
+  "https://www.sitepoint.com/webhooks-best-practices-before-you-ship/"
  ],
  "Skyscanner": [
   "https://medium.com/p/655167a49d2f",
@@ -15732,6 +15732,7 @@
   "https://www.thecodedself.com/A-Caution-On-Superfluous-Code/"
  ],
  "The Daily WTF": [
+  "https://thedailywtf.com/articles/a-valid-gift",
   "https://thedailywtf.com/articles/reading-many-pages",
   "https://thedailywtf.com/articles/zero-purpose",
   "https://thedailywtf.com/articles/direct-insult",
@@ -15745,8 +15746,7 @@
   "https://thedailywtf.com/articles/if-we-make-it-through-december",
   "https://thedailywtf.com/articles/monitoring-the-colorful-situation",
   "https://thedailywtf.com/articles/two-turns-around-the-block",
-  "https://thedailywtf.com/articles/order-up",
-  "https://thedailywtf.com/articles/cleanup-in-the-breakroom"
+  "https://thedailywtf.com/articles/order-up"
  ],
  "Thomas Young": [
   "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures",
@@ -16068,6 +16068,7 @@
   "https://engineering.tumblr.com/post/733445594295762944"
  ],
  "Twilio": [
+  "https://www.twilio.com/en-us/blog/insights/what-the-nsa-s-post-quantum-advisory-means--and-how-twilio-is-st",
   "https://www.twilio.com/en-us/blog/partners/spotlights/twilio-joins-poppy-design-partner",
   "https://www.twilio.com/en-us/blog/developers/tutorials/integrations/build-proactive-ai-voice-agent-openclaw-twilio-conversation-relay-amd-csharp",
   "https://www.twilio.com/en-us/blog/developers/best-practices/verify-comprehensive-engine-experience-fraud",
@@ -16096,8 +16097,7 @@
   "https://www.twilio.com/en-us/blog/how-to-enable-mms-on-iphone",
   "https://www.twilio.com/en-us/blog/insights/compliance/opt-in-opt-out-text-messages",
   "https://www.twilio.com/en-us/blog/mms-messages-not-sending",
-  "https://www.twilio.com/en-us/blog/insights/sms-marketing-for-beginners",
-  "https://www.twilio.com/en-us/blog/developers/tutorials/product/conversation-relay-graceful-ai-to-human-handoff"
+  "https://www.twilio.com/en-us/blog/insights/sms-marketing-for-beginners"
  ],
  "Una Kravets": [
   "https://una.im/modern-css-theming/",
