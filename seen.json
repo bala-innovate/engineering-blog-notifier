@@ -13162,27 +13162,27 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
+  "https://realpython.com/ai-news-weekly-2026-12-25/",
+  "https://realpython.com/quizzes/python-bindings-overview/",
+  "https://realpython.com/quizzes/python-magic-methods/",
+  "https://realpython.com/python-lbyl-vs-eafp/",
+  "https://realpython.com/python-is-identity-vs-equality/",
+  "https://realpython.com/python-profiling/",
   "https://realpython.com/ai-benchmark-hy4-1-flash/",
-  "https://realpython.com/quizzes/python-beginner-tips-video/",
+  "https://realpython.com/python-tuple/",
+  "https://realpython.com/if-name-main-python/",
+  "https://realpython.com/docker-continuous-integration/",
+  "https://realpython.com/django-pytest-fixtures/",
+  "https://realpython.com/python-generate-qr-code/",
   "https://realpython.com/quizzes/python-pydantic/",
-  "https://realpython.com/python-modulo-string-formatting/",
-  "https://realpython.com/django-todo-lists/",
-  "https://realpython.com/python-zip-import/",
-  "https://realpython.com/null-in-python/",
-  "https://realpython.com/ai-agent-memory/",
-  "https://realpython.com/python-zipapp/",
-  "https://realpython.com/python-multiple-constructors/",
-  "https://realpython.com/python-all/",
-  "https://realpython.com/python-pretty-print/",
+  "https://realpython.com/quizzes/python-beginner-tips-video/",
   "https://realpython.com/quizzes/null-in-python/",
-  "https://realpython.com/quizzes/ai-agent-memory/",
   "https://realpython.com/quizzes/lru-cache-python/",
+  "https://realpython.com/quizzes/ai-agent-memory/",
   "https://realpython.com/courses/creating-hash-table-python-tdd/",
-  "https://realpython.com/quizzes/python-urllib-request/",
   "https://realpython.com/quizzes/creating-hash-table-python-tdd/",
-  "https://realpython.com/quizzes/python-datetime/",
+  "https://realpython.com/quizzes/python-urllib-request/",
   "https://realpython.com/quizzes/ai-red-teaming/",
-  "https://realpython.com/quizzes/asynchronous-tasks-with-django-and-celery/",
   "https://realpython.com/podcasts/rpp/323/",
   "https://realpython.com/courses/understanding-python-namespace-packages/",
   "https://realpython.com/podcasts/rpp/322/",
@@ -14782,6 +14782,8 @@
   "https://shopify.engineering/activemerchant-version-1-9-released"
  ],
  "SitePoint": [
+  "https://www.sitepoint.com/practical-ways-ai-tools-are-changing-online-education-and-skill-development/",
+  "https://www.sitepoint.com/how-to-write-a-technical-brief-for-an-outsourced-web-app-build/",
   "https://www.sitepoint.com/how-to-build-a-content-quality-assurance-workflow-for-saas-websites/",
   "https://www.sitepoint.com/how-to-build-mcp-tools-chatgpt-can-use-safely/",
   "https://www.sitepoint.com/from-prompt-to-production-preparing-ai-generated-images-for-the-web-with-python/",
@@ -14879,9 +14881,7 @@
   "https://www.sitepoint.com/add-human-approval-to-your-langgraph-agent-interrupts-risk-scoring-and-rollback/",
   "https://www.sitepoint.com/selling-digital-products-from-your-own-site-what-developers-and-designers-need-to-get-right/",
   "https://www.sitepoint.com/how-sd-card-photo-and-video-recovery-works-a-practical-guide-with-a-jpeg-carving-example/",
-  "https://www.sitepoint.com/how-to-add-idempotency-keys-to-a-node-js-api-with-postgresql/",
-  "https://www.sitepoint.com/a-practical-guide-to-browser-developer-tools-for-debugging-and-improving-websites/",
-  "https://www.sitepoint.com/top-10-black-friday-deals-designers-agencies/"
+  "https://www.sitepoint.com/how-to-add-idempotency-keys-to-a-node-js-api-with-postgresql/"
  ],
  "Skyscanner": [
   "https://medium.com/p/655167a49d2f",
@@ -15732,6 +15732,7 @@
   "https://www.thecodedself.com/A-Caution-On-Superfluous-Code/"
  ],
  "The Daily WTF": [
+  "https://thedailywtf.com/articles/national-lampoon-s-christmas-in-the-server-room-4",
   "https://thedailywtf.com/articles/a-valid-gift",
   "https://thedailywtf.com/articles/reading-many-pages",
   "https://thedailywtf.com/articles/zero-purpose",
@@ -15745,8 +15746,7 @@
   "https://thedailywtf.com/articles/constant-static",
   "https://thedailywtf.com/articles/if-we-make-it-through-december",
   "https://thedailywtf.com/articles/monitoring-the-colorful-situation",
-  "https://thedailywtf.com/articles/two-turns-around-the-block",
-  "https://thedailywtf.com/articles/order-up"
+  "https://thedailywtf.com/articles/two-turns-around-the-block"
  ],
  "Thomas Young": [
   "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures",
