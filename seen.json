@@ -1633,6 +1633,7 @@
   "https://danluu.com/randomize-hn/"
  ],
  "Daniel Doubrovkine (dB.)": [
+  "https://code.dblock.org/2026/12/25/sweeping-weekly-for-slow-github-actions-ci",
   "https://code.dblock.org/2026/12/20/using-ai-to-auto-update-my-github-public-profile",
   "https://code.dblock.org/2026/12/13/sharing-a-database-between-github-actions-job-runs",
   "https://code.dblock.org/2026/12/12/eating-the-backlog-of-a-15-year-old-jenkins-plugin",
@@ -1651,8 +1652,7 @@
   "https://code.dblock.org/2026/11/12/releases-as-code",
   "https://code.dblock.org/2026/11/10/how-i-learned-to-use-copilot-sessions-400-million-tokens-later",
   "https://code.dblock.org/2026/11/07/releasing-ruby-gems-with-oidc-and-github-actions",
-  "https://code.dblock.org/2026/11/06/linting-both-prose-and-embedded-code-with-rubocop",
-  "https://code.dblock.org/2026/11/04/distributing-a-rust-app-everywhere"
+  "https://code.dblock.org/2026/11/06/linting-both-prose-and-embedded-code-with-rubocop"
  ],
  "Daniel Schmidt": [
   "https://medium.com/p/825e6dedf46d",
@@ -15271,8 +15271,8 @@
   "https://muffinman.io/blog/css-only-floating-input-labels/",
   "https://muffinman.io/blog/custom-giraffe-caret/",
   "https://muffinman.io/blog/scrollbar-size-observer/",
-  "https://muffinman.io/art/ten-years-of-work-and-co-v2/",
   "https://muffinman.io/art/ten-years-of-work-and-co/",
+  "https://muffinman.io/art/ten-years-of-work-and-co-v2/",
   "https://muffinman.io/blog/nodejs-simple-colorful-logging/",
   "https://muffinman.io/blog/sneak-peek-of-rayven/",
   "https://muffinman.io/blog/draw-svg-rope-using-javascript/",
@@ -15304,8 +15304,8 @@
   "https://muffinman.io/blog/into-2021/",
   "https://muffinman.io/art/beach/",
   "https://muffinman.io/art/contact-lost/",
-  "https://muffinman.io/art/stranded-silver/",
   "https://muffinman.io/art/stranded-blue-red/",
+  "https://muffinman.io/art/stranded-silver/",
   "https://muffinman.io/blog/axidraw-lego-camera-mount/",
   "https://muffinman.io/blog/react-simple-video-buffering-loader/",
   "https://muffinman.io/art/3d-cubes-untitled/",
@@ -15379,8 +15379,8 @@
   "https://muffinman.io/blog/minor-design-refresh/",
   "https://muffinman.io/blog/my-blog-setup/",
   "https://muffinman.io/blog/trillion-ideas/",
-  "https://muffinman.io/blog/react-image-filter-component/",
   "https://muffinman.io/blog/nvm-updating-npm/",
+  "https://muffinman.io/blog/react-image-filter-component/",
   "https://muffinman.io/blog/localstorage-and-sessionstorage-in-safaris-private-mode/",
   "https://muffinman.io/blog/javascript-get-element-offset/",
   "https://muffinman.io/blog/plx-react-parallax-component/",
@@ -15399,8 +15399,8 @@
   "https://muffinman.io/blog/winter-tech-meetup-vol-5/",
   "https://muffinman.io/blog/counting-sheep/",
   "https://muffinman.io/blog/looking-forward-to-2017/",
-  "https://muffinman.io/blog/webpack-2-react-redux/",
   "https://muffinman.io/blog/setting-up-webpack-babel-and-react-from-scratch-part-3/",
+  "https://muffinman.io/blog/webpack-2-react-redux/",
   "https://muffinman.io/blog/another-web-development-awesome-list/",
   "https://muffinman.io/blog/my-two-cents-on-the-new-macbook-pro/",
   "https://muffinman.io/blog/travis-jekyll-and-github-pages/",
@@ -15423,11 +15423,11 @@
   "https://muffinman.io/blog/custom-scroll-bars/",
   "https://muffinman.io/blog/simple-react-slider/",
   "https://muffinman.io/blog/what-is-the-point/",
-  "https://muffinman.io/blog/jekyll-read-more-link/",
   "https://muffinman.io/blog/jekyll-gulp-workflow/",
+  "https://muffinman.io/blog/jekyll-read-more-link/",
   "https://muffinman.io/blog/3d-rotating-cube-effect/",
-  "https://muffinman.io/blog/custom-jekyll-pagination/",
   "https://muffinman.io/blog/animated-login-signup-forms/",
+  "https://muffinman.io/blog/custom-jekyll-pagination/",
   "https://muffinman.io/blog/hello-world/"
  ],
  "Stefan Parker": [
