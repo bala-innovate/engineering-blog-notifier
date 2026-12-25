@@ -8929,11 +8929,11 @@
   "http://lambda-the-ultimate.org/ltu-blockchain-plt-thinktank"
  ],
  "Laravel": [
+  "https://laravel-news.com/laravel-prevent-stray-sleeping",
   "https://laravel-news.com/laravel-13-49-0",
   "https://laravel-news.com/picophp-package-manager",
   "https://laravel-news.com/oxleaf-laravel-rust-cms",
-  "https://laravel-news.com/laravel-rust-go-0-5-0",
-  "https://laravel-news.com/laravel-rust-go-ai-sdk"
+  "https://laravel-news.com/laravel-rust-go-0-5-0"
  ],
  "Larry Land": [
   "https://lg.io/2016/10/12/cloudy-gamer-playing-overwatch-on-azures-new-monster-gpu-instances.html",
@@ -13162,18 +13162,18 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
+  "https://realpython.com/flask-javascript-frontend-for-rest-api/",
+  "https://realpython.com/python-magic-methods/",
+  "https://realpython.com/move-django-model/",
+  "https://realpython.com/python-sequences/",
+  "https://realpython.com/how-to-python-f-string-format-float/",
+  "https://realpython.com/sorting-algorithms-python/",
   "https://realpython.com/ai-news-weekly-2026-12-25/",
+  "https://realpython.com/python-unittest/",
+  "https://realpython.com/queue-in-python/",
+  "https://realpython.com/python-callable-instances/",
   "https://realpython.com/quizzes/python-bindings-overview/",
   "https://realpython.com/quizzes/python-magic-methods/",
-  "https://realpython.com/python-lbyl-vs-eafp/",
-  "https://realpython.com/python-is-identity-vs-equality/",
-  "https://realpython.com/python-profiling/",
-  "https://realpython.com/ai-benchmark-hy4-1-flash/",
-  "https://realpython.com/python-tuple/",
-  "https://realpython.com/if-name-main-python/",
-  "https://realpython.com/docker-continuous-integration/",
-  "https://realpython.com/django-pytest-fixtures/",
-  "https://realpython.com/python-generate-qr-code/",
   "https://realpython.com/quizzes/python-pydantic/",
   "https://realpython.com/quizzes/python-beginner-tips-video/",
   "https://realpython.com/quizzes/null-in-python/",
@@ -15199,6 +15199,7 @@
   "2126"
  ],
  "Stack Overflow": [
+  "c1a384f5-4361-4bc8-8022-c209e79a4f02",
   "adb92958-6ed9-460a-b99a-1bfbcf8992ac",
   "baa31ede-3af5-474e-b060-70dd536c4528",
   "20cf7032-a4a3-48a2-94aa-ef9b0de42c1c",
@@ -15237,8 +15238,7 @@
   "2c474c65-a282-4e24-a799-c6634e069392",
   "3a4182b9-b812-49fc-bda1-1006c3699540",
   "776832c8-f8d2-4edd-9692-8634e675d611",
-  "4bffa630-54f8-412c-8fb9-5a1e2fedfd94",
-  "fbc0f8b8-fad5-49c5-b515-a7ab8cf42768"
+  "4bffa630-54f8-412c-8fb9-5a1e2fedfd94"
  ],
  "Stanko Tadi\u0107": [
   "https://muffinman.io/blog/show-page-titles-firefox-on-pinned-tabs/",
