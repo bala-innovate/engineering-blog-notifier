@@ -9228,6 +9228,7 @@
   "https://lea.verou.me/blog/2026/nudeps/"
  ],
  "Lerner Consulting Blog": [
+  "https://lernerpython.com/2026/12/25/python-decorators-wrapping-a-function-to-modify-its-output/",
   "https://lernerpython.com/2026/12/23/python-nonlocal-changing-enclosing-function-variables-in-closures/",
   "https://lernerpython.com/2026/12/20/python-dateparser-returning-timezone-aware-datetimes/",
   "https://lernerpython.com/2026/12/15/parsing-date-strings-in-python-strptime-vs-dateparser/",
@@ -9236,8 +9237,7 @@
   "https://lernerpython.com/2026/12/12/python-datetime-astimezone-naive-datetimes-assume-local-time/",
   "https://lernerpython.com/2026/12/11/python-timezone-conversion-using-astimezone-with-zoneinfo/",
   "https://lernerpython.com/2026/12/10/list-all-time-zones-in-python-with-zoneinfo-available-timezones/",
-  "https://lernerpython.com/2026/12/09/python-time-zones-making-a-datetime-aware-with-zoneinfo/",
-  "https://lernerpython.com/2026/12/08/python-time-zones-creating-an-aware-datetime-with-timezone-utc/"
+  "https://lernerpython.com/2026/12/09/python-time-zones-making-a-datetime-aware-with-zoneinfo/"
  ],
  "Life Plus Linux": [
   "tag:blogger.com,1999:blog-6272733848189485006.post-3094632893629608548",
@@ -14782,6 +14782,9 @@
   "https://shopify.engineering/activemerchant-version-1-9-released"
  ],
  "SitePoint": [
+  "https://www.sitepoint.com/ai-prompts-debug-javascript-date-time-zone-bugs/",
+  "https://www.sitepoint.com/what-is-spam-and-how-to-avoid-it-a-developer-s-guide-to-spotting-filtering-and-blocking-it/",
+  "https://www.sitepoint.com/6-skills-developers-need-to-build-ai-agents-that-survive-production/",
   "https://www.sitepoint.com/practical-ways-ai-tools-are-changing-online-education-and-skill-development/",
   "https://www.sitepoint.com/how-to-write-a-technical-brief-for-an-outsourced-web-app-build/",
   "https://www.sitepoint.com/how-to-build-a-content-quality-assurance-workflow-for-saas-websites/",
@@ -14878,10 +14881,7 @@
   "https://www.sitepoint.com/studio-quality-product-images-without-the-studio-the-power-of-ai/",
   "https://www.sitepoint.com/how-to-clean-up-stock-photos-for-web-projects/",
   "https://www.sitepoint.com/what-an-ai-marketing-agent-actually-does-and-how-to-build-a-guarded-one/",
-  "https://www.sitepoint.com/add-human-approval-to-your-langgraph-agent-interrupts-risk-scoring-and-rollback/",
-  "https://www.sitepoint.com/selling-digital-products-from-your-own-site-what-developers-and-designers-need-to-get-right/",
-  "https://www.sitepoint.com/how-sd-card-photo-and-video-recovery-works-a-practical-guide-with-a-jpeg-carving-example/",
-  "https://www.sitepoint.com/how-to-add-idempotency-keys-to-a-node-js-api-with-postgresql/"
+  "https://www.sitepoint.com/add-human-approval-to-your-langgraph-agent-interrupts-risk-scoring-and-rollback/"
  ],
  "Skyscanner": [
   "https://medium.com/p/655167a49d2f",
