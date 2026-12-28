@@ -335,6 +335,7 @@
   "https://infrequently.org/2024/03/why-browsers-get-built/"
  ],
  "Amit Merchant": [
+  "https://www.amitmerchant.com/php-developers-still-reach-for-dd-in-big-2027",
   "https://www.amitmerchant.com/the-terminal-is-getting-a-new-kind-of-interface",
   "https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead",
   "https://www.amitmerchant.com/ai-can-write-rust-why-do-we-need-laravel-rust",
@@ -343,8 +344,7 @@
   "https://www.amitmerchant.com/taking-request-cancellation-beyond-the-browser",
   "https://www.amitmerchant.com/what-phps-session-handler-teaches-us-about-atomicity",
   "https://www.amitmerchant.com/the-case-for-browser-engine-diversity",
-  "https://www.amitmerchant.com/javascript-gets-a-new-set-of-html-insertion-apis",
-  "https://www.amitmerchant.com/gemini-decisions-api"
+  "https://www.amitmerchant.com/javascript-gets-a-new-set-of-html-insertion-apis"
  ],
  "Andrew Bancroft": [
   "https://www.andrewcbancroft.com/blog/ai/how-i-learned-to-copy-and-paste/",
@@ -756,6 +756,7 @@
   "https://www.atlassian.com/blog/?p=81142"
  ],
  "Atomic Object": [
+  "https://spin.atomicobject.com/?p=3676746",
   "https://spin.atomicobject.com/?p=3676717",
   "https://spin.atomicobject.com/?p=3676557",
   "https://spin.atomicobject.com/?p=3676570&preview=true&preview_id=3676570",
@@ -764,8 +765,7 @@
   "https://spin.atomicobject.com/?p=3676620",
   "https://spin.atomicobject.com/?p=3676583",
   "https://spin.atomicobject.com/?p=3676605",
-  "https://spin.atomicobject.com/?p=3676396",
-  "https://spin.atomicobject.com/?p=3676501"
+  "https://spin.atomicobject.com/?p=3676396"
  ],
  "Auth0": [
   "https://auth0.com/blog/secure-mcp-server-auth0-mc-sdks/",
@@ -1431,6 +1431,7 @@
   "01M9BAS3A39BVKQEGXYXT8J8KX"
  ],
  "Codrops": [
+  "https://tympanus.net/codrops/?p=131063",
   "https://tympanus.net/codrops/?p=133114",
   "https://tympanus.net/codrops/?p=132513",
   "https://tympanus.net/codrops/?p=131276",
@@ -1439,8 +1440,7 @@
   "https://tympanus.net/codrops/?p=127285",
   "https://tympanus.net/codrops/?p=131217",
   "https://tympanus.net/codrops/?p=128499",
-  "https://tympanus.net/codrops/?p=127033",
-  "https://tympanus.net/codrops/?p=127337"
+  "https://tympanus.net/codrops/?p=127033"
  ],
  "Confluent": [
   "https://www.confluent.io/blog/your-business-always-current-wherever-it-runs/",
@@ -2226,6 +2226,7 @@
   "https://medium.com/p/434677770fe9"
  ],
  "Facebook": [
+  "https://engineering.fb.com/?p=25429",
   "https://engineering.fb.com/?p=25392",
   "https://engineering.fb.com/?p=25315",
   "https://engineering.fb.com/?p=25265",
@@ -2233,10 +2234,10 @@
   "https://engineering.fb.com/?p=25225",
   "https://engineering.fb.com/?p=25239",
   "https://engineering.fb.com/?p=25214",
-  "https://engineering.fb.com/?p=25146",
-  "https://engineering.fb.com/?p=25176"
+  "https://engineering.fb.com/?p=25146"
  ],
  "Facebook AI Research": [
+  "https://engineering.fb.com/?p=25429",
   "https://engineering.fb.com/?p=25392",
   "https://engineering.fb.com/?p=25315",
   "https://engineering.fb.com/?p=25265",
@@ -2244,8 +2245,7 @@
   "https://engineering.fb.com/?p=25225",
   "https://engineering.fb.com/?p=25239",
   "https://engineering.fb.com/?p=25214",
-  "https://engineering.fb.com/?p=25146",
-  "https://engineering.fb.com/?p=25176"
+  "https://engineering.fb.com/?p=25146"
  ],
  "Federico Cargnelutti": [
   "http://blog.fedecarg.com/?p=2190",
@@ -2457,6 +2457,7 @@
   "https://tech.gc.com/demystifying-ios-layout"
  ],
  "GitHub": [
+  "https://github.blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
   "https://github.blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
   "https://github.blog/highlights-from-git-2-98",
   "https://github.blog/these-are-the-copilot-skills-github-employees-use-every-day",
@@ -2465,10 +2466,10 @@
   "https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective",
   "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
   "https://github.blog/update-on-the-may-2026-github-security-incident",
-  "https://github.blog/github-availability-report-november-2026",
-  "https://github.blog/podcast-from-algoraves-to-quantum-computing"
+  "https://github.blog/github-availability-report-november-2026"
  ],
  "GitHub Old": [
+  "https://github.blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
   "https://github.blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
   "https://github.blog/highlights-from-git-2-98",
   "https://github.blog/these-are-the-copilot-skills-github-employees-use-every-day",
@@ -2477,8 +2478,7 @@
   "https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective",
   "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
   "https://github.blog/update-on-the-may-2026-github-security-incident",
-  "https://github.blog/github-availability-report-november-2026",
-  "https://github.blog/podcast-from-algoraves-to-quantum-computing"
+  "https://github.blog/github-availability-report-november-2026"
  ],
  "Gleb Bahmutov": [
   "https://glebbahmutov.com/blog/use-merged-pull-requests/",
@@ -9019,11 +9019,11 @@
   "http://lambda-the-ultimate.org/ltu-blockchain-plt-thinktank"
  ],
  "Laravel": [
+  "https://laravel-news.com/laravel-cache-events-commands-tests",
   "https://laravel-news.com/laravel-prevent-stray-sleeping",
   "https://laravel-news.com/laravel-13-49-0",
   "https://laravel-news.com/picophp-package-manager",
-  "https://laravel-news.com/oxleaf-laravel-rust-cms",
-  "https://laravel-news.com/laravel-rust-go-0-5-0"
+  "https://laravel-news.com/oxleaf-laravel-rust-cms"
  ],
  "Larry Land": [
   "https://lg.io/2016/10/12/cloudy-gamer-playing-overwatch-on-azures-new-monster-gpu-instances.html",
@@ -9318,6 +9318,7 @@
   "https://lea.verou.me/blog/2026/nudeps/"
  ],
  "Lerner Consulting Blog": [
+  "https://lernerpython.com/2026/12/27/python-decorators-using-syntax-to-wrap-a-functions-output/",
   "https://lernerpython.com/2026/12/25/python-decorators-wrapping-a-function-to-modify-its-output/",
   "https://lernerpython.com/2026/12/23/python-nonlocal-changing-enclosing-function-variables-in-closures/",
   "https://lernerpython.com/2026/12/20/python-dateparser-returning-timezone-aware-datetimes/",
@@ -9326,8 +9327,7 @@
   "https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/",
   "https://lernerpython.com/2026/12/12/python-datetime-astimezone-naive-datetimes-assume-local-time/",
   "https://lernerpython.com/2026/12/11/python-timezone-conversion-using-astimezone-with-zoneinfo/",
-  "https://lernerpython.com/2026/12/10/list-all-time-zones-in-python-with-zoneinfo-available-timezones/",
-  "https://lernerpython.com/2026/12/09/python-time-zones-making-a-datetime-aware-with-zoneinfo/"
+  "https://lernerpython.com/2026/12/10/list-all-time-zones-in-python-with-zoneinfo-available-timezones/"
  ],
  "Life Plus Linux": [
   "tag:blogger.com,1999:blog-6272733848189485006.post-3094632893629608548",
@@ -10991,6 +10991,7 @@
   "https://blog.nelhage.com/2007/02/3/"
  ],
  "Netflix": [
+  "https://medium.com/p/3c697eeed4e4",
   "https://medium.com/p/68e747e53371",
   "https://medium.com/p/8626c8d802f4",
   "https://medium.com/p/c8f6e4c505e7",
@@ -10999,8 +11000,7 @@
   "https://medium.com/p/b5f3e838b56d",
   "https://medium.com/p/a13b8b1ae8da",
   "https://medium.com/p/e244944cdc38",
-  "https://medium.com/p/d7d85859d808",
-  "https://medium.com/p/6b0811a1c015"
+  "https://medium.com/p/d7d85859d808"
  ],
  "New York Times": [
   "https://medium.com/p/6bb2ed3f5338",
@@ -11162,6 +11162,7 @@
   "https://nikola-breznjak.com/blog/?p=4823"
  ],
  "Nordic APIs": [
+  "https://nordicapis.com/?p=24726",
   "https://nordicapis.com/?p=24719",
   "https://nordicapis.com/?p=24679",
   "https://nordicapis.com/?p=24615",
@@ -11170,8 +11171,7 @@
   "https://nordicapis.com/?p=24595",
   "https://nordicapis.com/?p=24701",
   "https://nordicapis.com/?p=24577",
-  "https://nordicapis.com/?p=24713",
-  "https://nordicapis.com/?p=24558"
+  "https://nordicapis.com/?p=24713"
  ],
  "Novoda": [
   "https://novoda.com/?p=10414",
@@ -11208,6 +11208,7 @@
   "https://blogs.nvidia.com/?p=100191"
  ],
  "OCTO Technology": [
+  "https://blog.octo.com/pimp-my-harness",
   "https://blog.octo.com/accompagner-une-equipe-vers-lusage-des-agents--ce-qui-evolue-et-les-nouveaux-champs-a-couvrir",
   "https://blog.octo.com/rpg-mo--on-a-reconstruit-un-wiki-entier-sans-ecrire-une-ligne-de-code-(lia-si)",
   "https://blog.octo.com/retour-sur-le-databricks-data-+-ai-world-tour-paris-2026",
@@ -11216,8 +11217,7 @@
   "https://blog.octo.com/comptoir-octo--construire-une-organisation-tech-qui-apprend-a-progresser-en-permanence",
   "https://blog.octo.com/dun-design-sprint-a-une-organisation-produit--laventure-louis-vuitton",
   "https://blog.octo.com/au-dela-du-livre-bleu--le-defi-des-processus-metier-distribues",
-  "https://blog.octo.com/quand-le-code-nest-plus-le-goulot-detranglement--lamont-et-laval-du-sdlc-sous-pression",
-  "https://blog.octo.com/quand-les-agents-realisent-de-plus-en-plus-comment-lequipe-doit-elle-evoluer"
+  "https://blog.octo.com/quand-le-code-nest-plus-le-goulot-detranglement--lamont-et-laval-du-sdlc-sous-pression"
  ],
  "OLX": [
   "https://medium.com/p/ee1519586520",
@@ -13252,26 +13252,26 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
-  "https://realpython.com/python-https/",
-  "https://realpython.com/mcp-vs-api/",
-  "https://realpython.com/python-gui-with-wxpython/",
-  "https://realpython.com/pandas-plot-python/",
-  "https://realpython.com/flask-project/",
-  "https://realpython.com/platformer-python-arcade/",
-  "https://realpython.com/emacs-the-best-python-editor/",
-  "https://realpython.com/python-ai-neural-network/",
-  "https://realpython.com/generative-adversarial-networks/",
-  "https://realpython.com/polars-python/",
-  "https://realpython.com/quizzes/simpy-simulating-with-python/",
+  "https://realpython.com/python-mappings/",
+  "https://realpython.com/python-init-py/",
+  "https://realpython.com/python-keyboard-input/",
+  "https://realpython.com/conway-game-of-life-python/",
+  "https://realpython.com/python-toml/",
+  "https://realpython.com/image-processing-with-the-python-pillow-library/",
+  "https://realpython.com/full-stack-python/",
+  "https://realpython.com/installable-django-app/",
+  "https://realpython.com/python-maze-solver/",
+  "https://realpython.com/python-raise-exception/",
+  "https://realpython.com/quizzes/full-stack-python/",
+  "https://realpython.com/quizzes/python-keywords/",
+  "https://realpython.com/quizzes/python-development-visual-studio-code/",
   "https://realpython.com/quizzes/emacs-the-best-python-editor/",
-  "https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters/",
+  "https://realpython.com/quizzes/simpy-simulating-with-python/",
   "https://realpython.com/quizzes/intermediate-python-project-ideas/",
-  "https://realpython.com/quizzes/python-bindings-overview/",
+  "https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters/",
   "https://realpython.com/quizzes/python-magic-methods/",
+  "https://realpython.com/quizzes/python-bindings-overview/",
   "https://realpython.com/quizzes/python-beginner-tips-video/",
-  "https://realpython.com/quizzes/python-pydantic/",
-  "https://realpython.com/quizzes/null-in-python/",
-  "https://realpython.com/quizzes/lru-cache-python/",
   "https://realpython.com/courses/creating-hash-table-python-tdd/",
   "https://realpython.com/podcasts/rpp/323/",
   "https://realpython.com/courses/understanding-python-namespace-packages/",
@@ -14872,6 +14872,8 @@
   "https://shopify.engineering/activemerchant-version-1-9-released"
  ],
  "SitePoint": [
+  "https://www.sitepoint.com/css-position-sticky-overflow-x-hidden/",
+  "https://www.sitepoint.com/beyond-responsive-design-how-to-build-mobile-web-experiences-that-feel-fast-reliable-and-intuitive/",
   "https://www.sitepoint.com/free-developer-tools/",
   "https://www.sitepoint.com/cron-next-runs/",
   "https://www.sitepoint.com/html-entity-emoji-lookup/",
@@ -14883,6 +14885,8 @@
   "https://www.sitepoint.com/html-font-stack-tester/",
   "https://www.sitepoint.com/markdown-table-generator/",
   "https://www.sitepoint.com/html-table-debugger/",
+  "https://www.sitepoint.com/understanding-the-structure-of-a-campaign-url/",
+  "https://www.sitepoint.com/understanding-the-hidden-costs-of-offshore-software-development-a-practical-budget-guide/",
   "https://www.sitepoint.com/sql-count-if-conditional-aggregation-joins/",
   "https://www.sitepoint.com/how-to-prepare-a-cloud-rendering-workflow-for-website-animations/",
   "https://www.sitepoint.com/local-ai-developer-tools/",
@@ -14894,6 +14898,7 @@
   "https://www.sitepoint.com/ai-prompts-debug-javascript-date-time-zone-bugs/",
   "https://www.sitepoint.com/how-to-measure-ai-brand-mentions-reliably-build-a-typescript-placebo-test/",
   "https://www.sitepoint.com/converting-m4a-to-wav-audio-processing-editing-workflows-and-file-management/",
+  "https://www.sitepoint.com/tiktok-slideshows-vs-videos-which-content-format-should-you-use/",
   "https://www.sitepoint.com/how-infographic-generators-work-templates-svg-charts-and-exporting-shareable-graphics/",
   "https://www.sitepoint.com/what-is-spam-and-how-to-avoid-it-a-developer-s-guide-to-spotting-filtering-and-blocking-it/",
   "https://www.sitepoint.com/6-skills-developers-need-to-build-ai-agents-that-survive-production/",
@@ -14966,12 +14971,7 @@
   "https://www.sitepoint.com/how-to-implement-schema-for-answer-engine-optimization/",
   "https://www.sitepoint.com/ai-visibility-scores-explained-what-ecommerce-developers-can-measure-and-fix/",
   "https://www.sitepoint.com/how-to-build-api-health-checks-that-don-t-lie/",
-  "https://www.sitepoint.com/7-best-on-premises-storage-solution-for-backup-in-2027/",
-  "https://www.sitepoint.com/dynamics-365-finance-and-operations-when-security-roles-become-a-licensing-problem/",
-  "https://www.sitepoint.com/how-to-get-business-listings-from-google-maps-into-a-spreadsheet-options-rules-and-trade-offs/",
-  "https://www.sitepoint.com/my-monitoring-tool-said-0-events-6-times-in-a-row-it-was-lying-every-time/",
-  "https://www.sitepoint.com/designing-an-event-driven-fraud-detection-pipeline-for-web-applications/",
-  "https://www.sitepoint.com/how-to-build-an-seo-validation-layer-into-your-cms-with-tests/"
+  "https://www.sitepoint.com/7-best-on-premises-storage-solution-for-backup-in-2027/"
  ],
  "Skyscanner": [
   "https://medium.com/p/655167a49d2f",
@@ -15289,6 +15289,7 @@
   "2126"
  ],
  "Stack Overflow": [
+  "9ca28259-0129-4b80-81a3-bca2d12dab0c",
   "c1a384f5-4361-4bc8-8022-c209e79a4f02",
   "adb92958-6ed9-460a-b99a-1bfbcf8992ac",
   "baa31ede-3af5-474e-b060-70dd536c4528",
@@ -15327,8 +15328,7 @@
   "56e2110d-84ee-48e6-9e76-5385efc32e51",
   "2c474c65-a282-4e24-a799-c6634e069392",
   "3a4182b9-b812-49fc-bda1-1006c3699540",
-  "776832c8-f8d2-4edd-9692-8634e675d611",
-  "4bffa630-54f8-412c-8fb9-5a1e2fedfd94"
+  "776832c8-f8d2-4edd-9692-8634e675d611"
  ],
  "Stanko Tadi\u0107": [
   "https://muffinman.io/blog/spacedeck-itch-devlog-archive/",
@@ -15823,6 +15823,7 @@
   "https://www.thecodedself.com/A-Caution-On-Superfluous-Code/"
  ],
  "The Daily WTF": [
+  "https://thedailywtf.com/articles/best-of-2026-we-get-spam",
   "https://thedailywtf.com/articles/national-lampoon-s-christmas-in-the-server-room-4",
   "https://thedailywtf.com/articles/a-valid-gift",
   "https://thedailywtf.com/articles/reading-many-pages",
@@ -15836,8 +15837,7 @@
   "https://thedailywtf.com/articles/it-s-beginning-to-look-a-lot-like-a-wtf",
   "https://thedailywtf.com/articles/constant-static",
   "https://thedailywtf.com/articles/if-we-make-it-through-december",
-  "https://thedailywtf.com/articles/monitoring-the-colorful-situation",
-  "https://thedailywtf.com/articles/two-turns-around-the-block"
+  "https://thedailywtf.com/articles/monitoring-the-colorful-situation"
  ],
  "Thomas Young": [
   "https://upcoder.com/25/a-tree-of-trees-signing-without-state",
@@ -16387,6 +16387,7 @@
   "https://vinted.engineering//2025/07/15/clocksource-performance"
  ],
  "Vlad Mihalcea": [
+  "https://vladmihalcea.com/?p=53094",
   "https://vladmihalcea.com/?p=52993",
   "https://vladmihalcea.com/?p=52953",
   "https://vladmihalcea.com/?p=52765",
@@ -16395,8 +16396,7 @@
   "https://vladmihalcea.com/?p=52484",
   "https://vladmihalcea.com/?p=52455",
   "https://vladmihalcea.com/?p=48905",
-  "https://vladmihalcea.com/?p=49280",
-  "https://vladmihalcea.com/?p=49060"
+  "https://vladmihalcea.com/?p=49280"
  ],
  "Wealthfront": [
   "https://eng.wealthfront.com/?p=4232",
