@@ -756,6 +756,7 @@
   "https://www.atlassian.com/blog/?p=81142"
  ],
  "Atomic Object": [
+  "https://spin.atomicobject.com/?p=3676779",
   "https://spin.atomicobject.com/?p=3676746",
   "https://spin.atomicobject.com/?p=3676717",
   "https://spin.atomicobject.com/?p=3676557",
@@ -764,8 +765,7 @@
   "https://spin.atomicobject.com/?p=3676679",
   "https://spin.atomicobject.com/?p=3676620",
   "https://spin.atomicobject.com/?p=3676583",
-  "https://spin.atomicobject.com/?p=3676605",
-  "https://spin.atomicobject.com/?p=3676396"
+  "https://spin.atomicobject.com/?p=3676605"
  ],
  "Auth0": [
   "https://auth0.com/blog/secure-mcp-server-auth0-mc-sdks/",
@@ -962,11 +962,11 @@
   "https://blog.getbootstrap.com/2025/06/17/bootstrap-5-3-7/"
  ],
  "Brandwatch": [
+  "https://www.brandwatch.com/?p=164855",
   "https://www.brandwatch.com/blog/social-media-holiday-calendar/",
   "https://www.brandwatch.com/?p=193167",
   "https://www.brandwatch.com/?p=193110",
   "https://www.brandwatch.com/?p=178590",
-  "https://www.brandwatch.com/?p=164855",
   "https://www.brandwatch.com/?p=192885",
   "https://www.brandwatch.com/?p=192806",
   "https://www.brandwatch.com/?p=192723",
@@ -1667,6 +1667,8 @@
   "https://medium.com/p/bf3aa4a715e5"
  ],
  "Databricks": [
+  "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
+  "https://www.databricks.com/blog/deconstructing-lakebase",
   "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
   "https://www.databricks.com/blog/insights-powered-diagnostics",
   "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
@@ -1674,9 +1676,7 @@
   "https://www.databricks.com/blog/production-ml-agentic-era-2026-review",
   "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
   "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
-  "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
-  "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
-  "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia"
+  "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms"
  ],
  "Dave Cheney": [
   "https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x",
@@ -2457,6 +2457,7 @@
   "https://tech.gc.com/demystifying-ios-layout"
  ],
  "GitHub": [
+  "https://github.blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
   "https://github.blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
   "https://github.blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
   "https://github.blog/highlights-from-git-2-98",
@@ -2465,10 +2466,10 @@
   "https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
   "https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective",
   "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
-  "https://github.blog/update-on-the-may-2026-github-security-incident",
-  "https://github.blog/github-availability-report-november-2026"
+  "https://github.blog/update-on-the-may-2026-github-security-incident"
  ],
  "GitHub Old": [
+  "https://github.blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
   "https://github.blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
   "https://github.blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
   "https://github.blog/highlights-from-git-2-98",
@@ -2477,8 +2478,7 @@
   "https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
   "https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective",
   "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
-  "https://github.blog/update-on-the-may-2026-github-security-incident",
-  "https://github.blog/github-availability-report-november-2026"
+  "https://github.blog/update-on-the-may-2026-github-security-incident"
  ],
  "Gleb Bahmutov": [
   "https://glebbahmutov.com/blog/use-merged-pull-requests/",
@@ -9019,11 +9019,11 @@
   "http://lambda-the-ultimate.org/ltu-blockchain-plt-thinktank"
  ],
  "Laravel": [
+  "https://laravel-news.com/livewire-rce-vulnerability",
+  "https://laravel-news.com/laravel-go-passkeys",
+  "https://laravel-news.com/tungsten-laravel-go-admin-panel",
   "https://laravel-news.com/laravel-cache-events-commands-tests",
-  "https://laravel-news.com/laravel-prevent-stray-sleeping",
-  "https://laravel-news.com/laravel-13-49-0",
-  "https://laravel-news.com/picophp-package-manager",
-  "https://laravel-news.com/oxleaf-laravel-rust-cms"
+  "https://laravel-news.com/laravel-prevent-stray-sleeping"
  ],
  "Larry Land": [
   "https://lg.io/2016/10/12/cloudy-gamer-playing-overwatch-on-azures-new-monster-gpu-instances.html",
@@ -9318,6 +9318,7 @@
   "https://lea.verou.me/blog/2026/nudeps/"
  ],
  "Lerner Consulting Blog": [
+  "https://lernerpython.com/2026/12/28/python-decorators-what-the-syntax-does-to-your-function/",
   "https://lernerpython.com/2026/12/27/python-decorators-using-syntax-to-wrap-a-functions-output/",
   "https://lernerpython.com/2026/12/25/python-decorators-wrapping-a-function-to-modify-its-output/",
   "https://lernerpython.com/2026/12/23/python-nonlocal-changing-enclosing-function-variables-in-closures/",
@@ -9326,8 +9327,7 @@
   "https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/",
   "https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/",
   "https://lernerpython.com/2026/12/12/python-datetime-astimezone-naive-datetimes-assume-local-time/",
-  "https://lernerpython.com/2026/12/11/python-timezone-conversion-using-astimezone-with-zoneinfo/",
-  "https://lernerpython.com/2026/12/10/list-all-time-zones-in-python-with-zoneinfo-available-timezones/"
+  "https://lernerpython.com/2026/12/11/python-timezone-conversion-using-astimezone-with-zoneinfo/"
  ],
  "Life Plus Linux": [
   "tag:blogger.com,1999:blog-6272733848189485006.post-3094632893629608548",
@@ -13252,26 +13252,26 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
-  "https://realpython.com/python-mappings/",
-  "https://realpython.com/python-init-py/",
-  "https://realpython.com/python-keyboard-input/",
-  "https://realpython.com/conway-game-of-life-python/",
-  "https://realpython.com/python-toml/",
-  "https://realpython.com/image-processing-with-the-python-pillow-library/",
-  "https://realpython.com/full-stack-python/",
-  "https://realpython.com/installable-django-app/",
+  "https://realpython.com/ruff-python/",
+  "https://realpython.com/solid-principles-python/",
+  "https://realpython.com/python-assignment-operator/",
+  "https://realpython.com/linear-programming-python/",
+  "https://realpython.com/python-repl/",
+  "https://realpython.com/how-to-write-docstrings-in-python/",
+  "https://realpython.com/python-doctest/",
+  "https://realpython.com/python-split-string/",
+  "https://realpython.com/python-raspberry-pi/",
+  "https://realpython.com/quizzes/python-repl/",
+  "https://realpython.com/quizzes/python-microservices-grpc/",
   "https://realpython.com/python-maze-solver/",
-  "https://realpython.com/python-raise-exception/",
   "https://realpython.com/quizzes/full-stack-python/",
-  "https://realpython.com/quizzes/python-keywords/",
   "https://realpython.com/quizzes/python-development-visual-studio-code/",
+  "https://realpython.com/quizzes/python-keywords/",
   "https://realpython.com/quizzes/emacs-the-best-python-editor/",
   "https://realpython.com/quizzes/simpy-simulating-with-python/",
   "https://realpython.com/quizzes/intermediate-python-project-ideas/",
   "https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters/",
-  "https://realpython.com/quizzes/python-magic-methods/",
   "https://realpython.com/quizzes/python-bindings-overview/",
-  "https://realpython.com/quizzes/python-beginner-tips-video/",
   "https://realpython.com/courses/creating-hash-table-python-tdd/",
   "https://realpython.com/podcasts/rpp/323/",
   "https://realpython.com/courses/understanding-python-namespace-packages/",
@@ -14872,7 +14872,11 @@
   "https://shopify.engineering/activemerchant-version-1-9-released"
  ],
  "SitePoint": [
+  "https://www.sitepoint.com/linux-markdown-viewer/",
   "https://www.sitepoint.com/css-position-sticky-overflow-x-hidden/",
+  "https://www.sitepoint.com/remote-hybrid-or-office-how-small-dev-teams-should-decide/",
+  "https://www.sitepoint.com/how-dev-teams-can-track-sla-promises-hidden-in-customer-contracts/",
+  "https://www.sitepoint.com/elevating-web-design-with-ai-generated-video-a-practical-guide-for-developers-and-creators/",
   "https://www.sitepoint.com/beyond-responsive-design-how-to-build-mobile-web-experiences-that-feel-fast-reliable-and-intuitive/",
   "https://www.sitepoint.com/free-developer-tools/",
   "https://www.sitepoint.com/cron-next-runs/",
@@ -14904,6 +14908,7 @@
   "https://www.sitepoint.com/6-skills-developers-need-to-build-ai-agents-that-survive-production/",
   "https://www.sitepoint.com/practical-ways-ai-tools-are-changing-online-education-and-skill-development/",
   "https://www.sitepoint.com/how-to-write-a-technical-brief-for-an-outsourced-web-app-build/",
+  "https://www.sitepoint.com/6-best-time-tracking-and-billing-apps-for-freelance-developers-who-watch-their-margins/",
   "https://www.sitepoint.com/how-to-build-a-content-quality-assurance-workflow-for-saas-websites/",
   "https://www.sitepoint.com/how-to-build-mcp-tools-chatgpt-can-use-safely/",
   "https://www.sitepoint.com/from-prompt-to-production-preparing-ai-generated-images-for-the-web-with-python/",
@@ -14966,12 +14971,7 @@
   "https://www.sitepoint.com/same-prompt-different-web-ai-search-citations-by-market/",
   "https://www.sitepoint.com/how-to-merge-audio-and-video-with-ffmpeg/",
   "https://www.sitepoint.com/adtech-trends/",
-  "https://www.sitepoint.com/how-to-trace-every-request-through-your-node-js-logs-with-asynclocalstorage/",
-  "https://www.sitepoint.com/social-features-in-web-development-building-testing-and-measuring-what-users-actually-use/",
-  "https://www.sitepoint.com/how-to-implement-schema-for-answer-engine-optimization/",
-  "https://www.sitepoint.com/ai-visibility-scores-explained-what-ecommerce-developers-can-measure-and-fix/",
-  "https://www.sitepoint.com/how-to-build-api-health-checks-that-don-t-lie/",
-  "https://www.sitepoint.com/7-best-on-premises-storage-solution-for-backup-in-2027/"
+  "https://www.sitepoint.com/how-to-trace-every-request-through-your-node-js-logs-with-asynclocalstorage/"
  ],
  "Skyscanner": [
   "https://medium.com/p/655167a49d2f",
@@ -15289,6 +15289,7 @@
   "2126"
  ],
  "Stack Overflow": [
+  "b1af6214-1a59-4309-8484-920746d31d04",
   "d4e008ea-962e-48fe-b805-ff68eece0c7e",
   "9ca28259-0129-4b80-81a3-bca2d12dab0c",
   "c1a384f5-4361-4bc8-8022-c209e79a4f02",
@@ -15327,8 +15328,7 @@
   "37059ad0-64e8-4c05-bdc5-4641eec2720a",
   "e1333c10-b8f9-4ba6-a9fe-508d9f2575d7",
   "56e2110d-84ee-48e6-9e76-5385efc32e51",
-  "2c474c65-a282-4e24-a799-c6634e069392",
-  "3a4182b9-b812-49fc-bda1-1006c3699540"
+  "2c474c65-a282-4e24-a799-c6634e069392"
  ],
  "Stanko Tadi\u0107": [
   "https://muffinman.io/blog/spacedeck-itch-devlog-archive/",
@@ -15823,6 +15823,7 @@
   "https://www.thecodedself.com/A-Caution-On-Superfluous-Code/"
  ],
  "The Daily WTF": [
+  "https://thedailywtf.com/articles/best-of-2026-corporate-language-compliance",
   "https://thedailywtf.com/articles/best-of-2026-we-get-spam",
   "https://thedailywtf.com/articles/national-lampoon-s-christmas-in-the-server-room-4",
   "https://thedailywtf.com/articles/a-valid-gift",
@@ -15836,8 +15837,7 @@
   "https://thedailywtf.com/articles/rm-rf-employment",
   "https://thedailywtf.com/articles/it-s-beginning-to-look-a-lot-like-a-wtf",
   "https://thedailywtf.com/articles/constant-static",
-  "https://thedailywtf.com/articles/if-we-make-it-through-december",
-  "https://thedailywtf.com/articles/monitoring-the-colorful-situation"
+  "https://thedailywtf.com/articles/if-we-make-it-through-december"
  ],
  "Thomas Young": [
   "https://upcoder.com/25/a-tree-of-trees-signing-without-state",
@@ -16573,6 +16573,7 @@
   "https://medium.com/p/de7d7852a58f"
  ],
  "Yegor Bugayenko": [
+  "https://www.yegor256.com/2026/12/06/singular-spirit",
   "https://www.yegor256.com/2026/11/22/immortal-ai",
   "https://www.yegor256.com/2026/11/10/back-to-socrates",
   "https://www.yegor256.com/2026/09/21/cogito-ergo-sum",
@@ -16581,8 +16582,7 @@
   "https://www.yegor256.com/2026/05/29/help-the-agent",
   "https://www.yegor256.com/2026/05/24/monotonic-indentation",
   "https://www.yegor256.com/2026/05/03/no-mercy",
-  "https://www.yegor256.com/2026/03/05/fast-software",
-  "https://www.yegor256.com/2026/01/25/spa-vs-performance"
+  "https://www.yegor256.com/2026/03/05/fast-software"
  ],
  "Yifan Lu": [
   "https://yifan.lu/2022/06/17/unbricking-shield-tv-2015-with-a-bootrom-exploit",
