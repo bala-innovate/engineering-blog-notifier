@@ -9733,7 +9733,6 @@
   "https://www.maptiler.com/news/2014/01/visual-georeferencing-in-maptiler-0-5-2"
  ],
  "Marcelo Rinesi": [
-  "https://blog.rinesi.com/2026/04/ablative/index.html",
   "https://blog.rinesi.com/2026/04/industrial-secrets/index.html",
   "https://blog.rinesi.com/2026/04/pov/index.html",
   "https://blog.rinesi.com/2026/05/odds-and-ends/index.html",
@@ -9782,7 +9781,8 @@
   "https://blog.rinesi.com/2026/12/the-geometry-of-the-game/index.html",
   "https://blog.rinesi.com/2026/12/the-constancy-of-love/index.html",
   "https://blog.rinesi.com/2026/12/in-the-cutting-room/index.html",
-  "https://blog.rinesi.com/2026/12/the-deep-structure-of-etfs/index.html"
+  "https://blog.rinesi.com/2026/12/the-deep-structure-of-etfs/index.html",
+  "https://blog.rinesi.com/2026/12/the-exchange/index.html"
  ],
  "Marco Pivetta": [
   "https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/",
@@ -11769,6 +11769,7 @@
   "https://medium.com/p/99aba45a572b"
  ],
  "Postmark": [
+  "https://postmarkapp.com/blog/debug-email-with-webhooks-and-ai",
   "https://postmarkapp.com/blog/restrict-email-sending-api-with-ip-allowlisting",
   "https://postmarkapp.com/blog/the-postmark-mcp-server-one-year-later-from-4-tools-to-24",
   "https://postmarkapp.com/blog/sending-bulk-email-in-python-prioritize-practices-that-get-your-mail-delivered",
@@ -11777,8 +11778,7 @@
   "https://postmarkapp.com/blog/we-migrated-our-email-infrastructure-to-kumomta-heres-why-it-matters-for-you",
   "https://postmarkapp.com/blog/teach-your-ai-coding-agent-how-to-send-email-with-postmark-skills",
   "https://postmarkapp.com/blog/how-we-improved-unsubscribe-links-to-boost-your-deliverability",
-  "https://postmarkapp.com/blog/making-ai-assistants-better-at-email-postmarks-new-documentation-tooling",
-  "https://postmarkapp.com/blog/how-to-keep-your-postmark-account-secure-best-practices-guide"
+  "https://postmarkapp.com/blog/making-ai-assistants-better-at-email-postmarks-new-documentation-tooling"
  ],
  "PubNub": [
   "https://www.pubnub.com/blog/2026-product-year-in-review",
@@ -15847,6 +15847,7 @@
   "https://upcoder.com/21/is-there-a-power-play-overhang"
  ],
  "Thoughtbot": [
+  "https://thoughtbot.com/blog/59-companies-using-python-django-and-fastapi-in-2027",
   "https://thoughtbot.com/blog/gratitude-for-2026",
   "https://thoughtbot.com/blog/100-companies-using-rails-in-2027"
  ],
