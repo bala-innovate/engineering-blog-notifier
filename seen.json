@@ -560,6 +560,7 @@
   "https://www.andrewcbancroft.com/portfolio/"
  ],
  "Android": [
+  "tag:developer.android.com,2026-12-29:/blog/posts/securing-androids-network-connections-for-the-quantum-era",
   "tag:developer.android.com,2026-12-17:/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026",
   "tag:developer.android.com,2026-12-17:/blog/posts/time-based-garbage-collection-triggering",
   "tag:developer.android.com,2026-12-16:/blog/posts/notes-from-google-play-2026",
@@ -578,8 +579,7 @@
   "tag:developer.android.com,2026-11-18:/blog/posts/elevating-game-quality-foldables-large-screens-google-play",
   "tag:developer.android.com,2026-11-18:/blog/posts/jetpack-compose-november-2026-release",
   "tag:developer.android.com,2026-11-18:/blog/posts/google-play-adaptive-quality-standards",
-  "tag:developer.android.com,2026-11-17:/blog/posts/ship-smarter-keep-rules-unblock-dex-optimization",
-  "tag:developer.android.com,2026-11-16:/blog/posts/beyond-the-app-google-play-buyer-reach"
+  "tag:developer.android.com,2026-11-17:/blog/posts/ship-smarter-keep-rules-unblock-dex-optimization"
  ],
  "Antirez": [
   "http://antirez.com/news/172",
@@ -1667,6 +1667,7 @@
   "https://medium.com/p/bf3aa4a715e5"
  ],
  "Databricks": [
+  "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
   "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
   "https://www.databricks.com/blog/deconstructing-lakebase",
   "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
@@ -1675,8 +1676,7 @@
   "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
   "https://www.databricks.com/blog/production-ml-agentic-era-2026-review",
   "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
-  "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
-  "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms"
+  "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization"
  ],
  "Dave Cheney": [
   "https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x",
@@ -14872,8 +14872,11 @@
   "https://shopify.engineering/activemerchant-version-1-9-released"
  ],
  "SitePoint": [
+  "https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/",
   "https://www.sitepoint.com/linux-markdown-viewer/",
   "https://www.sitepoint.com/css-position-sticky-overflow-x-hidden/",
+  "https://www.sitepoint.com/visily-alternative-6-tools-for-editable-ui-design/",
+  "https://www.sitepoint.com/how-to-let-non-developers-edit-document-templates-safely/",
   "https://www.sitepoint.com/remote-hybrid-or-office-how-small-dev-teams-should-decide/",
   "https://www.sitepoint.com/how-dev-teams-can-track-sla-promises-hidden-in-customer-contracts/",
   "https://www.sitepoint.com/elevating-web-design-with-ai-generated-video-a-practical-guide-for-developers-and-creators/",
@@ -14891,6 +14894,7 @@
   "https://www.sitepoint.com/html-table-debugger/",
   "https://www.sitepoint.com/understanding-the-structure-of-a-campaign-url/",
   "https://www.sitepoint.com/understanding-the-hidden-costs-of-offshore-software-development-a-practical-budget-guide/",
+  "https://www.sitepoint.com/understanding-browser-video-streams-how-segments-are-delivered-and-joined/",
   "https://www.sitepoint.com/sql-count-if-conditional-aggregation-joins/",
   "https://www.sitepoint.com/how-to-prepare-a-cloud-rendering-workflow-for-website-animations/",
   "https://www.sitepoint.com/local-ai-developer-tools/",
@@ -14967,11 +14971,7 @@
   "https://www.sitepoint.com/how-to-build-ai-agents-with-python-fastapi-and-enterprise-apis/",
   "https://www.sitepoint.com/how-long-does-it-take-to-build-an-app-timelines-by-app-type-and-stage/",
   "https://www.sitepoint.com/building-a-social-engagement-dashboard-with-javascript-measure-interactions-beyond-likes/",
-  "https://www.sitepoint.com/building-a-javascript-media-analytics-dashboard-with-html5-audio-and-video-events/",
-  "https://www.sitepoint.com/same-prompt-different-web-ai-search-citations-by-market/",
-  "https://www.sitepoint.com/how-to-merge-audio-and-video-with-ffmpeg/",
-  "https://www.sitepoint.com/adtech-trends/",
-  "https://www.sitepoint.com/how-to-trace-every-request-through-your-node-js-logs-with-asynclocalstorage/"
+  "https://www.sitepoint.com/building-a-javascript-media-analytics-dashboard-with-html5-audio-and-video-events/"
  ],
  "Skyscanner": [
   "https://medium.com/p/655167a49d2f",
