@@ -335,6 +335,7 @@
   "https://infrequently.org/2024/03/why-browsers-get-built/"
  ],
  "Amit Merchant": [
+  "https://www.amitmerchant.com/new-http-method-for-the-queries-get-couldnt-handle",
   "https://www.amitmerchant.com/php-developers-still-reach-for-dd-in-big-2027",
   "https://www.amitmerchant.com/the-terminal-is-getting-a-new-kind-of-interface",
   "https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead",
@@ -343,8 +344,7 @@
   "https://www.amitmerchant.com/apis-for-systems-that-make-their-own-plans",
   "https://www.amitmerchant.com/taking-request-cancellation-beyond-the-browser",
   "https://www.amitmerchant.com/what-phps-session-handler-teaches-us-about-atomicity",
-  "https://www.amitmerchant.com/the-case-for-browser-engine-diversity",
-  "https://www.amitmerchant.com/javascript-gets-a-new-set-of-html-insertion-apis"
+  "https://www.amitmerchant.com/the-case-for-browser-engine-diversity"
  ],
  "Andrew Bancroft": [
   "https://www.andrewcbancroft.com/blog/ai/how-i-learned-to-copy-and-paste/",
@@ -8755,6 +8755,7 @@
   "http://codeblog.jonskeet.uk/2025/03/27/election-2029-storage/"
  ],
  "Jonathan Snook": [
+  "https://snook.ca/everything/2026-by-the-numbers/",
   "https://snook.ca/everything/a-whole-bunch-of-good-songs/",
   "https://snook.ca/everything/new-iphone/",
   "https://snook.ca/everything/reminder-of-things/",
@@ -8763,8 +8764,7 @@
   "https://snook.ca/everything/connections-part-two/",
   "https://snook.ca/everything/connections-part-one/",
   "https://snook.ca/everything/slash-what-now/",
-  "https://snook.ca/everything/secret-rss-posts/",
-  "https://snook.ca/everything/midsummer-update/"
+  "https://snook.ca/everything/secret-rss-posts/"
  ],
  "Josh Haberman": [
   "https://blog.reverberate.org/2025/02/10/tail-call-updates.html",
@@ -15289,6 +15289,7 @@
   "2126"
  ],
  "Stack Overflow": [
+  "d4e008ea-962e-48fe-b805-ff68eece0c7e",
   "9ca28259-0129-4b80-81a3-bca2d12dab0c",
   "c1a384f5-4361-4bc8-8022-c209e79a4f02",
   "adb92958-6ed9-460a-b99a-1bfbcf8992ac",
@@ -15327,8 +15328,7 @@
   "e1333c10-b8f9-4ba6-a9fe-508d9f2575d7",
   "56e2110d-84ee-48e6-9e76-5385efc32e51",
   "2c474c65-a282-4e24-a799-c6634e069392",
-  "3a4182b9-b812-49fc-bda1-1006c3699540",
-  "776832c8-f8d2-4edd-9692-8634e675d611"
+  "3a4182b9-b812-49fc-bda1-1006c3699540"
  ],
  "Stanko Tadi\u0107": [
   "https://muffinman.io/blog/spacedeck-itch-devlog-archive/",
