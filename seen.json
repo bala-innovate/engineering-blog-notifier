@@ -335,6 +335,7 @@
   "https://infrequently.org/2024/03/why-browsers-get-built/"
  ],
  "Amit Merchant": [
+  "https://www.amitmerchant.com/modernizing-legacy-php-applications",
   "https://www.amitmerchant.com/new-http-method-for-the-queries-get-couldnt-handle",
   "https://www.amitmerchant.com/php-developers-still-reach-for-dd-in-big-2027",
   "https://www.amitmerchant.com/the-terminal-is-getting-a-new-kind-of-interface",
@@ -343,8 +344,7 @@
   "https://www.amitmerchant.com/javascript-runtime-is-a-long-term-bet",
   "https://www.amitmerchant.com/apis-for-systems-that-make-their-own-plans",
   "https://www.amitmerchant.com/taking-request-cancellation-beyond-the-browser",
-  "https://www.amitmerchant.com/what-phps-session-handler-teaches-us-about-atomicity",
-  "https://www.amitmerchant.com/the-case-for-browser-engine-diversity"
+  "https://www.amitmerchant.com/what-phps-session-handler-teaches-us-about-atomicity"
  ],
  "Andrew Bancroft": [
   "https://www.andrewcbancroft.com/blog/ai/how-i-learned-to-copy-and-paste/",
@@ -1431,6 +1431,7 @@
   "01M9BAS3A39BVKQEGXYXT8J8KX"
  ],
  "Codrops": [
+  "https://tympanus.net/codrops/?p=133865",
   "https://tympanus.net/codrops/?p=131063",
   "https://tympanus.net/codrops/?p=133114",
   "https://tympanus.net/codrops/?p=132513",
@@ -1439,8 +1440,7 @@
   "https://tympanus.net/codrops/?p=130588",
   "https://tympanus.net/codrops/?p=127285",
   "https://tympanus.net/codrops/?p=131217",
-  "https://tympanus.net/codrops/?p=128499",
-  "https://tympanus.net/codrops/?p=127033"
+  "https://tympanus.net/codrops/?p=128499"
  ],
  "Confluent": [
   "https://www.confluent.io/blog/your-business-always-current-wherever-it-runs/",
@@ -11162,6 +11162,7 @@
   "https://nikola-breznjak.com/blog/?p=4823"
  ],
  "Nordic APIs": [
+  "https://nordicapis.com/?p=24738",
   "https://nordicapis.com/?p=24726",
   "https://nordicapis.com/?p=24719",
   "https://nordicapis.com/?p=24679",
@@ -11170,8 +11171,7 @@
   "https://nordicapis.com/?p=24691",
   "https://nordicapis.com/?p=24595",
   "https://nordicapis.com/?p=24701",
-  "https://nordicapis.com/?p=24577",
-  "https://nordicapis.com/?p=24713"
+  "https://nordicapis.com/?p=24577"
  ],
  "Novoda": [
   "https://novoda.com/?p=10414",
@@ -14872,6 +14872,7 @@
   "https://shopify.engineering/activemerchant-version-1-9-released"
  ],
  "SitePoint": [
+  "https://www.sitepoint.com/best-press-release-distribution-services/",
   "https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/",
   "https://www.sitepoint.com/linux-markdown-viewer/",
   "https://www.sitepoint.com/css-position-sticky-overflow-x-hidden/",
@@ -14970,8 +14971,7 @@
   "https://www.sitepoint.com/building-signalroot-ai-what-200-incident-tests-taught-me-about-trusting-ai-in-cloud-operations/",
   "https://www.sitepoint.com/how-to-build-ai-agents-with-python-fastapi-and-enterprise-apis/",
   "https://www.sitepoint.com/how-long-does-it-take-to-build-an-app-timelines-by-app-type-and-stage/",
-  "https://www.sitepoint.com/building-a-social-engagement-dashboard-with-javascript-measure-interactions-beyond-likes/",
-  "https://www.sitepoint.com/building-a-javascript-media-analytics-dashboard-with-html5-audio-and-video-events/"
+  "https://www.sitepoint.com/building-a-social-engagement-dashboard-with-javascript-measure-interactions-beyond-likes/"
  ],
  "Skyscanner": [
   "https://medium.com/p/655167a49d2f",
