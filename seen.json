@@ -73,6 +73,7 @@
   "https://0xadada.pub/2003/01/01/hikikomori-otaku-japans-latest-outcasts/"
  ],
  "8th Light": [
+  "https://8thlight.com/insights/the-right-guardrails-for-agentic-infrastructure-work",
   "https://8thlight.com/insights/2026-year-in-review",
   "https://8thlight.com/insights/first-ai-product",
   "https://8thlight.com/insights/how-i-shipped-39-prs-to-prod-as-a-non-dev",
@@ -96,8 +97,7 @@
   "https://8thlight.com/insights/the-design-process-and-agile-development-part-2-collaborative-activities",
   "https://8thlight.com/insights/wwe-and-netflix-go-live-loud-and-hopefully-unbreakable",
   "https://8thlight.com/insights/celebrating-our-beacons-hugh-and-pierce",
-  "https://8thlight.com/insights/ai-assisted-coding-is-not-doing-my-dishes-and-laundry",
-  "https://8thlight.com/insights/embracing-ai-software-development"
+  "https://8thlight.com/insights/ai-assisted-coding-is-not-doing-my-dishes-and-laundry"
  ],
  "AWS": [
   "d4661d793c1d115fbbeb9499b153ebad869686cc",
@@ -9323,10 +9323,10 @@
   "https://lernerpython.com/2026/12/26/python-decorators-reassigning-a-function-name-to-its-wrapper/",
   "https://lernerpython.com/2026/12/25/python-decorators-wrapping-a-function-to-modify-its-output/",
   "https://lernerpython.com/2026/12/23/python-nonlocal-changing-enclosing-function-variables-in-closures/",
+  "https://lernerpython.com/2026/12/22/python-closures-and-the-legb-rule-how-inner-functions-find-variables/",
   "https://lernerpython.com/2026/12/20/python-dateparser-returning-timezone-aware-datetimes/",
   "https://lernerpython.com/2026/12/15/parsing-date-strings-in-python-strptime-vs-dateparser/",
-  "https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/",
-  "https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/"
+  "https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/"
  ],
  "Life Plus Linux": [
   "tag:blogger.com,1999:blog-6272733848189485006.post-3094632893629608548",
@@ -13303,6 +13303,7 @@
   "https://realpython.com/learning-paths/standard-library-modules-you-should-know/"
  ],
  "Red": [
+  "tag:blogger.com,1999:blog-5936111837781935054.post-5326038015165980263",
   "tag:blogger.com,1999:blog-5936111837781935054.post-497387292555866672",
   "tag:blogger.com,1999:blog-5936111837781935054.post-2978727724588121411",
   "tag:blogger.com,1999:blog-5936111837781935054.post-1989246842914237324",
@@ -13326,8 +13327,7 @@
   "tag:blogger.com,1999:blog-5936111837781935054.post-4521302269243286860",
   "tag:blogger.com,1999:blog-5936111837781935054.post-6200769653480026169",
   "tag:blogger.com,1999:blog-5936111837781935054.post-1972489481142310103",
-  "tag:blogger.com,1999:blog-5936111837781935054.post-8902972580213119414",
-  "tag:blogger.com,1999:blog-5936111837781935054.post-2830128790636039944"
+  "tag:blogger.com,1999:blog-5936111837781935054.post-8902972580213119414"
  ],
  "Reginald Braithwaite": [
   "https://raganwald.com/2023/04/27/chatgpt-whisperer",
@@ -13602,14 +13602,14 @@
   "http://rocksdb.org/blog/2025/09/25/io-tagging.html"
  ],
  "RoseHosting": [
+  "https://www.rosehosting.com/blog/?p=52601",
   "https://www.rosehosting.com/blog/?p=52533",
   "https://www.rosehosting.com/blog/?p=52519",
   "https://www.rosehosting.com/blog/?p=52500",
   "https://www.rosehosting.com/blog/?p=52488",
   "https://www.rosehosting.com/blog/?p=52502",
   "https://www.rosehosting.com/blog/?p=52482",
-  "https://www.rosehosting.com/blog/?p=52477",
-  "https://www.rosehosting.com/blog/?p=52475"
+  "https://www.rosehosting.com/blog/?p=52477"
  ],
  "Ruslan Spivak": [
   "tag:ruslanspivak.com,2025-08-19:/bb07/",
@@ -14875,6 +14875,8 @@
   "https://www.sitepoint.com/best-press-release-distribution-services/",
   "https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/",
   "https://www.sitepoint.com/linux-markdown-viewer/",
+  "https://www.sitepoint.com/how-to-handle-a-late-camera-permission-in-javascript/",
+  "https://www.sitepoint.com/best-headless-cms-platforms-for-advanced-content-modeling-and-complex-relationships-between-content-entities/",
   "https://www.sitepoint.com/maintaining-dozens-of-client-wordpress-sites-the-real-cost-of-plugin-updates/",
   "https://www.sitepoint.com/ai-powered-web-applications-how-to-build-smarter-features-without-sacrificing-user-experience/",
   "https://www.sitepoint.com/css-position-sticky-overflow-x-hidden/",
@@ -14968,11 +14970,10 @@
   "https://www.sitepoint.com/soc-2-for-developers-how-to-implement-and-prove-the-controls-auditors-check/",
   "https://www.sitepoint.com/defense-in-depth-designing-the-security-layers-behind-a-withdraw-button/",
   "https://www.sitepoint.com/moving-a-web-app-to-a-vps-a-developer-s-pre-migration-checklist/",
-  "https://www.sitepoint.com/how-to-pass-an-api-key-to-a-remote-mcp-server-in-cursor-claude-code-and-mcp-inspector/",
-  "https://www.sitepoint.com/hiring-developers-in-other-countries-eor-contractors-and-recruiters-explained-for-engineering-leads/",
-  "https://www.sitepoint.com/building-signalroot-ai-what-200-incident-tests-taught-me-about-trusting-ai-in-cloud-operations/"
+  "https://www.sitepoint.com/how-to-pass-an-api-key-to-a-remote-mcp-server-in-cursor-claude-code-and-mcp-inspector/"
  ],
  "Skyscanner": [
+  "https://medium.com/p/ef4fe2f5e3ca",
   "https://medium.com/p/655167a49d2f",
   "https://medium.com/p/a7b27ed158ee",
   "https://medium.com/p/6841d1643482",
@@ -14981,8 +14982,7 @@
   "https://medium.com/p/78067635f6b8",
   "https://medium.com/p/dff8fbfab4ed",
   "https://medium.com/p/cf955ca39d24",
-  "https://medium.com/p/4a08b27f387e",
-  "https://medium.com/p/630426f131d7"
+  "https://medium.com/p/4a08b27f387e"
  ],
  "Slack": [
   "https://slack.engineering/?p=17945",
@@ -16607,16 +16607,16 @@
   "http://zachholman.com/posts/calendearing"
  ],
  "Zendesk": [
+  "https://medium.com/p/d737dd0328a9",
+  "https://medium.com/p/2eca0a161631",
+  "https://medium.com/p/aece74830a09",
+  "https://medium.com/p/4074b0cffc3c",
   "https://medium.com/p/f86144253242",
   "https://medium.com/p/cc3239c4561b",
   "https://medium.com/p/2834d29387f4",
   "https://medium.com/p/75cd476b7b04",
   "https://medium.com/p/90bdb8813a13",
-  "https://medium.com/p/377769097cf7",
-  "https://medium.com/p/0c1853699dfb",
-  "https://medium.com/p/a03cf8f809db",
-  "https://medium.com/p/d00eff680de4",
-  "https://medium.com/p/f297cc383d01"
+  "https://medium.com/p/377769097cf7"
  ],
  "Zolmeister": [
   "https://zolmeister.com/2016/09/jwt-auth",
