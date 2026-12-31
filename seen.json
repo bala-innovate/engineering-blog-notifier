@@ -335,6 +335,7 @@
   "https://infrequently.org/2024/03/why-browsers-get-built/"
  ],
  "Amit Merchant": [
+  "https://www.amitmerchant.com/good-boys-also-goes-to-bangkok",
   "https://www.amitmerchant.com/modernizing-legacy-php-applications",
   "https://www.amitmerchant.com/new-http-method-for-the-queries-get-couldnt-handle",
   "https://www.amitmerchant.com/php-developers-still-reach-for-dd-in-big-2027",
@@ -343,8 +344,7 @@
   "https://www.amitmerchant.com/ai-can-write-rust-why-do-we-need-laravel-rust",
   "https://www.amitmerchant.com/javascript-runtime-is-a-long-term-bet",
   "https://www.amitmerchant.com/apis-for-systems-that-make-their-own-plans",
-  "https://www.amitmerchant.com/taking-request-cancellation-beyond-the-browser",
-  "https://www.amitmerchant.com/what-phps-session-handler-teaches-us-about-atomicity"
+  "https://www.amitmerchant.com/taking-request-cancellation-beyond-the-browser"
  ],
  "Andrew Bancroft": [
   "https://www.andrewcbancroft.com/blog/ai/how-i-learned-to-copy-and-paste/",
@@ -718,11 +718,11 @@
   "https://ariya.io/2019/05/basics-of-memory-access-in-webassembly/"
  ],
  "Arkency": [
+  "tag:blog.arkency.com,2026-12-31:/arkency-wrapped-2026/",
   "tag:blog.arkency.com,2026-12-07:/what-chess-can-tell-programmers-about-ai/",
   "tag:blog.arkency.com,2026-12-03:/im-not-convinced-by-rust-in-2026/",
   "tag:blog.arkency.com,2026-12-01:/closer-to-the-business-further-from-the-rails-way/",
-  "tag:blog.arkency.com,2026-11-25:/durable-event-delivery-for-your-asynchronous-subscribers/",
-  "tag:blog.arkency.com,2026-11-25:/the-things-we-do-to-get-latest-rails-security-patches-bootstrap-3-5-migration-story/"
+  "tag:blog.arkency.com,2026-11-25:/durable-event-delivery-for-your-asynchronous-subscribers/"
  ],
  "Armin Ronacher": [
   "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
@@ -756,6 +756,7 @@
   "https://www.atlassian.com/blog/?p=81142"
  ],
  "Atomic Object": [
+  "https://spin.atomicobject.com/?p=3676776",
   "https://spin.atomicobject.com/?p=3676797",
   "https://spin.atomicobject.com/?p=3676779",
   "https://spin.atomicobject.com/?p=3676746",
@@ -764,8 +765,7 @@
   "https://spin.atomicobject.com/?p=3676570&preview=true&preview_id=3676570",
   "https://spin.atomicobject.com/?p=3676792",
   "https://spin.atomicobject.com/?p=3676679",
-  "https://spin.atomicobject.com/?p=3676620",
-  "https://spin.atomicobject.com/?p=3676583"
+  "https://spin.atomicobject.com/?p=3676620"
  ],
  "Auth0": [
   "https://auth0.com/blog/secure-mcp-server-auth0-mc-sdks/",
@@ -2139,6 +2139,7 @@
   "https://www.erlang-solutions.com/?p=12178"
  ],
  "Evan Hahn": [
+  "https://evanhahn.com/notes-from-december-2026/",
   "https://evanhahn.com/helmet-9/",
   "https://evanhahn.com/java-and-javascript-are-similar-actually/",
   "https://evanhahn.com/notes-from-november-2026/",
@@ -9018,11 +9019,11 @@
   "http://lambda-the-ultimate.org/ltu-blockchain-plt-thinktank"
  ],
  "Laravel": [
+  "https://laravel-news.com/laravel-opcache-preload",
   "https://laravel-news.com/laravel-13-50-0",
   "https://laravel-news.com/livewire-rce-vulnerability",
   "https://laravel-news.com/laravel-go-passkeys",
-  "https://laravel-news.com/tungsten-laravel-go-admin-panel",
-  "https://laravel-news.com/laravel-cache-events-commands-tests"
+  "https://laravel-news.com/tungsten-laravel-go-admin-panel"
  ],
  "Larry Land": [
   "https://lg.io/2016/10/12/cloudy-gamer-playing-overwatch-on-azures-new-monster-gpu-instances.html",
@@ -9383,6 +9384,7 @@
   "https://loige.co/2023-a-year-in-review/",
   "https://loige.co/2024-a-year-in-review/",
   "https://loige.co/2025-a-year-in-review/",
+  "https://loige.co/2026-a-year-in-review/",
   "https://loige.co/3-invitations-to-try-atom-io/",
   "https://loige.co/404-newsletter-found/",
   "https://loige.co/5-lessons-learned-at-the-bank-of-ireland-accelerator/",
@@ -13251,26 +13253,26 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
-  "https://realpython.com/numpy-max-maximum/",
-  "https://realpython.com/python-reduce-function/",
-  "https://realpython.com/python-ipaddress-module/",
-  "https://realpython.com/python-assert-statement/",
-  "https://realpython.com/quizzes/why-close-file-python/",
+  "https://realpython.com/ollama-python/",
+  "https://realpython.com/python-ellipsis/",
+  "https://realpython.com/creating-modifying-pdf/",
+  "https://realpython.com/python-all-attribute/",
+  "https://realpython.com/python-parallel-processing/",
+  "https://realpython.com/python-string-concatenation/",
+  "https://realpython.com/lego-model-view-controller-python/",
+  "https://realpython.com/flask-database/",
+  "https://realpython.com/python-type-hints-multiple-types/",
+  "https://realpython.com/python-packages/",
+  "https://realpython.com/quizzes/python-all-attribute/",
+  "https://realpython.com/quizzes/python-type-hints-multiple-types/",
+  "https://realpython.com/quizzes/python-t-strings/",
+  "https://realpython.com/quizzes/python-inner-functions-video/",
   "https://realpython.com/quizzes/python-bytes/",
-  "https://realpython.com/python-raspberry-pi/",
-  "https://realpython.com/python-repl/",
-  "https://realpython.com/python-assignment-operator/",
-  "https://realpython.com/python-split-string/",
-  "https://realpython.com/python-doctest/",
-  "https://realpython.com/linear-programming-python/",
+  "https://realpython.com/quizzes/why-close-file-python/",
   "https://realpython.com/quizzes/python-microservices-grpc/",
   "https://realpython.com/quizzes/python-repl/",
-  "https://realpython.com/quizzes/python-development-visual-studio-code/",
   "https://realpython.com/quizzes/full-stack-python/",
-  "https://realpython.com/quizzes/python-keywords/",
-  "https://realpython.com/quizzes/emacs-the-best-python-editor/",
-  "https://realpython.com/quizzes/simpy-simulating-with-python/",
-  "https://realpython.com/quizzes/intermediate-python-project-ideas/",
+  "https://realpython.com/quizzes/python-development-visual-studio-code/",
   "https://realpython.com/courses/creating-hash-table-python-tdd/",
   "https://realpython.com/podcasts/rpp/323/",
   "https://realpython.com/courses/understanding-python-namespace-packages/",
@@ -13501,6 +13503,7 @@
   "https://blog.risingstack.com/?p=4572"
  ],
  "Rob Allen": [
+  "https://akrabat.com/2026-in-pictures/",
   "https://akrabat.com/?p=7602",
   "https://akrabat.com/?p=7595",
   "https://akrabat.com/?p=7592",
@@ -13509,8 +13512,7 @@
   "https://akrabat.com/?p=7557",
   "https://akrabat.com/?p=7552",
   "https://akrabat.com/?p=7549",
-  "https://akrabat.com/?p=7538",
-  "https://akrabat.com/?p=7531"
+  "https://akrabat.com/?p=7538"
  ],
  "Robert C. Martin": [
   "http://blog.cleancoder.com/uncle-bob/2023/01/19/functional-classes-clojure",
@@ -14871,9 +14873,14 @@
   "https://shopify.engineering/activemerchant-version-1-9-released"
  ],
  "SitePoint": [
+  "https://www.sitepoint.com/ai-coding-assistant-privacy/",
+  "https://www.sitepoint.com/gemini-flash-api-pricing-calculator/",
+  "https://www.sitepoint.com/urlsearchparams-plus-sign-space/",
   "https://www.sitepoint.com/python-iso-week-year-strftime/",
   "https://www.sitepoint.com/best-press-release-distribution-services/",
+  "https://www.sitepoint.com/how-to-compare-llm-prices-in-budget-units-a-python-cost-calculator-tested-on-12-models/",
   "https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/",
+  "https://www.sitepoint.com/seven-azure-services-that-keep-billing-while-nobody-is-using-them/",
   "https://www.sitepoint.com/linux-markdown-viewer/",
   "https://www.sitepoint.com/how-to-handle-a-late-camera-permission-in-javascript/",
   "https://www.sitepoint.com/best-headless-cms-platforms-for-advanced-content-modeling-and-complex-relationships-between-content-entities/",
@@ -14965,12 +14972,7 @@
   "https://www.sitepoint.com/your-back-button-is-breaking-accessibility-restoring-focus-when-users-return-to-a-product-grid/",
   "https://www.sitepoint.com/how-to-validate-ai-extracted-web-data-before-it-reaches-your-database/",
   "https://www.sitepoint.com/7-checks-developers-should-make-before-shipping-conditional-logic-in-web-forms/",
-  "https://www.sitepoint.com/turning-web-pages-into-clean-markdown-for-rag-what-breaks-and-how-to-fix-it/",
-  "https://www.sitepoint.com/best-online-3d-file-viewer-in-2026-check-meshes-in-your-browser-before-they-ship/",
-  "https://www.sitepoint.com/soc-2-for-developers-how-to-implement-and-prove-the-controls-auditors-check/",
-  "https://www.sitepoint.com/defense-in-depth-designing-the-security-layers-behind-a-withdraw-button/",
-  "https://www.sitepoint.com/moving-a-web-app-to-a-vps-a-developer-s-pre-migration-checklist/",
-  "https://www.sitepoint.com/how-to-pass-an-api-key-to-a-remote-mcp-server-in-cursor-claude-code-and-mcp-inspector/"
+  "https://www.sitepoint.com/turning-web-pages-into-clean-markdown-for-rag-what-breaks-and-how-to-fix-it/"
  ],
  "Skyscanner": [
   "https://medium.com/p/ef4fe2f5e3ca",
@@ -15127,8 +15129,8 @@
   "https://developers.soundcloud.com/blog//roshi-a-crdt-system-for-timestamped-events",
   "https://developers.soundcloud.com/blog//introducing-javascript-sdk-version-2",
   "https://developers.soundcloud.com/blog//buzzwords-contest",
-  "https://developers.soundcloud.com/blog//new-developer-site",
   "https://developers.soundcloud.com/blog//heartbleed",
+  "https://developers.soundcloud.com/blog//new-developer-site",
   "https://developers.soundcloud.com/blog//sponsoring-cocoapods",
   "https://developers.soundcloud.com/blog//smooth-image-loading-by-upscaling",
   "https://developers.soundcloud.com/blog//hassle-free-concurrency-in-android-using-rxjava",
@@ -15199,8 +15201,8 @@
   "https://developers.soundcloud.com/blog//experiment-02-destroying-soundcloud-instagram",
   "https://developers.soundcloud.com/blog//post-mortem-on-api-outage-may-5th-2011",
   "https://developers.soundcloud.com/blog//introducing-the-large-hadron-migrator-3",
-  "https://developers.soundcloud.com/blog//marbleo.us",
   "https://developers.soundcloud.com/blog//web-scale-statistics-failing-with-mongodb",
+  "https://developers.soundcloud.com/blog//marbleo.us",
   "https://developers.soundcloud.com/blog//custom-players",
   "https://developers.soundcloud.com/blog//stream-and-download",
   "https://developers.soundcloud.com/blog//sharing-sounds",
@@ -15822,6 +15824,7 @@
   "https://www.thecodedself.com/A-Caution-On-Superfluous-Code/"
  ],
  "The Daily WTF": [
+  "https://thedailywtf.com/articles/best-of-2026-how-not-to-get-honey-trapped",
   "https://thedailywtf.com/articles/best-of-2026-it-s-all-parts-1-and-2-of-the-process",
   "https://thedailywtf.com/articles/best-of-2026-corporate-language-compliance",
   "https://thedailywtf.com/articles/best-of-2026-we-get-spam",
@@ -15835,15 +15838,14 @@
   "https://thedailywtf.com/articles/clarity-in-design",
   "https://thedailywtf.com/articles/a-true-ui-library",
   "https://thedailywtf.com/articles/rm-rf-employment",
-  "https://thedailywtf.com/articles/it-s-beginning-to-look-a-lot-like-a-wtf",
-  "https://thedailywtf.com/articles/constant-static"
+  "https://thedailywtf.com/articles/it-s-beginning-to-look-a-lot-like-a-wtf"
  ],
  "Thomas Young": [
+  "https://upcoder.com/26/surviving-key-reuse-with-a-forest-of-secrets",
   "https://upcoder.com/25/a-tree-of-trees-signing-without-state",
   "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures",
   "https://upcoder.com/23/the-oldest-digital-signature",
-  "https://upcoder.com/22/the-alignment-trap-ai-safety-as-path-to-power",
-  "https://upcoder.com/21/is-there-a-power-play-overhang"
+  "https://upcoder.com/22/the-alignment-trap-ai-safety-as-path-to-power"
  ],
  "Thoughtbot": [
   "https://thoughtbot.com/blog/59-companies-using-python-django-and-fastapi-in-2027",
