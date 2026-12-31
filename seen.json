@@ -1387,14 +1387,14 @@
   "https://engineering.cerner.com/careers/"
  ],
  "Chris Wellons": [
+  "urn:uuid:0bfc16f3-ddc1-8f60-af7b-a011deb36566",
   "urn:uuid:885b4af0-52e4-8723-ad3b-99ee3beb09df",
   "urn:uuid:6c84c4b4-ce88-8661-b161-46e107b7182d",
   "urn:uuid:b46c3a39-cd7b-892a-8874-ac2710d5d7e0",
   "urn:uuid:b62a4635-27cc-8d16-8e4a-6e39942cdcc4",
   "urn:uuid:6d69f504-f96a-8e26-8a48-b4aa367ee034",
   "urn:uuid:21156575-515c-862e-9b0f-8a86d5b229fc",
-  "urn:uuid:bee8d4c0-5185-8d4b-b14a-4aba71276e87",
-  "urn:uuid:843e3ff4-8bd3-4106-bca9-608a80e66545"
+  "urn:uuid:bee8d4c0-5185-8d4b-b14a-4aba71276e87"
  ],
  "Clever": [
   "https://engineering.clever.com/?p=301",
@@ -9324,9 +9324,9 @@
   "https://lernerpython.com/2026/12/25/python-decorators-wrapping-a-function-to-modify-its-output/",
   "https://lernerpython.com/2026/12/23/python-nonlocal-changing-enclosing-function-variables-in-closures/",
   "https://lernerpython.com/2026/12/22/python-closures-and-the-legb-rule-how-inner-functions-find-variables/",
+  "https://lernerpython.com/2026/12/21/python-inner-functions-defining-and-returning-nested-functions/",
   "https://lernerpython.com/2026/12/20/python-dateparser-returning-timezone-aware-datetimes/",
-  "https://lernerpython.com/2026/12/15/parsing-date-strings-in-python-strptime-vs-dateparser/",
-  "https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/"
+  "https://lernerpython.com/2026/12/15/parsing-date-strings-in-python-strptime-vs-dateparser/"
  ],
  "Life Plus Linux": [
   "tag:blogger.com,1999:blog-6272733848189485006.post-3094632893629608548",
