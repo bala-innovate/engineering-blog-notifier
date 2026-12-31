@@ -9317,6 +9317,8 @@
   "https://lea.verou.me/blog/2026/nudeps/"
  ],
  "Lerner Consulting Blog": [
+  "https://lernerpython.com/2026/12/31/my-2026-in-review/",
+  "https://lernerpython.com/2026/12/30/python-decorators-8-practical-uses-from-caching-to-permissions/",
   "https://lernerpython.com/2026/12/29/python-decorators-what-the-syntax-before-a-function-does/",
   "https://lernerpython.com/2026/12/28/python-decorators-what-the-syntax-does-to-your-function/",
   "https://lernerpython.com/2026/12/27/python-decorators-using-syntax-to-wrap-a-functions-output/",
@@ -9324,9 +9326,7 @@
   "https://lernerpython.com/2026/12/25/python-decorators-wrapping-a-function-to-modify-its-output/",
   "https://lernerpython.com/2026/12/23/python-nonlocal-changing-enclosing-function-variables-in-closures/",
   "https://lernerpython.com/2026/12/22/python-closures-and-the-legb-rule-how-inner-functions-find-variables/",
-  "https://lernerpython.com/2026/12/21/python-inner-functions-defining-and-returning-nested-functions/",
-  "https://lernerpython.com/2026/12/20/python-dateparser-returning-timezone-aware-datetimes/",
-  "https://lernerpython.com/2026/12/15/parsing-date-strings-in-python-strptime-vs-dateparser/"
+  "https://lernerpython.com/2026/12/21/python-inner-functions-defining-and-returning-nested-functions/"
  ],
  "Life Plus Linux": [
   "tag:blogger.com,1999:blog-6272733848189485006.post-3094632893629608548",
