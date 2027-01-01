@@ -1968,6 +1968,7 @@
   "http://dragan.rocks/articles/22/Clojure-Sound-4-Ctrl-Left-Pedal"
  ],
  "Drew DeVault": [
+  "https://drewdevault.com/blog/Thunderbolt-runtime/",
   "https://drewdevault.com/blog/Sneakernet-at-40c3/",
   "https://drewdevault.com/blog/A-weird-little-terminal/",
   "https://drewdevault.com/blog/Introducing-sneakernet/",
@@ -1998,8 +1999,7 @@
   "https://drewdevault.com/blog/Using-linkhut/",
   "https://drewdevault.com/blog/Stop-externalizing-your-costs-on-me/",
   "https://drewdevault.com/blog/On-intellectual-property/",
-  "https://drewdevault.com/blog/Transparency-and-governance-FOSDEM/",
-  "https://drewdevault.com/blog/FOSDEM-protest/"
+  "https://drewdevault.com/blog/Transparency-and-governance-FOSDEM/"
  ],
  "Dropbox": [
   "https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp",
@@ -13253,19 +13253,19 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
-  "https://realpython.com/python-for-data-analysis/",
-  "https://realpython.com/github-copilot-python/",
   "https://realpython.com/why-close-file-python/",
   "https://realpython.com/tic-tac-toe-ai-python/",
-  "https://realpython.com/pysimplegui-python/",
+  "https://realpython.com/python-for-data-analysis/",
+  "https://realpython.com/python-mixin/",
+  "https://realpython.com/ai-news-weekly-2027-01-01/",
   "https://realpython.com/python-wheels/",
+  "https://realpython.com/pydantic-ai/",
+  "https://realpython.com/github-copilot-python/",
+  "https://realpython.com/pysimplegui-python/",
+  "https://realpython.com/python-annotations/",
   "https://realpython.com/quizzes/python-annotations/",
   "https://realpython.com/quizzes/storing-images-in-python/",
   "https://realpython.com/quizzes/pydantic-ai/",
-  "https://realpython.com/python-string-concatenation/",
-  "https://realpython.com/creating-modifying-pdf/",
-  "https://realpython.com/flask-database/",
-  "https://realpython.com/lego-model-view-controller-python/",
   "https://realpython.com/quizzes/python-t-strings/",
   "https://realpython.com/quizzes/python-all-attribute/",
   "https://realpython.com/quizzes/python-inner-functions-video/",
@@ -14882,6 +14882,9 @@
   "https://www.sitepoint.com/gemini-flash-api-pricing-calculator/",
   "https://www.sitepoint.com/urlsearchparams-plus-sign-space/",
   "https://www.sitepoint.com/python-iso-week-year-strftime/",
+  "https://www.sitepoint.com/how-many-desks-does-a-hybrid-dev-team-really-need/",
+  "https://www.sitepoint.com/ai-native-or-ai-added-on-how-developers-can-tell-the-difference/",
+  "https://www.sitepoint.com/types-of-coworking-spaces-which-one-fits-a-developer-s-workflow/",
   "https://www.sitepoint.com/best-press-release-distribution-services/",
   "https://www.sitepoint.com/how-to-vet-claude-code-skills-plugins-and-mcp-servers-before-you-install-them/",
   "https://www.sitepoint.com/why-your-new-website-isn-t-showing-up-on-google-and-what-to-do-about-it/",
@@ -14930,6 +14933,7 @@
   "https://www.sitepoint.com/what-is-spam-and-how-to-avoid-it-a-developer-s-guide-to-spotting-filtering-and-blocking-it/",
   "https://www.sitepoint.com/6-skills-developers-need-to-build-ai-agents-that-survive-production/",
   "https://www.sitepoint.com/practical-ways-ai-tools-are-changing-online-education-and-skill-development/",
+  "https://www.sitepoint.com/diy-spf-flattening-vs-hosted-spf-why-do-it-yourself-records-go-stale/",
   "https://www.sitepoint.com/how-to-write-a-technical-brief-for-an-outsourced-web-app-build/",
   "https://www.sitepoint.com/6-best-time-tracking-and-billing-apps-for-freelance-developers-who-watch-their-margins/",
   "https://www.sitepoint.com/how-to-build-a-content-quality-assurance-workflow-for-saas-websites/",
@@ -14968,11 +14972,7 @@
   "https://www.sitepoint.com/stop-building-to-do-apps-turn-a-real-job-ticket-into-a-portfolio-project-with-python/",
   "https://www.sitepoint.com/build-a-transparent-lead-scoring-model-with-postgresql-and-python/",
   "https://www.sitepoint.com/how-to-present-an-architecture-decision-to-your-team-a-slide-by-slide-guide-for-developers/",
-  "https://www.sitepoint.com/how-to-build-chat-and-voice-shopping-into-your-online-store/",
-  "https://www.sitepoint.com/ai-payment-analytics-trust/",
-  "https://www.sitepoint.com/top-5-ai-face-swap-video-tools-in-2026-what-to-compare-before-you-choose/",
-  "https://www.sitepoint.com/from-figma-to-production-engineering-wcag-compliant-design-system-components-at-scale/",
-  "https://www.sitepoint.com/contact-center-metrics-from-raw-call-logs-service-level-abandonment-and-erlang-c-in-sql-and-python/"
+  "https://www.sitepoint.com/how-to-build-chat-and-voice-shopping-into-your-online-store/"
  ],
  "Skyscanner": [
   "https://medium.com/p/ef4fe2f5e3ca",
@@ -15075,8 +15075,8 @@
   "https://developers.soundcloud.com/blog//off-platform-validation",
   "https://developers.soundcloud.com/blog//radical-candor-an-experience-report",
   "https://developers.soundcloud.com/blog//garbage-collection-in-redux-applications",
-  "https://developers.soundcloud.com/blog//a-pragmatic-approach-to-tech-debt-reduction",
   "https://developers.soundcloud.com/blog//integration-testing-for-memory-leaks",
+  "https://developers.soundcloud.com/blog//a-pragmatic-approach-to-tech-debt-reduction",
   "https://developers.soundcloud.com/blog//how-we-develop-new-features-using-offsites-and-clean-architecture",
   "https://developers.soundcloud.com/blog//using-kubernetes-pod-metadata-to-improve-zipkin-traces",
   "https://developers.soundcloud.com/blog//hands-off-deployment-with-canary",
