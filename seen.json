@@ -2084,11 +2084,11 @@
   "https://elegantcode.com/?p=1"
  ],
  "Eli Bendersky": [
+  "tag:eli.thegreenplace.net,2026-12-31:/2026/summary-of-reading-october-december-2026/",
   "tag:eli.thegreenplace.net,2026-12-16:/2026/a-lean-introduction-to-dependent-types/",
   "tag:eli.thegreenplace.net,2026-11-21:/2026/notes-on-the-discrete-fourier-transform-dft/",
   "tag:eli.thegreenplace.net,2026-11-10:/2026/monads-in-lean/",
-  "tag:eli.thegreenplace.net,2026-10-17:/2026/notes-on-the-complex-roots-of-unity/",
-  "tag:eli.thegreenplace.net,2026-10-07:/2026/monte-carlo-simulations/"
+  "tag:eli.thegreenplace.net,2026-10-17:/2026/notes-on-the-complex-roots-of-unity/"
  ],
  "Eric Elliot": [
   "https://medium.com/p/30ac7a3bf49c",
@@ -15290,6 +15290,7 @@
   "2126"
  ],
  "Stack Overflow": [
+  "062c06ad-6b05-4fb2-a120-3b2ba5fa5be0",
   "602411dd-1e31-480f-ac4b-4e848139a591",
   "6b7f67bb-24a0-4dda-ad30-e50e57175caa",
   "b1af6214-1a59-4309-8484-920746d31d04",
@@ -15328,8 +15329,7 @@
   "ee58a65d-ea11-42d8-b360-b51d9839ca29",
   "ae4b9eaf-3d04-4d92-9cda-63119ee69cb7",
   "a6ff6a3e-5185-475e-b87f-d6095b49844e",
-  "37059ad0-64e8-4c05-bdc5-4641eec2720a",
-  "e1333c10-b8f9-4ba6-a9fe-508d9f2575d7"
+  "37059ad0-64e8-4c05-bdc5-4641eec2720a"
  ],
  "Stanko Tadi\u0107": [
   "https://muffinman.io/blog/spacedeck-itch-devlog-archive/",
