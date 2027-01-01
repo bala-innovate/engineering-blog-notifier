@@ -1633,6 +1633,7 @@
   "https://danluu.com/randomize-hn/"
  ],
  "Daniel Doubrovkine (dB.)": [
+  "https://code.dblock.org/2026/12/31/github-merge-squash-rebase-and-commit-signing",
   "https://code.dblock.org/2026/12/25/sweeping-weekly-for-slow-github-actions-ci",
   "https://code.dblock.org/2026/12/20/using-ai-to-auto-update-my-github-public-profile",
   "https://code.dblock.org/2026/12/13/sharing-a-database-between-github-actions-job-runs",
@@ -1651,8 +1652,7 @@
   "https://code.dblock.org/2026/11/12/use-agent-test-run-claims-to-skip-ci",
   "https://code.dblock.org/2026/11/12/releases-as-code",
   "https://code.dblock.org/2026/11/10/how-i-learned-to-use-copilot-sessions-400-million-tokens-later",
-  "https://code.dblock.org/2026/11/07/releasing-ruby-gems-with-oidc-and-github-actions",
-  "https://code.dblock.org/2026/11/06/linting-both-prose-and-embedded-code-with-rubocop"
+  "https://code.dblock.org/2026/11/07/releasing-ruby-gems-with-oidc-and-github-actions"
  ],
  "Daniel Schmidt": [
   "https://medium.com/p/825e6dedf46d",
@@ -14873,6 +14873,8 @@
   "https://shopify.engineering/activemerchant-version-1-9-released"
  ],
  "SitePoint": [
+  "https://www.sitepoint.com/javascript-date-validation/",
+  "https://www.sitepoint.com/kimi-k3-2-flash-vs-k3-1-pro/",
   "https://www.sitepoint.com/ai-coding-assistant-privacy/",
   "https://www.sitepoint.com/gemini-flash-api-pricing-calculator/",
   "https://www.sitepoint.com/urlsearchparams-plus-sign-space/",
@@ -14970,9 +14972,7 @@
   "https://www.sitepoint.com/choosing-the-right-browser-storage-for-javascript-applications-localstorage-sessionstorage-and-indexeddb/",
   "https://www.sitepoint.com/building-an-mcp-server-for-seo-data-query-googlebot-logs-from-claude-or-another-ai-client/",
   "https://www.sitepoint.com/your-back-button-is-breaking-accessibility-restoring-focus-when-users-return-to-a-product-grid/",
-  "https://www.sitepoint.com/how-to-validate-ai-extracted-web-data-before-it-reaches-your-database/",
-  "https://www.sitepoint.com/7-checks-developers-should-make-before-shipping-conditional-logic-in-web-forms/",
-  "https://www.sitepoint.com/turning-web-pages-into-clean-markdown-for-rag-what-breaks-and-how-to-fix-it/"
+  "https://www.sitepoint.com/how-to-validate-ai-extracted-web-data-before-it-reaches-your-database/"
  ],
  "Skyscanner": [
   "https://medium.com/p/ef4fe2f5e3ca",
@@ -15129,8 +15129,8 @@
   "https://developers.soundcloud.com/blog//roshi-a-crdt-system-for-timestamped-events",
   "https://developers.soundcloud.com/blog//introducing-javascript-sdk-version-2",
   "https://developers.soundcloud.com/blog//buzzwords-contest",
-  "https://developers.soundcloud.com/blog//heartbleed",
   "https://developers.soundcloud.com/blog//new-developer-site",
+  "https://developers.soundcloud.com/blog//heartbleed",
   "https://developers.soundcloud.com/blog//sponsoring-cocoapods",
   "https://developers.soundcloud.com/blog//smooth-image-loading-by-upscaling",
   "https://developers.soundcloud.com/blog//hassle-free-concurrency-in-android-using-rxjava",
@@ -15201,10 +15201,10 @@
   "https://developers.soundcloud.com/blog//experiment-02-destroying-soundcloud-instagram",
   "https://developers.soundcloud.com/blog//post-mortem-on-api-outage-may-5th-2011",
   "https://developers.soundcloud.com/blog//introducing-the-large-hadron-migrator-3",
-  "https://developers.soundcloud.com/blog//web-scale-statistics-failing-with-mongodb",
   "https://developers.soundcloud.com/blog//marbleo.us",
-  "https://developers.soundcloud.com/blog//custom-players",
+  "https://developers.soundcloud.com/blog//web-scale-statistics-failing-with-mongodb",
   "https://developers.soundcloud.com/blog//stream-and-download",
+  "https://developers.soundcloud.com/blog//custom-players",
   "https://developers.soundcloud.com/blog//sharing-sounds",
   "https://developers.soundcloud.com/blog//developers-soundcloud-com",
   "https://developers.soundcloud.com/blog//marbleo.us",
@@ -15290,6 +15290,7 @@
   "2126"
  ],
  "Stack Overflow": [
+  "602411dd-1e31-480f-ac4b-4e848139a591",
   "6b7f67bb-24a0-4dda-ad30-e50e57175caa",
   "b1af6214-1a59-4309-8484-920746d31d04",
   "d4e008ea-962e-48fe-b805-ff68eece0c7e",
@@ -15328,8 +15329,7 @@
   "ae4b9eaf-3d04-4d92-9cda-63119ee69cb7",
   "a6ff6a3e-5185-475e-b87f-d6095b49844e",
   "37059ad0-64e8-4c05-bdc5-4641eec2720a",
-  "e1333c10-b8f9-4ba6-a9fe-508d9f2575d7",
-  "56e2110d-84ee-48e6-9e76-5385efc32e51"
+  "e1333c10-b8f9-4ba6-a9fe-508d9f2575d7"
  ],
  "Stanko Tadi\u0107": [
   "https://muffinman.io/blog/spacedeck-itch-devlog-archive/",
