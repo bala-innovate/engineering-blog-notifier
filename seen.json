@@ -1799,6 +1799,7 @@
   "https://hookrace.net/blog/what-is-hookrace"
  ],
  "Dereuromark": [
+  "https://www.dereuromark.de/?p=3736",
   "https://www.dereuromark.de/?p=3466",
   "https://www.dereuromark.de/?p=3455",
   "https://www.dereuromark.de/?p=3449",
@@ -1807,8 +1808,7 @@
   "https://www.dereuromark.de/?p=3280",
   "https://www.dereuromark.de/?p=3404",
   "https://www.dereuromark.de/?p=3367",
-  "https://www.dereuromark.de/?p=3307",
-  "https://www.dereuromark.de/?p=3333"
+  "https://www.dereuromark.de/?p=3307"
  ],
  "Discord": [
   "https://discord.com/blog/discord-update-december-22-2026",
@@ -2397,6 +2397,7 @@
   "http://code.flickr.net/?p=3370"
  ],
  "Freek Van der Herten": [
+  "https://freek.dev/3267",
   "https://freek.dev/3266",
   "https://freek.dev/3271",
   "https://freek.dev/3264",
@@ -2415,8 +2416,7 @@
   "https://freek.dev/3246",
   "https://freek.dev/3245",
   "https://freek.dev/3243",
-  "https://freek.dev/3255",
-  "https://freek.dev/3254"
+  "https://freek.dev/3255"
  ],
  "Freeletics": [
   "/2021/11/16/droidcon-berlin-2021",
@@ -13254,26 +13254,26 @@
   "https://reactjsnews.com/webpack-in-production"
  ],
  "Real Python": [
-  "https://realpython.com/why-close-file-python/",
-  "https://realpython.com/tic-tac-toe-ai-python/",
-  "https://realpython.com/python-for-data-analysis/",
-  "https://realpython.com/python-mixin/",
+  "https://realpython.com/terminal-commands/",
+  "https://realpython.com/build-a-chatbot-python-chatterbot/",
+  "https://realpython.com/python-wav-files/",
+  "https://realpython.com/python-serialize-data/",
+  "https://realpython.com/django-nginx-gunicorn/",
+  "https://realpython.com/python-pycache/",
+  "https://realpython.com/python-pass-by-reference/",
+  "https://realpython.com/python-string-contains-substring/",
+  "https://realpython.com/python-subprocess/",
+  "https://realpython.com/quizzes/pandas-read-write-files/",
+  "https://realpython.com/quizzes/python-subprocess/",
   "https://realpython.com/ai-news-weekly-2027-01-01/",
-  "https://realpython.com/python-wheels/",
-  "https://realpython.com/pydantic-ai/",
-  "https://realpython.com/github-copilot-python/",
-  "https://realpython.com/pysimplegui-python/",
-  "https://realpython.com/python-annotations/",
-  "https://realpython.com/quizzes/python-annotations/",
   "https://realpython.com/quizzes/storing-images-in-python/",
   "https://realpython.com/quizzes/pydantic-ai/",
+  "https://realpython.com/quizzes/python-annotations/",
   "https://realpython.com/quizzes/python-t-strings/",
-  "https://realpython.com/quizzes/python-all-attribute/",
   "https://realpython.com/quizzes/python-inner-functions-video/",
   "https://realpython.com/quizzes/python-type-hints-multiple-types/",
+  "https://realpython.com/quizzes/python-all-attribute/",
   "https://realpython.com/quizzes/why-close-file-python/",
-  "https://realpython.com/quizzes/python-bytes/",
-  "https://realpython.com/quizzes/python-microservices-grpc/",
   "https://realpython.com/courses/creating-hash-table-python-tdd/",
   "https://realpython.com/podcasts/rpp/323/",
   "https://realpython.com/courses/understanding-python-namespace-packages/",
@@ -13285,8 +13285,8 @@
   "https://realpython.com/courses/build-ai-agent-scratch-python/",
   "https://realpython.com/courses/getting-started-with-git/",
   "https://realpython.com/podcasts/rpp/319/",
-  "https://realpython.com/courses/coding-interview-practice-hashing-two-pointers-sliding-windows/",
   "https://realpython.com/courses/coding-interview-practice-prefix-sums-binary-search/",
+  "https://realpython.com/courses/coding-interview-practice-hashing-two-pointers-sliding-windows/",
   "https://realpython.com/podcasts/rpp/318/",
   "https://realpython.com/courses/converting-documents-markdown-markitdown/",
   "https://realpython.com/podcasts/rpp/317/",
@@ -14874,6 +14874,8 @@
   "https://shopify.engineering/activemerchant-version-1-9-released"
  ],
  "SitePoint": [
+  "https://www.sitepoint.com/ui-ux-pro-max-react-checkout/",
+  "https://www.sitepoint.com/ladybird-windows-browser-test/",
   "https://www.sitepoint.com/minicpm-o-5-5-voice-tool-calls/",
   "https://www.sitepoint.com/ruby-4-1-yjit-vs-zjit-rails/",
   "https://www.sitepoint.com/javascript-performance-prompts/",
@@ -14882,7 +14884,10 @@
   "https://www.sitepoint.com/ai-coding-assistant-privacy/",
   "https://www.sitepoint.com/gemini-flash-api-pricing-calculator/",
   "https://www.sitepoint.com/urlsearchparams-plus-sign-space/",
+  "https://www.sitepoint.com/how-to-build-a-stripe-dispute-handler-that-doesn-t-lose-events/",
   "https://www.sitepoint.com/python-iso-week-year-strftime/",
+  "https://www.sitepoint.com/how-to-audit-an-ai-generated-saas-before-launch/",
+  "https://www.sitepoint.com/how-sql-join-fan-out-inflates-ai-agent-costs-and-how-to-fix-it/",
   "https://www.sitepoint.com/how-many-desks-does-a-hybrid-dev-team-really-need/",
   "https://www.sitepoint.com/ai-native-or-ai-added-on-how-developers-can-tell-the-difference/",
   "https://www.sitepoint.com/types-of-coworking-spaces-which-one-fits-a-developer-s-workflow/",
@@ -14968,12 +14973,7 @@
   "https://www.sitepoint.com/react-setstate-same-value-re-render-bailout/",
   "https://www.sitepoint.com/automating-html-to-epub-conversion-clean-input-an-api-client-with-retries-and-real-validation/",
   "https://www.sitepoint.com/how-to-integrate-mcp-servers-into-existing-saas-applications/",
-  "https://www.sitepoint.com/the-hidden-developer-job-market-search-career-pages-then-prepare-for-the-interview/",
-  "https://www.sitepoint.com/prototype-a-brand-palette-with-a-free-ai-image-editor-then-make-it-accessible-in-code/",
-  "https://www.sitepoint.com/stop-building-to-do-apps-turn-a-real-job-ticket-into-a-portfolio-project-with-python/",
-  "https://www.sitepoint.com/build-a-transparent-lead-scoring-model-with-postgresql-and-python/",
-  "https://www.sitepoint.com/how-to-present-an-architecture-decision-to-your-team-a-slide-by-slide-guide-for-developers/",
-  "https://www.sitepoint.com/how-to-build-chat-and-voice-shopping-into-your-online-store/"
+  "https://www.sitepoint.com/the-hidden-developer-job-market-search-career-pages-then-prepare-for-the-interview/"
  ],
  "Skyscanner": [
   "https://medium.com/p/ef4fe2f5e3ca",
