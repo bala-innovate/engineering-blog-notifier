@@ -1752,6 +1752,7 @@
   "https://deliveroo.engineering/2025/02/20/my-journey-so-far.html"
  ],
  "Dennis Felsing": [
+  "https://hookrace.net/blog/ask-llm-compression-algorithm",
   "https://hookrace.net/blog/taiyuan",
   "https://hookrace.net/blog/finding-bugs-using-llms",
   "https://hookrace.net/blog/workload-capture-and-replay",
@@ -9318,6 +9319,7 @@
   "https://lea.verou.me/blog/2026/nudeps/"
  ],
  "Lerner Consulting Blog": [
+  "https://lernerpython.com/2027/01/01/resume-a-claude-code-session-after-exiting-with-claude-continue/",
   "https://lernerpython.com/2026/12/31/my-2026-in-review/",
   "https://lernerpython.com/2026/12/31/python-decorators-preserve-function-names-and-docstrings-with-wraps/",
   "https://lernerpython.com/2026/12/30/python-decorators-8-practical-uses-from-caching-to-permissions/",
@@ -9326,8 +9328,7 @@
   "https://lernerpython.com/2026/12/27/python-decorators-using-syntax-to-wrap-a-functions-output/",
   "https://lernerpython.com/2026/12/26/python-decorators-reassigning-a-function-name-to-its-wrapper/",
   "https://lernerpython.com/2026/12/25/python-decorators-wrapping-a-function-to-modify-its-output/",
-  "https://lernerpython.com/2026/12/23/python-nonlocal-changing-enclosing-function-variables-in-closures/",
-  "https://lernerpython.com/2026/12/22/python-closures-and-the-legb-rule-how-inner-functions-find-variables/"
+  "https://lernerpython.com/2026/12/23/python-nonlocal-changing-enclosing-function-variables-in-closures/"
  ],
  "Life Plus Linux": [
   "tag:blogger.com,1999:blog-6272733848189485006.post-3094632893629608548",
